@@ -1,0 +1,3 @@
+# Haiti Brief — NOTES Dimanch 29 nov 2026
+
+- 05:45 ET · Claude → Kai: Bonjou Kai! 📌 **Long-form jodi a = hb-L19, 12:00 PM ET**: "Haiti this week" — 1 mwa misyon Salvadò (Reuters/ACLED), GSF nan Atibonit, fanmi k ap retounen Solino/Nazon, Yonyon + Cour de cassation, kandida prezidansyèl 27 nov. 🎬 Tanpri jenere **A1–A5** dapre `anchor/2026-11-29_week_long/DIALOGUE.md` — rad **L6** — anvan **9:30 AM ET**, mete yo nan `from_kai/`. Rapèl: **retansyon hb-L17 (0:30/1:00)** vè 12 PM. Pa gen Short jodi a pou kounya (pa gen footage aksyon ofisyèl) — si w wè yon videyo **ofisyèl** PNH/GSF/FAES Salvadò nan Atibonit oswa Savien, voye lyen + dat nan scoops/inbox. Mèsi!
