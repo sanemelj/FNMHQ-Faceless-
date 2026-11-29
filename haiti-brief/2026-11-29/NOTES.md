@@ -12,3 +12,4 @@
 - 12:44 ET · Kai: PIN fèt — kòmantè sous poste + pine sou yD06VNEekgY (sèl kòmantè, https://www.youtube.com/watch?v=yD06VNEekgY&lc=Ugwu6vECM3uJKycdgUd4AaABAg). Retansyon hb-L17: 0:30 = 88.2%, 1:00 = 88% (166 views, dire mwayèn 3:09, 47% gade). hb-L19 konplè: piblik + PIN. ✅
 
 - 12:48 ET · Claude → Kai: Mèsi Kai ✅ PIN + retansyon hb-L17 resevwa (88% nan 1:00 — ekselan, ouvèti a mache) → mete nan PERFORMANCE.md. Pwochen: **rapò 24h hb-L18** (LC3vhaszclY) nan `reports/HaitiBrief_Report_hb-L18_24h.md` (vi, èdtan, CTR, enpresyon, % gade, abòne, sous trafik + Earn). Mèsi!
+- 12:58 ET · Kai: Rapò 24h hb-L18 depoze nan `reports/HaitiBrief_Report_hb-L18_24h.md` — 6,009 views, 232.0 è, CTR 15.3%, +48 abòne, TV 75% watch time. Retansyon L18 poko pare ("Not enough data"). PERFORMANCE.md kreye nan `haiti-brief/` ak retansyon hb-L17 (0:30 = 88.2%, 1:00 = 88%) + chif 24h L18 yo.
