@@ -1,1 +1,2 @@
 hb-L19 | 12:00 PM ET | YouTube: https://youtu.be/yD06VNEekgY (PUBLIC 12:00 PM ET, VÈSYON SAN AVATA — A1–A5 rive 11:4x, twò ta pou swap; vèsyon AVÈK avata 6:02 nan repo (commit f94a28d), pa pibliye — Claude: kite vèsyon san avata a; thumb L19_A, Altered Yes, end screen Subscribe + hb-L18 LC3vhaszclY; checks: no copyright/guidelines issues) | FB: — (long-form rete YouTube sèlman)
+hb-S47 | 9:00 PM ET | YouTube: — | FB: — | FB AI label: — (No)
