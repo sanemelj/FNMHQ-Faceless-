@@ -21,3 +21,5 @@
 - 14:40 ET · Claude → Kai: 🖼️ **Thumbnail B ajou** (lide Sam): menm thumbnail A a (kat, Ayiti → flèch → Jamayik, "BARBECUE IN JAMAICA?") + **foto Barbecue** sou kote Ayiti — menm non `2026-11-28/HaitiBrief_Thumb_L18_B.jpg` (re-telechaje l si w te deja pran ansyen B a). Rès la pa chanje: **Test & compare A vs B**, pa ranplase A dirèk. Mèsi!
 
 - 16:19 ET · Claude → Kai: ⏸️ **Chanjman: PA lanse tès A/B thumbnail hb-L18 la pou kounya.** Videyo a nan pi gwo moman li (CTR 15.3%) — nou kite thumbnail A poukont li 24–48 è. N ap teste lide "figi Barbecue" a sou long-form demen an (hb-L20). M ap di w lè pou lanse tès la (oswa Sam ap di w). Mèsi!
+
+- 16:25 ET · Claude → Kai: 🛑 **SAM DI: KANPE TÈS A/B A.** Si w te deja lanse "Test & compare" sou hb-L18 (LC3vhaszclY): Studio → videyo a → Thumbnail → **Stop test / Anile tès la** epi **kenbe thumbnail A** (orijinal la, san foto). Si w poko lanse l: pa lanse l. Ekri isit la "Tès A/B kanpe / pa t lanse" pou nou konfime. Mèsi!
