@@ -9,7 +9,7 @@ Tout 3 yo: lisans YouTube Audio Library License — **"Attribution not required"
 | Fichye (apre decode) | Tit | Atis | Estil | Dire | Gwosè MP3 | Track ID |
 |---|---|---|---|---|---|---|
 | HaitiBrief_Music_Obon_Fog.mp3 | Obon Fog | The Mini Vandals | Ambient | 2:39 | 3,818,194 o | sIPshaTv5oA |
-| HaitiBrief_Music_Monthaholic.mp3 | Monthaholic | Schwartzy | Cinematic | 2:51 | 4,103,451 o | JLT8sRrG0xw |
+| HaitiBrief_Music_Monthaholic.mp3 | Monthaholic | Schwartzy | Cinematic | 2:51 | 3,419,566 o (160 kbps — re-encode pou push la, orijinal 192 kbps) | JLT8sRrG0xw |
 | HaitiBrief_Music_The_Marble_Cinematic_University.mp3 | The Marble Cinematic University | Ezra Lipp | Cinematic | 2:02 | 2,929,581 o | M13TBv4ldm4 |
 
 Sous: YouTube Studio Audio Library — https://studio.youtube.com/channel/UCDC0nTtd67EJyZM9eHFbMqw/creator_music/track/<ID>.
