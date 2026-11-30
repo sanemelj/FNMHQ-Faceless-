@@ -33,7 +33,7 @@ Haiti, Bukele, Nayib Bukele, Jamaica, Barbecue, Jimmy Cherizier, Haiti gangs, An
 ## 3:00 PM ET · LENDI 30 NOV · SHORT hb-S48 (AYITI) · 0:42 · "Haiti Seizes Gang Boss Ti Lapli's Stronghold. Where Is He?"
 **Estati:** ✅ PARE · 1080×1920 · videyo OFISYÈL Premye Minis Alix Didier Fils-Aimé sou X (@citoyendidier, 30 nov 2026, kredi sou ekran; okenn moun nan plan yo) · narasyon · **Altered content: No** · **FB AI label: No** · Related video: **hb-L20** (oTCVxafn4vY).
 - Video: `haiti-brief/2026-11-30/HaitiBrief_Short_48_Nov_30.mp4` — https://github.com/sanemelj/FNMHQ-Faceless-/raw/main/haiti-brief/2026-11-30/HaitiBrief_Short_48_Nov_30.mp4
-- Kòmantè pin: `Sources: Prime Minister Alix Didier Fils-Aimé on X (Nov. 30, 2026); Le Nouvelliste, Le Quotidien 509 and Juno7 (Nov. 30, 2026). No official death toll has been released. Video: Alix Didier Fils-Aimé on X.`
+- Kòmantè pin: `Sources: Prime Minister Alix Didier Fils-Aimé on X (Nov. 30, 2026); Le Nouvelliste, Le Quotidien 509 and Juno7 (Nov. 30, 2026); Haitian National Police toll via Le Nouvelliste. Video: Alix Didier Fils-Aimé on X.`
 
 **Tit:**
 ```
@@ -41,14 +41,14 @@ Haiti Seizes Gang Boss Ti Lapli's Stronghold. Where Is He? #Shorts
 ```
 **Deskripsyon:**
 ```
-Before dawn on Monday, Nov. 30, Haitian security forces moved into Maranatha, the stronghold of Renel Destina, the gang leader known as "Ti Lapli," in Grand Ravine, Port-au-Prince. In a post on X, Prime Minister Alix Didier Fils-Aimé said forces had held the area since 3 a.m., and that police, the army, the UN-backed Gang Suppression Force and Salvadoran soldiers took part. "The operations will not stop," he wrote. Photos released by the prime minister show seized rifles, ammunition and equipment. Police have not released an official toll, and Ti Lapli's whereabouts are unknown.
+Before dawn on Monday, Nov. 30, Haitian security forces moved into Maranatha, the stronghold of Renel Destina, the gang leader known as "Ti Lapli," in Grand Ravine, Port-au-Prince. In a post on X, Prime Minister Alix Didier Fils-Aimé said forces had held the area since 3 a.m., and that police, the army, the UN-backed Gang Suppression Force and Salvadoran soldiers took part. "The operations will not stop," he wrote. The Haitian National Police said several armed men were killed in exchanges of fire and that 22 rifles, three handguns, 58 magazines and several thousand rounds were seized; a fortified room built by the gang leader was destroyed. Ti Lapli's whereabouts have not been confirmed.
 
-Sources: Alix Didier Fils-Aimé on X; Le Nouvelliste; Le Quotidien 509; Juno7. Video: Alix Didier Fils-Aimé on X (Nov. 30, 2026).
+Sources: Alix Didier Fils-Aimé on X; Haitian National Police via Le Nouvelliste; Le Quotidien 509; Juno7. Video: Alix Didier Fils-Aimé on X (Nov. 30, 2026).
 #Haiti #HaitiNews #PortauPrince
 ```
 **Facebook (Reel, Haiti Brief):**
 ```
-Haitian forces took Ti Lapli's Maranatha stronghold in Grand Ravine before dawn, the prime minister says. No official toll yet.
+Haitian forces took Ti Lapli's Maranatha stronghold in Grand Ravine before dawn. Police say several armed men were killed and 25 weapons seized.
 #Haiti #HaitiNews #PortauPrince
 ```
 **Tags:**
