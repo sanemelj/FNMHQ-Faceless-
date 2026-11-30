@@ -3,7 +3,7 @@
 | Lè (ET) | Kòd | Videyo | Estati |
 |---|---|---|---|
 | 12:00 PM | hb-L20 | "Bukele Told Haiti's Gangs to Run. Jamaica Says: Not Here." (long-form 6:12) | ✅ PARE |
-| — | Shorts | Pa gen Short jodi a: pa gen NOUVO footage aksyon ofisyèl (videyo Bukele 29 nov deja itilize nan hb-S47; chen robo = nov 12, deja kouvri hb-S1). Si GSF/PNH/FAES/JCF pibliye yon videyo ofisyèl, voye lyen an. | — |
+| 3:00 PM | hb-S48 | "Haiti Seizes Gang Boss Ti Lapli's Stronghold. Where Is He?" (Short 0:42) | ✅ PARE |
 
 ---
 ## 12:00 PM ET · LENDI 30 NOV · LONG-FORM hb-L20 · 6:12 · "Bukele Told Haiti's Gangs to Run. Jamaica Says: Not Here."
@@ -28,3 +28,31 @@ Sources: Nayib Bukele on X; Al Jazeera; Rezo Nòdwès; Juno7; AFP; Jamaica Obser
 ```
 Haiti, Bukele, Nayib Bukele, Jamaica, Barbecue, Jimmy Cherizier, Haiti gangs, Andrew Holness, Horace Chang, El Salvador, Salvadoran technicians, Trelawny, Haiti news, Haiti Brief
 ```
+
+---
+## 3:00 PM ET · LENDI 30 NOV · SHORT hb-S48 (AYITI) · 0:42 · "Haiti Seizes Gang Boss Ti Lapli's Stronghold. Where Is He?"
+**Estati:** ✅ PARE · 1080×1920 · videyo OFISYÈL Premye Minis Alix Didier Fils-Aimé sou X (@citoyendidier, 30 nov 2026, kredi sou ekran; okenn moun nan plan yo) · narasyon · **Altered content: No** · **FB AI label: No** · Related video: **hb-L20** (oTCVxafn4vY).
+- Video: `haiti-brief/2026-11-30/HaitiBrief_Short_48_Nov_30.mp4` — https://github.com/sanemelj/FNMHQ-Faceless-/raw/main/haiti-brief/2026-11-30/HaitiBrief_Short_48_Nov_30.mp4
+- Kòmantè pin: `Sources: Prime Minister Alix Didier Fils-Aimé on X (Nov. 30, 2026); Le Nouvelliste, Le Quotidien 509 and Juno7 (Nov. 30, 2026). No official death toll has been released. Video: Alix Didier Fils-Aimé on X.`
+
+**Tit:**
+```
+Haiti Seizes Gang Boss Ti Lapli's Stronghold. Where Is He? #Shorts
+```
+**Deskripsyon:**
+```
+Before dawn on Monday, Nov. 30, Haitian security forces moved into Maranatha, the stronghold of Renel Destina, the gang leader known as "Ti Lapli," in Grand Ravine, Port-au-Prince. In a post on X, Prime Minister Alix Didier Fils-Aimé said forces had held the area since 3 a.m., and that police, the army, the UN-backed Gang Suppression Force and Salvadoran soldiers took part. "The operations will not stop," he wrote. Photos released by the prime minister show seized rifles, ammunition and equipment. Police have not released an official toll, and Ti Lapli's whereabouts are unknown.
+
+Sources: Alix Didier Fils-Aimé on X; Le Nouvelliste; Le Quotidien 509; Juno7. Video: Alix Didier Fils-Aimé on X (Nov. 30, 2026).
+#Haiti #HaitiNews #PortauPrince
+```
+**Facebook (Reel, Haiti Brief):**
+```
+Haitian forces took Ti Lapli's Maranatha stronghold in Grand Ravine before dawn, the prime minister says. No official toll yet.
+#Haiti #HaitiNews #PortauPrince
+```
+**Tags:**
+```
+Haiti, Ti Lapli, Grand Ravine, Maranatha, Port-au-Prince, Haiti gangs, Haiti police, Alix Didier Fils-Aime, Gang Suppression Force, El Salvador, Haiti news, Haiti Brief
+```
+
