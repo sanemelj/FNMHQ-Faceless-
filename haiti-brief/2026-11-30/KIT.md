@@ -20,12 +20,6 @@ Bukele Told Haiti's Gangs to Run. Jamaica Says: Not Here.
 ```
 On Sunday, Nov. 29, El Salvador's President Nayib Bukele posted a message in Haitian Creole to Haiti's gangs: lay down your weapons, leave the gangs, run, hand over four missing Salvadoran technicians alive, and Salvadoran forces will leave. Otherwise, he warned, "what comes next won't be pretty." He set no deadline. The same weekend, Jamaica's Prime Minister Andrew Holness warned that Jamaica is a hostile environment for gangsters, police detained 13 Haitians in Trelawny on suspected Aliens Act breaches, and National Security Minister Horace Chang said Jamaica cannot intercept everyone coming across. Here is what is confirmed, what is still rumor, and who Jimmy "Barbecue" Chérizier is.
 
-0:00 Bukele's message to Haiti's gangs
-0:45 Bukele's offer
-1:33 The four missing men
-2:39 Where would they run?
-3:39 Jamaica's warning
-4:26 Who is Barbecue?
 
 Sources: Nayib Bukele on X; Al Jazeera; Rezo Nòdwès; Juno7; AFP; Jamaica Observer; The Gleaner; CMC via CBC Barbados; Nationwide News Network; Associated Press; U.S. Treasury; UN News; U.S. Department of Justice; U.S. Department of State; El Diario de Hoy; EFE. Video: Nayib Bukele on X (Nov. 29, 2026) and archive. Maps: © OpenStreetMap contributors. Thumbnail and video photo of Jimmy Chérizier: Voice of America (public domain).
 #Haiti #Jamaica #Bukele
