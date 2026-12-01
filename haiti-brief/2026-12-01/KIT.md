@@ -3,7 +3,7 @@
 | Lè (ET) | Kòd | Videyo | Estati |
 |---|---|---|---|
 | 9:00 AM | hb-S49 | "96 Salvadoran Soldiers Left Haiti. 5,119 Volunteered to Replace Them" (Short 0:43) | ✅ PARE |
-| 12:00 PM | hb-L21 | "Bukele Just Swapped Troops in Haiti. Who Do They Answer To?" (long-form ~6 min) | ⏳ ap fèt (avatar L2 anvan 9:30 AM) |
+| 12:00 PM | hb-L21 | "Bukele Just Swapped Troops in Haiti. Who Do They Answer To?" (long-form 4:33) | ✅ PARE (san avatar) |
 
 ---
 ## 9:00 AM ET · MADI 1 DES · SHORT hb-S49 (AYITI) · 0:43 · "96 Salvadoran Soldiers Left Haiti. 5,119 Volunteered to Replace Them"
@@ -30,4 +30,28 @@ Bukele says 96 Salvadoran soldiers chose to leave Haiti, 5,119 volunteered to re
 **Tags:**
 ```
 Haiti, El Salvador, Bukele, Nayib Bukele, Salvadoran troops, Haiti gangs, troop rotation, Gang Suppression Force, Port-au-Prince, Haiti news, Haiti Brief
+```
+---
+## 12:00 PM ET · MADI 1 DES · LONG-FORM hb-L21 · 4:33 · "Bukele Just Swapped Troops in Haiti. Who Do They Answer To?"
+**Estati:** ✅ PARE · 1920×1080 · **SAN AVATAR** (fichye A1–A5 pa t rive a 9:30 AM) · videyo OFISYÈL Nayib Bukele sou X (29 + 30 nov) + PM Alix Didier Fils-Aimé sou X (30 nov) · kat OSM · nouvo mizik fon (Audio Library, Monthaholic) · **PA GEN CHAPIT nan deskripsyon** (Sam) · **Altered content: No** (pa gen avatar nan vèsyon sa a) · Playlist: Haiti Brief · End screen: hb-L18 + abòne.
+- Video: `haiti-brief/2026-12-01/HaitiBrief_LongForm_L21_Dec_1.mp4` — https://github.com/sanemelj/FNMHQ-Faceless-/raw/main/haiti-brief/2026-12-01/HaitiBrief_LongForm_L21_Dec_1.mp4
+- Thumbnail: `haiti-brief/2026-12-01/HaitiBrief_Thumb_L21_A.jpg` — https://github.com/sanemelj/FNMHQ-Faceless-/raw/main/haiti-brief/2026-12-01/HaitiBrief_Thumb_L21_A.jpg
+- Kòmantè pin: `Sources: Nayib Bukele on X (Nov. 29 and 30, 2026); EFE; UN spokesperson, via Al Jazeera; The Washington Post (Nov. 29, 2026); Reuters; Fox News; Latin Times; Prime Minister Alix Didier Fils-Aimé on X (Nov. 30); Haitian National Police (DICOP) communiqué; Haitian Times; Haiti Herald; Gazette Haiti. Videos: Nayib Bukele on X; Alix Didier Fils-Aimé on X. Maps: © OpenStreetMap contributors.`
+
+**Tit:**
+```
+Bukele Just Swapped Troops in Haiti. Who Do They Answer To?
+```
+**Deskripsyon:**
+```
+El Salvador's president, Nayib Bukele, says 96 of the 2,500 Salvadoran soldiers deployed in Haiti chose to go home, 5,119 volunteered to replace them, and the 96 selected are already in Haiti. Those are his own figures. But who gives these troops their orders? A UN spokesperson says most of them are not part of the UN-backed Gang Suppression Force, and The Washington Post reports they fight independently of it — including an armed standoff with the force's own troops after a gang attack north of the airport. We also look at the armed robot seen in Bukele's videos, Monday's joint operation in Ti Lapli's Maranatha stronghold, and the 665 new soldiers who just joined Haiti's own army.
+
+Sources: Nayib Bukele on X (Nov. 29 and 30, 2026); EFE; UN spokesperson, via Al Jazeera; The Washington Post (Nov. 29, 2026); Reuters; Fox News; Latin Times; Prime Minister Alix Didier Fils-Aimé on X; Haitian National Police (DICOP) communiqué; Haitian Times; Haiti Herald; Gazette Haiti.
+Videos: Nayib Bukele on X; Alix Didier Fils-Aimé on X. Maps: © OpenStreetMap contributors.
+
+#Haiti #ElSalvador #Bukele
+```
+**Tags:**
+```
+Haiti, El Salvador, Bukele, Nayib Bukele, Salvadoran troops in Haiti, Gang Suppression Force, Haiti gangs, Washington Post, robot dog, Ti Lapli, Maranatha, Grand Ravine, Haitian army, FAd'H, Port-au-Prince, Haiti news, Haiti Brief
 ```
