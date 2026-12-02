@@ -3,7 +3,7 @@
 | Lè (ET) | Kòd | Videyo | Estati |
 |---|---|---|---|
 | 9:00 AM | hb-S50 | "Haiti Just Hit a Record: 1.5 Million People Displaced" (Short 1:02) | ✅ PARE |
-| 6:00 PM | hb-S51 | Pwosè an mas El Salvador (563 Barrio 18) — SI gen videyo ofisyèl | ⏳ AP CHÈCHE |
+| 6:00 PM | — | Pwosè an mas El Salvador ANILE (yon konkiran pran ang lan anvan) — slot la louvri sèlman si gen evènman ak videyo ofisyèl | ❌ ANILE |
 | — | — | Pa gen long-form jodi a (jou san gwo evènman ak videyo ofisyèl — règ C) | — |
 
 ---
