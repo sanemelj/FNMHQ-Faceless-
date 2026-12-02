@@ -4,6 +4,7 @@
 |---|---|---|---|
 | 9:00 AM | hb-S50 | "Haiti Just Hit a Record: 1.5 Million People Displaced" (Short 1:02) | ✅ PARE |
 | 6:00 PM | — | Pwosè an mas El Salvador ANILE (yon konkiran pran ang lan anvan) — slot la louvri sèlman si gen evènman ak videyo ofisyèl | ❌ ANILE |
+| 9:00 PM | — | Kafou + HUEH ANILE (18:48): pòs X PM nan (status 2128194852626092535) gen FOTO sèlman, pa videyo; okenn videyo ofisyèl PNH/FAES/MSPP pa jwenn — nou pa fè Short san footage ofisyèl | ❌ ANILE |
 | — | — | Pa gen long-form jodi a (jou san gwo evènman ak videyo ofisyèl — règ C) | — |
 
 ---
