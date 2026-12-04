@@ -4,7 +4,7 @@
 |---|---|---|---|
 | 12:58 AM | hb-S53? | "First Toll in Carrefour: 14 Killed in Bizoton Drone Strike" (Short 0:36, vUwkhkEX5pQ) — poste dirèkteman sou chèn nan (pa nan KIT sa a) | ✅ LIVE |
 | 9:00 AM | hb-S52 | "Haiti Police Bulldoze Gang Barricades on the Road to Carrefour" (Short ~41 s) | ✅ PARE |
-| — | — | Plafon 2 Short/jou ATEN (12:58 AM + 9 AM). Okenn lòt Short jodi a sof yon evènman BREAKING ak videyo ofisyèl (li ranplase yon slot). | — |
+| — | — | 2 Short jodi a deja (12:58 AM + 9 AM). Si yon nouvèl CHO parèt (BREAKING ak videyo, oswa gwo demann), n ap fè plis — POSTE KOUNYA depi l pare. | — |
 | Depi l pare | — | Long-form: sèlman si gen yon gwo evènman ak footage (FAd'H penitansye, SU, elatriye) — POSTE KOUNYA depi l PARE | ⏳ |
 
 ---
