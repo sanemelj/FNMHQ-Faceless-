@@ -13,7 +13,7 @@
 **Estati:** ✅ PARE · 1080×1920 · videyo OFISYÈL PNH/DICOP "PNH AKTYALITE 154" (dron, wout Lamanten → Pòtoprens, 3 des) · narasyon · mizik fon Monthaholic (YouTube Audio Library) · okenn sivil, okenn kadav · **Altered content: No** · **FB AI label: No** · Related video: **hb-L22** (Ee9A36yPdtU).
 - Video: `haiti-brief/2026-12-04/HaitiBrief_Short_S52_Dec_4.mp4` — https://github.com/sanemelj/FNMHQ-Faceless-/raw/main/haiti-brief/2026-12-04/HaitiBrief_Short_S52_Dec_4.mp4
 - Nòt footage: 2 liy sou penitansye a jwe sou imaj operasyon wout la (pa gen videyo ofisyèl penitansye a ankò) — etikèt sou ekran an di sa klè: "VIDEO: PNH ROAD OP".
-- Kòmantè pin: `Sources: Haitian National Police / DICOP video "PNH Aktyalite 154" (Dec. 3, 2026); Reuters; EFE; Le Nouvelliste. Penitentiary footage was not released; the video shows the police road operation.`
+- Kòmantè pin: `Is the road to Carrefour getting safer? Tell us below.` (pa gen sous nan kòmantè — yo nan deskripsyon an sèlman, Sam 4 des)
 
 **Tit:**
 ```
@@ -44,7 +44,7 @@ Haiti, Haiti police, PNH, Carrefour, Lamentin, Port-au-Prince, gang barricades, 
 **Estati:** ✅ PARE · 1080×1920 · videyo OFISYÈL FAd'H (@forcesarmeesdhaiti, 3 des — lyen Kai a) · tèks franse FAd'H la kache anba soutit nou yo, logo FAd'H la rete · narasyon · mizik fon Monthaholic · okenn sivil, okenn kadav · **Altered content: No** · **FB AI label: No** · Related video: **hb-L22** (Ee9A36yPdtU).
 - Video: `haiti-brief/2026-12-04/HaitiBrief_Short_S54_Dec_4.mp4` — https://github.com/sanemelj/FNMHQ-Faceless-/raw/main/haiti-brief/2026-12-04/HaitiBrief_Short_S54_Dec_4.mp4
 - Poukisa yon 3yèm Short: nouvèl Kafou a se sa ki pi cho; videyo ofisyèl FAd'H la nouvo (premye fwa nou wè anndan penitansye a depi 2024). Règ Saneme 4 des: plis videyo lè nouvèl la cho.
-- Kòmantè pin: `Sources: Armed Forces of Haiti (FAd'H) video, Dec. 3, 2026; Le Nouvelliste; AFP; Rezo Nòdwès; AP (2024 breakout). Video: FAd'H.`
+- Kòmantè pin: `Should the army stay at the National Penitentiary? Tell us below.` (pa gen sous nan kòmantè — yo nan deskripsyon an sèlman, Sam 4 des)
 
 **Tit:**
 ```
@@ -75,7 +75,7 @@ Haiti, Haitian army, FAd'H, Forces Armées d'Haïti, National Penitentiary, Port
 **Estati:** ✅ PARE 13:37 ET — 7 klip A1–A7 Kai yo pase QC (mo pou mo, pa gen fraz double, rad L5, okenn fo tèks), 4:46, 56 MB, -15 LUFS. Gen Part 4 "The bigger picture" (komite Outre-mer + CARICOM). · 1920×1080 · YouTube sèlman · **Altered content: Yes** (Claire & Marc) · Playlist: Haiti Brief · End screen: hb-L22 + abòne · PA GEN CHAPIT nan deskripsyon.
 - Video: `haiti-brief/2026-12-04/HaitiBrief_LongForm_L24_Dec_4.mp4`
 - Thumbnail A: `haiti-brief/2026-12-04/HaitiBrief_Thumb_L24_A.jpg` · B (pou tès A/B): `HaitiBrief_Thumb_L24_B.jpg`
-- Kòmantè pin: `Should France pay back what Haiti paid in 1825? Tell us below. Sources: Assemblée nationale; Haitian Times (Dec. 3, 2026); LCP; HaitiLibre; Government of Haiti statement (via HaitiLibre); NBC News; Élysée (April 17, 2025); Le Nouvelliste; AFP (via ICI, Dec. 3, 2026); Jamaica Observer / CMC (April 14, 2025).`
+- Kòmantè pin: `Should France pay back what Haiti paid in 1825? Tell us below.` (pa gen sous nan kòmantè — yo nan deskripsyon an sèlman, Sam 4 des)
 
 **Tit:**
 ```
