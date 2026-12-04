@@ -6,7 +6,7 @@
 | 9:00 AM | hb-S52 | "Haiti Police Bulldoze Gang Barricades on the Road to Carrefour" (Short ~41 s) | ✅ PARE |
 | **POSTE KOUNYA** | hb-S54 | "Haiti's Army Walks Back Into the Prison Gangs Emptied in 2024" (Short ~44 s) | ✅ PARE |
 | — | — | 2 Short jodi a deja (12:58 AM + 9 AM). Si yon nouvèl CHO parèt (BREAKING ak videyo, oswa gwo demann), n ap fè plis — POSTE KOUNYA depi l pare. | — |
-| **POSTE KOUNYA lè l PARE** | hb-L24 | "France Just Voted on Haiti's 1825 Ransom. Will Haiti Get Its Money Back?" (long-form ~3:50, YouTube sèlman) | ⏳ ap tann klip A1–A7 Kai |
+| **POSTE KOUNYA lè l PARE** | hb-L24 | "France Just Voted on Haiti's 1825 Ransom. Will Haiti Get Its Money Back?" (long-form ~4:50, YouTube sèlman) | ⏳ ap tann klip A1–A7 Kai |
 
 ---
 ## 9:00 AM ET · VANDREDI 4 DES · SHORT hb-S52 (AYITI) · ~0:41 · "Haiti Police Bulldoze Gang Barricades on the Road to Carrefour"
@@ -71,11 +71,11 @@ Haiti, Haitian army, FAd'H, Forces Armées d'Haïti, National Penitentiary, Port
 
 ---
 
-## POSTE KOUNYA LÈ L PARE · VANDREDI 4 DES · LONG-FORM hb-L24 · ~3:50 · "France Just Voted on Haiti's 1825 Ransom. Will Haiti Get Its Money Back?"
-**Estati:** ⏳ kò videyo a fini (narasyon + grafik + foto lisansye); ap tann 7 klip avatar A1–A7 (`anchor/2026-12-04_reparations_long/`). Claude ap mete ✅ PARE isit la lè MP4 la nan repo a. · 1920×1080 · YouTube sèlman · **Altered content: Yes** (Claire & Marc) · Playlist: Haiti Brief · End screen: hb-L22 + abòne · PA GEN CHAPIT nan deskripsyon.
+## POSTE KOUNYA LÈ L PARE · VANDREDI 4 DES · LONG-FORM hb-L24 · ~4:50 · "France Just Voted on Haiti's 1825 Ransom. Will Haiti Get Its Money Back?"
+**Estati:** ⏳ kò videyo a fini (narasyon + grafik + foto lisansye) + **Part 4 "The bigger picture"** (komite Outre-mer + CARICOM, règ Sam 4 des: long-form pi long ak menm sijè a); ap tann 7 klip avatar A1–A7 (`anchor/2026-12-04_reparations_long/`). Claude ap mete ✅ PARE isit la lè MP4 la nan repo a. · 1920×1080 · YouTube sèlman · **Altered content: Yes** (Claire & Marc) · Playlist: Haiti Brief · End screen: hb-L22 + abòne · PA GEN CHAPIT nan deskripsyon.
 - Video: `haiti-brief/2026-12-04/HaitiBrief_LongForm_L24_Dec_4.mp4` (pa la ankò)
 - Thumbnail A: `haiti-brief/2026-12-04/HaitiBrief_Thumb_L24_A.jpg` · B (pou tès A/B): `HaitiBrief_Thumb_L24_B.jpg`
-- Kòmantè pin: `Should France pay back what Haiti paid in 1825? Tell us below. Sources: Assemblée nationale; Haitian Times (Dec. 3, 2026); LCP; HaitiLibre; Government of Haiti statement (via HaitiLibre); NBC News; Élysée (April 17, 2025); Le Nouvelliste.`
+- Kòmantè pin: `Should France pay back what Haiti paid in 1825? Tell us below. Sources: Assemblée nationale; Haitian Times (Dec. 3, 2026); LCP; HaitiLibre; Government of Haiti statement (via HaitiLibre); NBC News; Élysée (April 17, 2025); Le Nouvelliste; AFP (via ICI, Dec. 3, 2026); Jamaica Observer / CMC (April 14, 2025).`
 
 **Tit:**
 ```
@@ -85,12 +85,14 @@ France Just Voted on Haiti's 1825 Ransom. Will Haiti Get Its Money Back?
 ```
 France's National Assembly adopted a bill on Dec. 3, 2026, that would create a Franco-Haitian committee to assess the sums tied to the indemnity France imposed on Haiti in 1825 — 150 million gold francs demanded in exchange for recognizing Haiti's independence — and to study ways to return them to the Haitian people. The vote was 134 in favor, none against and 49 abstentions. Nothing is paid yet: the bill creates committees, not payments, and it still has to pass the French Senate, where its chances are uncertain. Haiti's Prime Minister Alix Didier Fils-Aimé welcomed the vote as a significant step.
 
-Sources: Assemblée nationale; Haitian Times (Dec. 3, 2026); LCP; HaitiLibre; Government of Haiti statement (via HaitiLibre); NBC News; Élysée (April 17, 2025); Le Nouvelliste.
+The same bill also covers France's overseas territories: a separate committee would assess the harm from France's role in the slave trade and slavery, with 18 months to deliver a public report. And the Haiti question goes beyond France: CARICOM's secretary-general, Carla Barnett, told a U.N. forum in April 2025 that reparations for Haiti remain central to the Caribbean's reparations claim.
+
+Sources: Assemblée nationale; Haitian Times (Dec. 3, 2026); LCP; HaitiLibre; Government of Haiti statement (via HaitiLibre); NBC News; Élysée (April 17, 2025); Le Nouvelliste; AFP (via ICI, Dec. 3, 2026); Jamaica Observer / CMC (April 14, 2025).
 Photos: Citadelle Laferrière (file, 1958) — David Pirmann, CC BY 2.0; Sans-Souci Palace — travelmag.com, CC BY 2.0; Port-au-Prince — MichelleWalz, CC BY 2.0; French Senate, Palais du Luxembourg — Moonik, CC BY-SA 3.0 (Wikimedia Commons); Haiti's Act of Independence, 1804 — public domain (Wikimedia Commons). Music: YouTube Audio Library.
 
 #Haiti #France #Reparations
 ```
 **Tags:**
 ```
-Haiti, France, reparations, Haiti reparations, 1825 indemnity, Haiti ransom, double debt, Haiti independence debt, French National Assembly, Assemblée nationale, Steevy Gustave, French Senate, Charles X, Jean-Pierre Boyer, Alix Didier Fils-Aimé, Haiti France restitution, Haiti news, Haiti Brief
+Haiti, France, reparations, Haiti reparations, 1825 indemnity, Haiti ransom, double debt, Haiti independence debt, French National Assembly, Assemblée nationale, Steevy Gustave, French Senate, Charles X, Jean-Pierre Boyer, Alix Didier Fils-Aimé, Haiti France restitution, slavery reparations, French overseas territories, CARICOM, CARICOM reparations, Carla Barnett, Haiti news, Haiti Brief
 ```
