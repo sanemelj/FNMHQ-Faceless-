@@ -13,7 +13,7 @@
 **Estati:** ✅ PARE · 1080×1920 · videyo OFISYÈL PNH/DICOP "PNH AKTYALITE 154" (dron, wout Lamanten → Pòtoprens, 3 des) · narasyon · mizik fon Monthaholic (YouTube Audio Library) · okenn sivil, okenn kadav · **Altered content: No** · **FB AI label: No** · Related video: **hb-L22** (Ee9A36yPdtU).
 - Video: `haiti-brief/2026-12-04/HaitiBrief_Short_S52_Dec_4.mp4` — https://github.com/sanemelj/FNMHQ-Faceless-/raw/main/haiti-brief/2026-12-04/HaitiBrief_Short_S52_Dec_4.mp4
 - Nòt footage: 2 liy sou penitansye a jwe sou imaj operasyon wout la (pa gen videyo ofisyèl penitansye a ankò) — etikèt sou ekran an di sa klè: "VIDEO: PNH ROAD OP".
-- Kòmantè pin: `Is the road to Carrefour getting safer? Tell us below.` (pa gen sous nan kòmantè — yo nan deskripsyon an sèlman, Sam 4 des)
+- Kòmantè pin: `Is the road to Carrefour getting safer? Tell us below.`
 
 **Tit:**
 ```
@@ -21,9 +21,9 @@ Haiti Police Bulldoze Gang Barricades on the Road to Carrefour #Shorts
 ```
 **Deskripsyon:**
 ```
-Haitian police and a government task force patrolled from Lamentin to Port-au-Prince in armored vehicles, in drone video released Thursday, Dec. 3, by the police communications office (DICOP). Police say they tore down gang barricades and the toll posts gangs used to charge drivers on the main road into Carrefour. The operation follows the joint sea landing in Carrefour by Salvadoran troops and Haitian forces on Dec. 2.
+Haitian police and a government task force drove armored vehicles from Lamentin to Port-au-Prince in drone video the police communications office (DICOP) released on Thursday, Dec. 3. Police say they tore down gang barricades and the toll posts gangs used to charge drivers on the main road into Carrefour. The operation follows the Dec. 2 sea landing in Carrefour by Salvadoran troops and Haitian forces.
 
-Haiti's armed forces (FAd'H) also say they retook the National Penitentiary in downtown Port-au-Prince, the country's largest prison, which gangs had held since the March 2024 mass breakout, and set up a forward post there.
+Haiti's armed forces (FAd'H) also say they retook the National Penitentiary in downtown Port-au-Prince and set up a forward post there. Gangs had held the country's largest prison since the mass breakout of March 2024.
 
 Sources: Haitian National Police / DICOP (Dec. 3, 2026); Reuters; EFE; Le Nouvelliste. Video: PNH / DICOP.
 #Haiti #Carrefour #PortauPrince
@@ -44,7 +44,7 @@ Haiti, Haiti police, PNH, Carrefour, Lamentin, Port-au-Prince, gang barricades, 
 **Estati:** ✅ PARE · 1080×1920 · videyo OFISYÈL FAd'H (@forcesarmeesdhaiti, 3 des — lyen Kai a) · tèks franse FAd'H la kache anba soutit nou yo, logo FAd'H la rete · narasyon · mizik fon Monthaholic · okenn sivil, okenn kadav · **Altered content: No** · **FB AI label: No** · Related video: **hb-L22** (Ee9A36yPdtU).
 - Video: `haiti-brief/2026-12-04/HaitiBrief_Short_S54_Dec_4.mp4` — https://github.com/sanemelj/FNMHQ-Faceless-/raw/main/haiti-brief/2026-12-04/HaitiBrief_Short_S54_Dec_4.mp4
 - Poukisa yon 3yèm Short: nouvèl Kafou a se sa ki pi cho; videyo ofisyèl FAd'H la nouvo (premye fwa nou wè anndan penitansye a depi 2024). Règ Saneme 4 des: plis videyo lè nouvèl la cho.
-- Kòmantè pin: `Should the army stay at the National Penitentiary? Tell us below.` (pa gen sous nan kòmantè — yo nan deskripsyon an sèlman, Sam 4 des)
+- Kòmantè pin: `Should the army stay at the National Penitentiary? Tell us below.`
 
 **Tit:**
 ```
@@ -52,9 +52,9 @@ Haiti's Army Walks Back Into the Prison Gangs Emptied in 2024 #Shorts
 ```
 **Deskripsyon:**
 ```
-Haiti's armed forces (FAd'H) say they have taken control of the National Penitentiary in downtown Port-au-Prince to set up a forward post, and that troops are staying on site. Their video, released Dec. 3, shows soldiers moving through the gutted, fire-blackened prison, with armored vehicles on site.
+Haiti's armed forces (FAd'H) say they have taken the National Penitentiary in downtown Port-au-Prince as a forward post, and troops are staying there. Their video, released Dec. 3, shows soldiers walking through the burned-out prison, with armored vehicles on site.
 
-Armed gangs stormed the penitentiary in March 2024 and thousands of inmates escaped; it has been abandoned since. The move comes as Haitian police, soldiers and Salvadoran troops push into Carrefour, and as Haiti plans new prisons with El Salvador.
+Armed gangs stormed the penitentiary in March 2024 and thousands of inmates escaped. It has stood empty since. Haitian police, soldiers and Salvadoran troops are now pushing into Carrefour, and Haiti is planning new prisons with El Salvador.
 
 Sources: Armed Forces of Haiti (Dec. 3, 2026); Le Nouvelliste; AFP; Rezo Nòdwès; AP. Video: FAd'H.
 #Haiti #PortauPrince #FAdH
@@ -75,7 +75,7 @@ Haiti, Haitian army, FAd'H, Forces Armées d'Haïti, National Penitentiary, Port
 **Estati:** ✅ PARE 13:37 ET — 7 klip A1–A7 Kai yo pase QC (mo pou mo, pa gen fraz double, rad L5, okenn fo tèks), 4:46, 56 MB, -15 LUFS. Gen Part 4 "The bigger picture" (komite Outre-mer + CARICOM). · 1920×1080 · YouTube sèlman · **Altered content: Yes** (Claire & Marc) · Playlist: Haiti Brief · End screen: hb-L22 + abòne · PA GEN CHAPIT nan deskripsyon.
 - Video: `haiti-brief/2026-12-04/HaitiBrief_LongForm_L24_Dec_4.mp4`
 - Thumbnail A: `haiti-brief/2026-12-04/HaitiBrief_Thumb_L24_A.jpg` · B (pou tès A/B): `HaitiBrief_Thumb_L24_B.jpg`
-- Kòmantè pin: `Should France pay back what Haiti paid in 1825? Tell us below.` (pa gen sous nan kòmantè — yo nan deskripsyon an sèlman, Sam 4 des)
+- Kòmantè pin: `Should France pay back what Haiti paid in 1825? Tell us below.`
 
 **Tit:**
 ```
@@ -83,12 +83,16 @@ France Just Voted on Haiti's 1825 Ransom. Will Haiti Get Its Money Back?
 ```
 **Deskripsyon:**
 ```
-France's National Assembly adopted a bill on Dec. 3, 2026, that would create a Franco-Haitian committee to assess the sums tied to the indemnity France imposed on Haiti in 1825 — 150 million gold francs demanded in exchange for recognizing Haiti's independence — and to study ways to return them to the Haitian people. The vote was 134 in favor, none against and 49 abstentions. Nothing is paid yet: the bill creates committees, not payments, and it still has to pass the French Senate, where its chances are uncertain. Haiti's Prime Minister Alix Didier Fils-Aimé welcomed the vote as a significant step.
+France's National Assembly adopted a bill on Dec. 3, 2026, to set up a Franco-Haitian committee. It would assess the money tied to the indemnity France imposed on Haiti in 1825, when it demanded 150 million gold francs to recognize Haiti's independence, and study ways to return it to the Haitian people. The vote was 134 in favor, none against, with 49 abstentions.
 
-The same bill also covers France's overseas territories: a separate committee would assess the harm from France's role in the slave trade and slavery, with 18 months to deliver a public report. And the Haiti question goes beyond France: CARICOM's secretary-general, Carla Barnett, told a U.N. forum in April 2025 that reparations for Haiti remain central to the Caribbean's reparations claim.
+No money has been paid. The bill sets up committees only, and it still has to pass the French Senate, where its chances are uncertain. Haiti's Prime Minister Alix Didier Fils-Aimé welcomed the vote as a significant step.
+
+The bill also covers France's overseas territories. A second committee would assess the harm done by France's role in the slave trade and slavery, and deliver a public report within 18 months.
+
+In April 2025, CARICOM's secretary-general, Carla Barnett, told a U.N. forum that reparations for Haiti remain central to the Caribbean's reparations claim.
 
 Sources: Assemblée nationale; Haitian Times (Dec. 3, 2026); LCP; HaitiLibre; Government of Haiti statement (via HaitiLibre); NBC News; Élysée (April 17, 2025); Le Nouvelliste; AFP (via ICI, Dec. 3, 2026); Jamaica Observer / CMC (April 14, 2025).
-Photos: Citadelle Laferrière (file, 1958) — David Pirmann, CC BY 2.0; Sans-Souci Palace — travelmag.com, CC BY 2.0; Port-au-Prince — MichelleWalz, CC BY 2.0; French Senate, Palais du Luxembourg — Moonik, CC BY-SA 3.0 (Wikimedia Commons); Haiti's Act of Independence, 1804 — public domain (Wikimedia Commons). Music: YouTube Audio Library.
+Photos: Citadelle Laferrière (file, 1958): David Pirmann, CC BY 2.0; Sans-Souci Palace: travelmag.com, CC BY 2.0; Port-au-Prince: MichelleWalz, CC BY 2.0; French Senate, Palais du Luxembourg: Moonik, CC BY-SA 3.0 (Wikimedia Commons); Haiti's Act of Independence, 1804: public domain (Wikimedia Commons). Music: YouTube Audio Library.
 
 #Haiti #France #Reparations
 ```
