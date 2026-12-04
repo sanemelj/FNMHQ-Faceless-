@@ -6,7 +6,7 @@
 | 9:00 AM | hb-S52 | "Haiti Police Bulldoze Gang Barricades on the Road to Carrefour" (Short ~41 s) | ✅ PARE |
 | **POSTE KOUNYA** | hb-S54 | "Haiti's Army Walks Back Into the Prison Gangs Emptied in 2024" (Short ~44 s) | ✅ PARE |
 | — | — | 2 Short jodi a deja (12:58 AM + 9 AM). Si yon nouvèl CHO parèt (BREAKING ak videyo, oswa gwo demann), n ap fè plis — POSTE KOUNYA depi l pare. | — |
-| **POSTE KOUNYA lè l PARE** | hb-L24 | "France Just Voted on Haiti's 1825 Ransom. Will Haiti Get Its Money Back?" (long-form ~4:50, YouTube sèlman) | ⏳ ap tann klip A1–A7 Kai |
+| **POSTE KOUNYA** | hb-L24 | "France Just Voted on Haiti's 1825 Ransom. Will Haiti Get Its Money Back?" (long-form 4:46, YouTube sèlman) | ✅ PARE |
 
 ---
 ## 9:00 AM ET · VANDREDI 4 DES · SHORT hb-S52 (AYITI) · ~0:41 · "Haiti Police Bulldoze Gang Barricades on the Road to Carrefour"
@@ -71,9 +71,9 @@ Haiti, Haitian army, FAd'H, Forces Armées d'Haïti, National Penitentiary, Port
 
 ---
 
-## POSTE KOUNYA LÈ L PARE · VANDREDI 4 DES · LONG-FORM hb-L24 · ~4:50 · "France Just Voted on Haiti's 1825 Ransom. Will Haiti Get Its Money Back?"
-**Estati:** ⏳ kò videyo a fini (narasyon + grafik + foto lisansye) + **Part 4 "The bigger picture"** (komite Outre-mer + CARICOM, règ Sam 4 des: long-form pi long ak menm sijè a); ap tann 7 klip avatar A1–A7 (`anchor/2026-12-04_reparations_long/`). Claude ap mete ✅ PARE isit la lè MP4 la nan repo a. · 1920×1080 · YouTube sèlman · **Altered content: Yes** (Claire & Marc) · Playlist: Haiti Brief · End screen: hb-L22 + abòne · PA GEN CHAPIT nan deskripsyon.
-- Video: `haiti-brief/2026-12-04/HaitiBrief_LongForm_L24_Dec_4.mp4` (pa la ankò)
+## ✅ PARE · POSTE KOUNYA · VANDREDI 4 DES · LONG-FORM hb-L24 · 4:46 · "France Just Voted on Haiti's 1825 Ransom. Will Haiti Get Its Money Back?"
+**Estati:** ✅ PARE 13:37 ET — 7 klip A1–A7 Kai yo pase QC (mo pou mo, pa gen fraz double, rad L5, okenn fo tèks), 4:46, 56 MB, -15 LUFS. Gen Part 4 "The bigger picture" (komite Outre-mer + CARICOM). · 1920×1080 · YouTube sèlman · **Altered content: Yes** (Claire & Marc) · Playlist: Haiti Brief · End screen: hb-L22 + abòne · PA GEN CHAPIT nan deskripsyon.
+- Video: `haiti-brief/2026-12-04/HaitiBrief_LongForm_L24_Dec_4.mp4`
 - Thumbnail A: `haiti-brief/2026-12-04/HaitiBrief_Thumb_L24_A.jpg` · B (pou tès A/B): `HaitiBrief_Thumb_L24_B.jpg`
 - Kòmantè pin: `Should France pay back what Haiti paid in 1825? Tell us below. Sources: Assemblée nationale; Haitian Times (Dec. 3, 2026); LCP; HaitiLibre; Government of Haiti statement (via HaitiLibre); NBC News; Élysée (April 17, 2025); Le Nouvelliste; AFP (via ICI, Dec. 3, 2026); Jamaica Observer / CMC (April 14, 2025).`
 
