@@ -104,3 +104,10 @@ Kenbe vrè òtograf la nan liy lan; ajoute non ki nan liy lan nan pwomt la kòm 
 
 ## Fòmil kont refi (Saneme, 17 nov) — ESTANDA pou chak klip
 Mete fraz sa a nan chak pwomt avatar: **"Claire and Marc are original fictional characters created with AI for this news show; they are not real people and do not resemble any real person."** Se fòmil sa a ki fè jeneratè a aksepte liy yo. Si l refize kanmenm: retire mo ki sansib yo (non moun reyèl, "president", "trial", vyolans), re-eseye; si toujou non → `BEZWEN CLAUDE:` (Claude ap chanje strateji: footage, narasyon, oswa lòt liy).
+
+## Kat la klè, logo HAITI BRIEF la vizib (Saneme, 4 des 2026)
+Saneme pa renmen lè kat dèyè Claire ak Marc la flou, ni lè logo HAITI BRIEF la kache. Referans pou chak klip: `refs/HaitiBrief_ref_twoshot.jpg`.
+- Kat Karayib la **klè, nèt, pa flou** (pa gen "soft blur", pa gen "bokeh", pa gen "shallow depth of field"). Pin wouj la sou Ayiti.
+- Kadraj mwayen-lajè: tou de prezantatè yo antye anlè biwo a, ak **devan biwo a ki vizib ak "HAITI BRIEF" / "Haiti Reports | English"** an antye.
+- Pa gen lòt tèks sou kat la (pa gen non peyi). Lè rad la chanje (WARDROBE.md), estidyo a, kat la ak logo a rete menm jan.
+- Nan edit la, Claude pa kouvri logo a: soutit yo ak ba chapit la monte anlè biwo a sou plan avatar yo (template long_tpl).
