@@ -1,4 +1,4 @@
 hb-S52 | 9:00 AM ET | YouTube: https://youtube.com/shorts/y3MgHUm1B0Y (LIVE 9:00 AM ET) | FB: https://facebook.com/reel/1696537332072304/ (pibliye 09:25 ET — fenèt pwograme 10 min te pase, pibliye touswit) | FB AI label: No
 hb-S53 | 12:58 AM ET (poste pa Kai sou lòd dirèk Saneme "Postel" 3 des 11:55 PM CST — kredi Claude te fini) | YouTube: https://youtube.com/shorts/vUwkhkEX5pQ | FB: https://facebook.com/reel/1005462239279754/ (post 122110397025556692, Paj Haiti Brief) | FB AI label: No | Sous chif 14 la: Le P'tit Journal Haïti (3 des) — règ Saneme 3 des: yon sèl sous jounal serye sifi, pa tann 2 sous
 hb-S54 | POSTE KOUNYA (pare 10:30 ET) | YouTube: https://youtube.com/shorts/3PznmqLdpE8 (LIVE 10:51 ET) | FB: https://facebook.com/reel/4538557599741349/ (post 122110628943556692) | FB AI label: No
-- hb-L24 (long-form, YouTube sèlman): YouTube: https://youtu.be/dRZBTEFAYL0 (LIVE 13:53 ET, jwenn pa API — Claude)
+- hb-L24 (long-form, YouTube sèlman): YouTube: https://www.youtube.com/watch?v=dRZBTEFAYL0 (LIVE ~1:54 PM ET) | FB: — (YouTube sèlman) | Altered content: Yes | Kòmantè pin: an plas | End screen: hb-L22 + abòne (verifye) | Okenn avètisman copyright
