@@ -4,6 +4,7 @@
 |---|---|---|---|
 | 12:58 AM | hb-S53? | "First Toll in Carrefour: 14 Killed in Bizoton Drone Strike" (Short 0:36, vUwkhkEX5pQ) — poste dirèkteman sou chèn nan (pa nan KIT sa a) | ✅ LIVE |
 | 9:00 AM | hb-S52 | "Haiti Police Bulldoze Gang Barricades on the Road to Carrefour" (Short ~41 s) | ✅ PARE |
+| **POSTE KOUNYA** | hb-S54 | "Haiti's Army Walks Back Into the Prison Gangs Emptied in 2024" (Short ~44 s) | ✅ PARE |
 | — | — | 2 Short jodi a deja (12:58 AM + 9 AM). Si yon nouvèl CHO parèt (BREAKING ak videyo, oswa gwo demann), n ap fè plis — POSTE KOUNYA depi l pare. | — |
 | Depi l pare | — | Long-form: sèlman si gen yon gwo evènman ak footage (FAd'H penitansye, SU, elatriye) — POSTE KOUNYA depi l PARE | ⏳ |
 
@@ -37,3 +38,33 @@ Haitian police bulldozed gang barricades and toll posts on the main road into Ca
 Haiti, Haiti police, PNH, Carrefour, Lamentin, Port-au-Prince, gang barricades, National Penitentiary, FAd'H, Haitian army, Task Force, El Salvador, Bukele, Haiti news, Haiti Brief
 ```
 ---
+
+---
+## POSTE KOUNYA · VANDREDI 4 DES · SHORT hb-S54 (AYITI) · ~0:44 · "Haiti's Army Walks Back Into the Prison Gangs Emptied in 2024"
+**Estati:** ✅ PARE · 1080×1920 · videyo OFISYÈL FAd'H (@forcesarmeesdhaiti, 3 des — lyen Kai a) · tèks franse FAd'H la kache anba soutit nou yo, logo FAd'H la rete · narasyon · mizik fon Monthaholic · okenn sivil, okenn kadav · **Altered content: No** · **FB AI label: No** · Related video: **hb-L22** (Ee9A36yPdtU).
+- Video: `haiti-brief/2026-12-04/HaitiBrief_Short_S54_Dec_4.mp4` — https://github.com/sanemelj/FNMHQ-Faceless-/raw/main/haiti-brief/2026-12-04/HaitiBrief_Short_S54_Dec_4.mp4
+- Poukisa yon 3yèm Short: nouvèl Kafou a se sa ki pi cho; videyo ofisyèl FAd'H la nouvo (premye fwa nou wè anndan penitansye a depi 2024). Règ Saneme 4 des: plis videyo lè nouvèl la cho.
+- Kòmantè pin: `Sources: Armed Forces of Haiti (FAd'H) video, Dec. 3, 2026; Le Nouvelliste; AFP; Rezo Nòdwès; AP (2024 breakout). Video: FAd'H.`
+
+**Tit:**
+```
+Haiti's Army Walks Back Into the Prison Gangs Emptied in 2024 #Shorts
+```
+**Deskripsyon:**
+```
+Haiti's armed forces (FAd'H) say they have taken control of the National Penitentiary in downtown Port-au-Prince to set up a forward post, and that troops are staying on site. Their video, released Dec. 3, shows soldiers moving through the gutted, fire-blackened prison, with armored vehicles on site.
+
+Armed gangs stormed the penitentiary in March 2024 and thousands of inmates escaped; it has been abandoned since. The move comes as Haitian police, soldiers and Salvadoran troops push into Carrefour, and as Haiti plans new prisons with El Salvador.
+
+Sources: Armed Forces of Haiti (Dec. 3, 2026); Le Nouvelliste; AFP; Rezo Nòdwès; AP. Video: FAd'H.
+#Haiti #PortauPrince #FAdH
+```
+**Facebook (Reel, Haiti Brief):**
+```
+Haiti's army is back inside the National Penitentiary, the prison gangs emptied in March 2024. Its own video shows the gutted cell blocks; troops are staying.
+#Haiti #PortauPrince #FAdH
+```
+**Tags:**
+```
+Haiti, Haitian army, FAd'H, Forces Armées d'Haïti, National Penitentiary, Port-au-Prince, prison, 2024 jailbreak, Carrefour, El Salvador, Bukele, Haiti gangs, Haiti news, Haiti Brief
+```
