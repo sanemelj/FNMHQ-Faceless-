@@ -38,7 +38,7 @@ Haiti, Barbecue, Jimmy Cherizier, Viv Ansanm, gun trafficking, Florida guns Hait
 ---
 
 ## ✅ PARE · POSTE KOUNYA (omwen 1 h apre S55) · SAMDI 5 DES · LONG-FORM hb-L25 · 4:29 · "Florida Guns Reached Barbecue. Now Bukele's Troops Are in Carrefour"
-**Estati:** ✅ PARE 06:35 ET · 1920×1080 · 66 MB · -15 LUFS · footage reyèl (gouvènman Salvador 3 des, PNH/DICOP, FAd'H) + kat · PA GEN avatar · YouTube sèlman · **Altered content: No** · Playlist: Haiti Brief · End screen: hb-L22 + abòne · PA GEN CHAPIT nan deskripsyon.
+**Estati:** ✅ PARE 06:24 ET · 1920×1080 · 66 MB · -15 LUFS · footage reyèl (gouvènman Salvador 3 des, PNH/DICOP, FAd'H) + kat · PA GEN avatar · YouTube sèlman · **Altered content: No** · Playlist: Haiti Brief · End screen: hb-L22 + abòne · PA GEN CHAPIT nan deskripsyon.
 - Video: `haiti-brief/2026-12-05/HaitiBrief_LongForm_L25_Dec_5.mp4` — https://github.com/sanemelj/FNMHQ-Faceless-/raw/main/haiti-brief/2026-12-05/HaitiBrief_LongForm_L25_Dec_5.mp4
 - 5 pati: The landing · Haitian forces · The guns · Hope and questions · What's next (sou ekran sèlman; PA GEN chapit nan deskripsyon)
 - Thumbnail A: `haiti-brief/2026-12-05/HaitiBrief_Thumb_L25_A.jpg` · B (pou tès A/B): `HaitiBrief_Thumb_L25_B.jpg`
