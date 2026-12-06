@@ -1,2 +1,2 @@
-hb-S56 | POSTE KOUNYA | YouTube: — | FB: — | FB AI label: No
-hb-L26 | POSTE KOUNYA (omwen 1 h apre S56) | YouTube: — | FB: — (YouTube sèlman) | Altered content: No
+hb-S56 | POSTE KOUNYA | YouTube: https://www.youtube.com/shorts/L9c1v5lTvbo (6:10 AM ET 6 des) | FB: https://facebook.com/reel/2619659268536250/ (9:42 AM ET 6 des) | FB AI label: No
+hb-L26 | POSTE KOUNYA (omwen 1 h apre S56) | YouTube: https://youtu.be/C-tvIq7wfgQ (9:52 AM ET 6 des) | FB: — (YouTube sèlman) | Altered content: No
