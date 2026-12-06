@@ -4,6 +4,7 @@
 |---|---|---|---|
 | **POSTE KOUNYA** | hb-S56 | "Haiti's Gang Hideouts Had Pools. Families Want to Go Home" (Short) | ✅ PARE |
 | **POSTE KOUNYA** (omwen 1 h apre S56) | hb-L26 | "Haitians Are Going Home. Will the Gangs Come Back?" (long-form 5:34, YouTube sèlman) | ✅ PARE |
+| **POSTE KOUNYA** (omwen 1 h apre L26) | hb-L27 | "Who Is Barbecue? The Haitian Gang Leader Wanted by the U.S." (dokimantè evergreen 7:27, YouTube sèlman) | ✅ PARE |
 
 ---
 ## POSTE KOUNYA · DIMANCH 6 DES · SHORT hb-S56 (AYITI) · "Haiti's Gang Hideouts Had Pools. Families Want to Go Home"
@@ -64,4 +65,43 @@ Video (file footage): Government of El Salvador / Nayib Bukele (Dec. 3, 2026); O
 **Tags:**
 ```
 Haiti, Port-au-Prince, Haiti gangs, going home, displaced Haitians, Haiti shelters, Carrefour, Grand Ravine, Ti Lapli, National Road 5, Gang Suppression Force, Salvadoran troops, Bukele, El Salvador, Vectus Global, Haitian police, Fils-Aime, Haiti news, Haiti Brief
+```
+
+---
+
+## ✅ PARE · POSTE KOUNYA (omwen 1 h apre L26) · DIMANCH 6 DES · DOKIMANTÈ EVERGREEN hb-L27 · 7:27 · "Who Is Barbecue? The Haitian Gang Leader Wanted by the U.S."
+**Estati:** ✅ PARE 11:56 ET · 1920×1080 · 64 MB · dokimantè evergreen (premye nan seri chak semèn) · afich ofisyèl DOJ + FBI, footage FILE ofisyèl (gouvènman Salvadò 3 des, PNH 3 des, FAd'H 3 des, PM 30 nov), tan liy, kat sitasyon · chip FILE ak dat sou chak footage ak afich · PA GEN avatar · YouTube sèlman · **Altered content: No** · Playlist: Haiti Brief · End screen: hb-L25 (ImDInaVw2Js) + abòne · **10 CHAPIT nan deskripsyon** (videyo 7:27).
+- Video: `haiti-brief/2026-12-06/HaitiBrief_LongForm_L27_Dec_6.mp4` — https://github.com/sanemelj/FNMHQ-Faceless-/raw/main/haiti-brief/2026-12-06/HaitiBrief_LongForm_L27_Dec_6.mp4
+- Thumbnail A: `haiti-brief/2026-12-06/HaitiBrief_Thumb_L27_A.jpg` · B (pou tès A/B): `HaitiBrief_Thumb_L27_B.jpg`
+- Kòmantè pin: `Do you think Barbecue will ever face a court? Tell us below.`
+
+**Tit:**
+```
+Who Is Barbecue? The Haitian Gang Leader Wanted by the U.S.
+```
+**Deskripsyon:**
+```
+The United States is offering up to $5 million for information leading to the arrest or conviction of Jimmy Chérizier, known as Barbecue. This film traces where he came from, how he rose, what he is accused of, and where things stand now.
+
+He was born in Delmas, next to La Saline, and served as an officer in Haiti's National Police before he was fired in December 2018, the AP reported. A United Nations report found at least 26 people were killed in the November 2018 attack on La Saline; the U.S. Treasury later said at least 71 were killed and that Chérizier planned and participated in the attack while a police officer. He has never been tried for it. He went on to lead the G9 alliance in 2020 and became the spokesperson of the Viv Ansanm coalition, which the United States designated a foreign terrorist organization in May 2025. In August 2025 he was indicted in Washington for conspiring to violate U.S. sanctions. In December 2026 the Justice Department said at least two rifles smuggled from Florida had reached him. No government has said where he is today.
+
+Chapters:
+0:00 The $5 million question
+0:31 Where he came from
+1:07 The officer
+1:37 La Saline
+2:10 The G9
+2:55 Fuel and sanctions
+3:27 Viv Ansanm
+4:13 Charges and a reward
+4:55 Delmas 6
+6:01 Bukele and Jamaica
+6:45 What comes next
+
+Sources: United Nations (MINUJUSTH and OHCHR report on La Saline, June 2019); U.S. Treasury (sanctions, Dec. 10, 2020); U.N. Security Council Resolution 2653 (Oct. 21, 2022); U.N. Panel of Experts on Haiti (reports S/2026/241 and S/2026/714); U.S. State Department (terrorist designation, May 2025; reward offer, Aug. 12, 2025); U.S. Justice Department (indictment, Aug. 12, 2025; Casimir sentencing statement, Dec. 4, 2026); FBI wanted poster; The Associated Press; Reuters; Al Jazeera, citing Le Nouvelliste; Le Nouvelliste; WLRN; Miami Herald; AFP; Jamaica Observer (Nov. 29, 2026); Jamaica Constabulary Force.
+Images and video (file): U.S. Justice Department and FBI posters; Government of El Salvador / Nayib Bukele (Dec. 3, 2026); Haitian National Police / DICOP (Dec. 3, 2026); Armed Forces of Haiti (FAd'H, Dec. 3, 2026); Office of the Prime Minister of Haiti (Nov. 30, 2026). Photo "Sunset Port-au-Prince" by MichelleWalz (CC BY 2.0). Music: YouTube Audio Library.
+```
+**Tags:**
+```
+Barbecue, Jimmy Cherizier, Jimmy Barbecue Cherizier, who is Barbecue, Haiti gang leader, Viv Ansanm, G9, La Saline, Haiti gangs, Delmas 6, Haiti documentary, $5 million reward, FBI wanted, Bukele Haiti, El Salvador troops Haiti, Haitian police, Port-au-Prince, Haiti news, Haiti Brief
 ```
