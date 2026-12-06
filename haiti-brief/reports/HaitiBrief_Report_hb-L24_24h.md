@@ -3,7 +3,7 @@
 **Videyo:** "France Just Voted on Haiti's 1825 Ransom. Will Haiti Get Its Money Back?"
 **Lyen:** https://youtu.be/dRZBTEFAYL0
 **Pibliye:** 4 des 2026 ~1:53 PM ET · **Fenèt:** depi piblikasyon ("Since published"), li 5 des 2026 5:29–5:37 PM ET (~27.5 è apre piblikasyon, pa egzakteman 24 è)
-**Sous:** YouTube Studio, chanèl @haitibrief "Haiti Brief | Haiti Reports" (UCDC0nTtd67EJyZM9eHFbMqw), li 5 des 2026 5:29–5:37 PM ET pa Kai (navigatè). Idantite chanèl la verifye anvan lekti a (Saneme L. Joseph, sanemejoseph5@gmail.com).
+**Sous:** YouTube Studio, chanèl @haitibrief "Haiti Brief | Haiti Reports" (UCDC0nTtd67EJyZM9eHFbMqw), li 5 des 2026 5:29–5:37 PM ET pa Kai (navigatè). Idantite chanèl la verifye anvan lekti a (Saneme L. Joseph, [imèl Sam retire]).
 
 | Metrik | Valè |
 |---|---|

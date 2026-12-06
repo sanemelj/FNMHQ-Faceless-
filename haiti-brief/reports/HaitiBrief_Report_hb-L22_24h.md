@@ -3,7 +3,7 @@
 **Videyo:** "El Salvador's Troops Just Landed in Carrefour, by sea — What Happens Next?"
 **Lyen:** https://youtu.be/Ee9A36yPdtU
 **Pibliye:** 3 des 2026 · **Fenèt:** depi piblikasyon ("Since published"), li 5 des 2026 ~00:55 ET (~31 è apre premye pwen done Studio a)
-**Sous:** YouTube Studio, chanèl @haitibrief "Haiti Brief | Haiti Reports" (UCDC0nTtd67EJyZM9eHFbMqw), li 5 des 2026 00:51–00:59 ET pa Kai (navigatè). Idantite chanèl la verifye anvan lekti a (Saneme L. Joseph, sanemejoseph5@gmail.com).
+**Sous:** YouTube Studio, chanèl @haitibrief "Haiti Brief | Haiti Reports" (UCDC0nTtd67EJyZM9eHFbMqw), li 5 des 2026 00:51–00:59 ET pa Kai (navigatè). Idantite chanèl la verifye anvan lekti a (Saneme L. Joseph, [imèl Sam retire]).
 **Nòt sou lè piblikasyon an:** premye pwen done nan grafik Studio a se 3 des 4:42 PM (ET); NOTES te note v3 live 21:17 ET 3 des, epi Claude te atann rapò 24h la vè 17:42 ET 4 des — twa lè sa yo pa koresponn; rapò sa a itilize fenèt "Since published" jan Studio montre l la, li ~00:55 ET 5 des.
 
 | Metrik | Valè |

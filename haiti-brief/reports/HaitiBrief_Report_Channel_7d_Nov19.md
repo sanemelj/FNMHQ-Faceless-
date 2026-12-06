@@ -1,7 +1,7 @@
 # Haiti Brief — Channel Studio Report, Last 7 Days (Nov 12–18, 2026)
 
 - Pulled live from YouTube Studio: Thu Nov 19, 2026, ~07:48–07:53 ET (12:48–12:53 UTC), read-only.
-- Channel verified before reading: **Haiti Brief | Haiti Reports (@Haitibrief)**, channel ID UCDC0nTtd67EJyZM9eHFbMqw, account sanemejoseph5@gmail.com. Studio opened directly on Haiti Brief (not FNMHQ).
+- Channel verified before reading: **Haiti Brief | Haiti Reports (@Haitibrief)**, channel ID UCDC0nTtd67EJyZM9eHFbMqw, account [imèl Sam retire]. Studio opened directly on Haiti Brief (not FNMHQ).
 - Range as shown by Studio: **Nov 12–18, 2026 · Last 7 days**.
 - Screenshots: not attached — all figures below were transcribed exactly as Studio displayed them at the times noted.
 

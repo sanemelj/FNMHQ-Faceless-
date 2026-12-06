@@ -3,7 +3,7 @@
 **Videyo:** "Florida Guns Reached Barbecue. Now Bukele's Troops Are in Carrefour"
 **Lyen:** https://youtu.be/ImDInaVw2Js
 **Pibliye:** 5 des 2026 9:00 AM ET · **Fenèt:** depi piblikasyon ("Since published"), li 6 des 2026 9:57–10:04 AM ET (~25 è apre piblikasyon)
-**Sous:** YouTube Studio, chanèl @haitibrief "Haiti Brief | Haiti Reports" (UCDC0nTtd67EJyZM9eHFbMqw), li 6 des 2026 9:57–10:04 AM ET pa Kai (navigatè). Idantite chanèl la verifye anvan lekti a (Saneme L. Joseph, sanemejoseph5@gmail.com).
+**Sous:** YouTube Studio, chanèl @haitibrief "Haiti Brief | Haiti Reports" (UCDC0nTtd67EJyZM9eHFbMqw), li 6 des 2026 9:57–10:04 AM ET pa Kai (navigatè). Idantite chanèl la verifye anvan lekti a.
 
 | Metrik | Valè |
 |---|---|
