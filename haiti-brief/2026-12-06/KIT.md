@@ -105,3 +105,30 @@ Images and video (file): U.S. Justice Department and FBI posters; Government of 
 ```
 Barbecue, Jimmy Cherizier, Jimmy Barbecue Cherizier, who is Barbecue, Haiti gang leader, Viv Ansanm, G9, La Saline, Haiti gangs, Delmas 6, Haiti documentary, $5 million reward, FBI wanted, Bukele Haiti, El Salvador troops Haiti, Haitian police, Port-au-Prince, Haiti news, Haiti Brief
 ```
+
+---
+
+## ✅ PARE · POSTE KOUNYA · FACEBOOK · hb-L27 (videyo konplè) + REEL L27 · Sam apwouve 6 des
+
+**1) Videyo konplè sou paj FB Haiti Brief** · fichye: `HaitiBrief_LongForm_L27_Dec_6.mp4` · thumbnail: `HaitiBrief_Thumb_L27_A.jpg` · **FB AI label: No**
+**Tit:**
+```
+Who Is Barbecue? The Haitian Gang Leader Wanted by the U.S.
+```
+**Deskripsyon FB:**
+```
+The United States is offering up to $5 million for information leading to the arrest of Jimmy Chérizier, known as Barbecue. A former police officer from Delmas, he went on to lead the G9 and the Viv Ansanm coalition. This film traces where he came from, what he is accused of, and where things stand now. Do you think he will ever face a court?
+#Haiti #Barbecue #HaitiNews
+```
+
+**2) Reel** · fichye: `HaitiBrief_Reel_L27_Barbecue_Dec_6.mp4` · 1080×1920 · 0:40 · tit sou ekran "WHO IS BARBECUE?" + "FULL DOCUMENTARY · LINK IN THE COMMENTS" · **FB AI label: No**
+**Caption Reel:**
+```
+Up to $5 million for one man. Who is Jimmy "Barbecue" Chérizier, and why does the U.S. want him? Full documentary in the comments.
+#Haiti #Barbecue #HaitiNews
+```
+**Premye kòmantè NOU (sou Reel la, touswit apre li pibliye):**
+```
+Full documentary: https://youtu.be/2woCAE69KF0
+```
+Lòd: (1) videyo konplè an premye, (2) Reel la omwen 30 min apre. Pa reponn kòmantè moun; sèlman kòmantè lyen nou an.
