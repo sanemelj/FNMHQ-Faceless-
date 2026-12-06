@@ -132,3 +132,20 @@ Up to $5 million for one man. Who is Jimmy "Barbecue" Chérizier, and why does t
 Full documentary: https://youtu.be/2woCAE69KF0
 ```
 Lòd: (1) videyo konplè an premye, (2) Reel la omwen 30 min apre. Pa reponn kòmantè moun; sèlman kòmantè lyen nou an.
+
+---
+
+## ✅ PARE · POSTE KOUNYA (omwen 30 min apre Reel L27) · FACEBOOK SÈLMAN · REEL L12 "Prisons Like Bukele's?"
+
+**Nouvo règ Sam (6 des, ~18:40 ET): 3 Reel pa jou sou paj FB la pandan 11 jou yo (jiska 17 des)**, pou defi 1,000,000 vi a: Short jou a + 2 Reel koupe nan dokimantè nou yo, chak ak lyen YouTube nan premye kòmantè a. Espase yo omwen 30 min.
+
+Fichye: `HaitiBrief_Reel_L12_Prisons_Dec_6.mp4` · 1080×1920 · 0:45 · koupe nan hb-L12 (21 nov), chip dat "NOV. 21, 2026" · okenn klip avata · **FB AI label: No**
+**Caption:**
+```
+On Nov. 20, Haiti's government said it will build three new prisons with El Salvador, days after its justice minister toured CECOT, Bukele's mega-prison. The cost, the sites and the model are still not public. Should Haiti copy Bukele's prisons?
+#Haiti #Bukele #ElSalvador
+```
+**Premye kòmantè NOU:**
+```
+Full video: https://youtu.be/WsMeHicu82o
+```

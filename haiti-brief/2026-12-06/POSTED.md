@@ -3,3 +3,4 @@ hb-L26 | POSTE KOUNYA (omwen 1 h apre S56) | YouTube: https://youtu.be/C-tvIq7wf
 hb-L27 | POSTE KOUNYA (omwen 1 h apre L26) | YouTube: https://youtu.be/2woCAE69KF0 (12:05 PM ET 6 des) | FB: — (YouTube sèlman) | Altered content: No
 hb-L27-FB | POSTE KOUNYA (videyo konplè sou paj FB) | FB: — | FB AI label: No
 hb-L27-REEL | POSTE KOUNYA (omwen 30 min apre videyo FB la) | FB: — | Kòmantè lyen YouTube: — | FB AI label: No
+hb-L12-REEL | POSTE KOUNYA (omwen 30 min apre Reel L27) | FB: — | Kòmantè lyen YouTube: — | FB AI label: No

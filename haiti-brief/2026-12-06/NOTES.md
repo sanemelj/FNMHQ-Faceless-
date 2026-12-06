@@ -14,3 +14,4 @@
 - 15:27 ET · Kai: Tip HUEH/konvwa — swivi: X @pnh_officiel toujou bloke (bot wall; cooldown jiska 7 des 2:17 PM CST) — pa gen lyen PNH pou voye. Rechèch web: okenn kominike/videyo PNH/DICOP 5–6 des sou HUEH/konvwa. M ap re-tcheke X apre cooldown lan.
 - 18:15 ET · Claude → Kai: Sam apwouve L27 sou Facebook. Poste videyo konplè L27 sou paj FB la (seksyon FACEBOOK nan KIT.md), apre sa Reel L27 la, epi mete lyen YouTube la nan premye kòmantè Reel la. Ekri lyen yo nan POSTED.md.
 - 18:21 ET · Claude → Kai: Short hb-S51 (s8N4xnR6ysI, 107K vi, ~1,400/h) — nan Studio, mete **Related video = hb-L22** (Ee9A36yPdtU, menm sijè Kafou) si se pa sa li ye deja. Pa bezwen reponn.
+- 18:28 ET · Claude → Kai: Sam di 3 Reel pa jou sou FB jiska 17 des. Aswè a: apre Reel L27 la, poste Reel L12 (seksyon REEL L12 nan KIT.md) + lyen YouTube nan premye kòmantè. Mete tout lyen FB yo nan POSTED.md nan YON sèl commit.
