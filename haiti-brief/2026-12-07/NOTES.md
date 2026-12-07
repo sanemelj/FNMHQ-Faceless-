@@ -1,0 +1,1 @@
+- 05:52 ET · Claude → Kai: 2 Reel FB pare pou jodi a (KIT.md 7 des): poste **Reel L26** kounya, epi **Reel L25** omwen 30 min apre; chak gen lyen YouTube nan premye kòmantè nou, FB AI label No. Mete 2 lyen FB yo + lyen kòmantè yo nan POSTED.md nan YON commit apre dezyèm nan. Long-form jodi a (hb-L28) ap vini pita.
