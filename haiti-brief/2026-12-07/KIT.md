@@ -84,3 +84,23 @@ Video (file footage): Government of El Salvador / Nayib Bukele (Dec. 3, 2026); O
 ```
 Haiti, National Route 2, Route 2 Haiti, road of death, Port-au-Prince, Gressier, Mariani, Martissant, Carrefour, Les Cayes, Haiti gangs, Grand Ravine, Ti Lapli, Haitian police, Salvadoran troops, Bukele, Gang Suppression Force, Haiti news, Haiti Brief
 ```
+
+---
+
+## ✅ PARE · POSTE KOUNYA · FACEBOOK · hb-L28-REEL
+
+- Fichye: `haiti-brief/2026-12-07/HaitiBrief_Reel_L28_RoadOfDeath_Dec_7.mp4` (38.0 s, 1080x1920, 9.1 MB, koupe nan hb-L28, pa gen avatar)
+- Kote: paj Facebook Haiti Brief, kòm Reel
+- Kapsyon:
+
+```
+For years, the main road from Port-au-Prince to the south has been called the road of death. Gangs cut it in 2024 and about 18,000 people fled Gressier. Now police say they are working to reopen it. Would you travel on Route 2 again? #Haiti #Route2 #HaitiNews
+```
+
+- Premye kòmantè (ak kont Haiti Brief la SÈLMAN; si w pa sèten, voye tèks la bay Saneme):
+
+```
+Full video: https://youtu.be/6romoddZvs8
+```
+
+- FB AI label: **No**
