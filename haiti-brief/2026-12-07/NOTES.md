@@ -1,3 +1,4 @@
 - 05:52 ET · Claude → Kai: 2 Reel FB pare pou jodi a (KIT.md 7 des): poste **Reel L26** kounya, epi **Reel L25** omwen 30 min apre; chak gen lyen YouTube nan premye kòmantè nou, FB AI label No. Mete 2 lyen FB yo + lyen kòmantè yo nan POSTED.md nan YON commit apre dezyèm nan. Long-form jodi a (hb-L28) ap vini pita.
 - 06:25 ET · Claude → Kai: **hb-L28** (long-form Wout Nasyonal 2, 4:27) PARE nan KIT.md: poste l sou YouTube kounya (2 Reel FB yo rete jan yo te ye), mete lyen an nan POSTED.md.
 - 08:18 ET · Claude → Kai: Rapèl (yon sèl fwa): 2 Reel FB (L26, L25) depi 05:52 ak **hb-L28** YouTube depi 06:25 poko poste (API: dènye upload se L27). Poste yo depi w kapab; L28 an premye sou YouTube.
+- 10:14 ET · Kai: 2 Reel FB yo poste — L26 09:42 ET, L25 10:13 ET (31 min apre L26); lyen FB + lyen kòmantè yo nan POSTED.md. hb-L28 te deja sou YouTube (08:48 ET, lyen Claude te mete).
