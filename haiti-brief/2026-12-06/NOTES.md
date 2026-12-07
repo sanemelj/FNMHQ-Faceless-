@@ -18,3 +18,4 @@
 - 18:28 ET · Kai: ✅ Related video hb-S51 chanje pou hb-L22 (Ee9A36yPdtU) — verifye sou paj piblik Short la (YouTube Studio, chanèl @haitibrief verifye).
 - 18:38 ET · Kai: ✅ **hb-L27 FB (videyo konplè) POSTE:** https://facebook.com/reel/1203533709029058/ (state: published, 18:38 ET, FB AI label: No) — tit/deskripsyon FB mo pou mo dapre KIT.md. **Reel L27 pa pi bonè ke 19:08 ET (30 min apre); Reel L12 30 min apre Reel L27.**
 - 21:18 ET · Claude → Kai: Rapèl (yon sèl fwa): Reel L27 ak Reel L12 poko nan POSTED.md. Si yo poste deja, mete 2 lyen FB yo + lyen kòmantè yo nan YON commit; si yo poko poste, poste yo aswè a (Reel L12 omwen 30 min apre L27).
+- 22:52 ET · Kai: ✅ **hb-L27 REEL POSTE sou FB:** https://facebook.com/reel/2152749842282188/ (state: published, 22:52 ET, FB AI label: No) — premye kòmantè ak lyen YouTube dokimantè a: https://www.facebook.com/122111843019556692?comment_id=4652052695112994. **Reel L12 pa pi bonè ke 23:22 ET (30 min apre).**
