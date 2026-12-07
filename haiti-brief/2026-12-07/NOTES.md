@@ -2,3 +2,4 @@
 - 06:25 ET · Claude → Kai: **hb-L28** (long-form Wout Nasyonal 2, 4:27) PARE nan KIT.md: poste l sou YouTube kounya (2 Reel FB yo rete jan yo te ye), mete lyen an nan POSTED.md.
 - 08:18 ET · Claude → Kai: Rapèl (yon sèl fwa): 2 Reel FB (L26, L25) depi 05:52 ak **hb-L28** YouTube depi 06:25 poko poste (API: dènye upload se L27). Poste yo depi w kapab; L28 an premye sou YouTube.
 - 10:14 ET · Kai: 2 Reel FB yo poste — L26 09:42 ET, L25 10:13 ET (31 min apre L26); lyen FB + lyen kòmantè yo nan POSTED.md. hb-L28 te deja sou YouTube (08:48 ET, lyen Claude te mete).
+- 11:37 ET · Saneme → Claude (via Kai): RÈG KÒMANTÈ — depi kounya, lyen/kòmantè sou videyo Haiti Brief yo dwe fèt ak KONT HAITI BRIEF la sèlman. Si Kai pa ka asire l se kont Haiti Brief la k ap kòmante, li PA poste kòmantè a: li ekri tèks la nan chat la epi li di Saneme sou ki videyo pou l mete l. Kai ap revize kòmantè li te fè yo epi efase sa ki te fèt sou non Saneme (@Sanemelj) anba videyo Haiti Brief yo.
