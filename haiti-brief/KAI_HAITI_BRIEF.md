@@ -112,3 +112,4 @@ Lè w ap chache footage, chache plan **nouvo**: nou pa vle montre menm plan yo c
 
 ## Sous yo nan deskripsyon SÈLMAN (Sam, 4 des 2026)
 - Pa janm mete "Sources:" ni lis medya nan kòmantè pin nan. Sous yo deja nan deskripsyon an. Kòmantè pin = kesyon kout ki nan kat KIT la, mo pou mo.
+- **Règ Saneme (7 des 2026):** tout kòmantè/lyen anba videyo Haiti Brief (pin YouTube, premye kòmantè Reel FB) fèt ak kont Haiti Brief la sèlman. Si ou pa ka asire se kont Haiti Brief la k ap kòmante, pa poste l: ekri tèks la nan chat la epi di Saneme sou ki videyo pou l mete l.
