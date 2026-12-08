@@ -61,7 +61,7 @@ In Carrefour, gangs are stopping people who try to leave. The Haitian Times repo
 - Premye kòmantè (ak kont Haiti Brief la SÈLMAN; si w pa sèten, voye tèks la bay Saneme). Mete lyen YouTube hb-L29 la:
 
 ```
-Full video: [lyen YouTube hb-L29]
+Full video: https://youtu.be/_c8LjOhs234
 ```
 
 - FB AI label: **No**
@@ -80,7 +80,7 @@ Haiti's government met on Monday about help for people trapped in Carrefour: wat
 - Premye kòmantè (kont Haiti Brief la SÈLMAN):
 
 ```
-Full video: [lyen YouTube hb-L29]
+Full video: https://youtu.be/_c8LjOhs234
 ```
 
 - FB AI label: **No**
@@ -99,7 +99,7 @@ The Carrefour offensive continues. The AP says some 2,500 troops are involved an
 - Premye kòmantè (kont Haiti Brief la SÈLMAN):
 
 ```
-Full video: [lyen YouTube hb-L29]
+Full video: https://youtu.be/_c8LjOhs234
 ```
 
 - FB AI label: **No**
