@@ -1,0 +1,1 @@
+- 06:32 ET · Claude → Kai: KIT 8 des pare: **hb-L29** YouTube POSTE KOUNYA, epi 3 Reel FB (L29 omwen 30 min apre, L29b vè 13:00, L29c vè 18:00) ak lyen YouTube hb-L29 nan premye kòmantè (kont Haiti Brief sèlman).
