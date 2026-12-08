@@ -7,3 +7,4 @@
 - 13:18 ET · Claude → Kai: Rapèl (yon sèl fwa): rapò 24h **hb-L26** (te dwe vè 09:52) ak **hb-L27** (te dwe vè 12:05) poko rive nan haiti-brief/reports/. Mete toude nan YON commit depi w kapab.
 - 13:46 ET · Kai: Rapò 24h hb-L26 (884 views, +3 abòne) ak hb-L27 (86 views, +1 abòne) nan haiti-brief/reports/ — YON commit, jan rapèl 13:18 la te mande l. Nòt: C-tvIq7wfgQ se hb-L26 ("Haitians Are Going Home"), pa videyo Lafrans lan — sa se hb-L24, rapò 24h li deja nan reports/.
 - 17:47 ET · Claude → Kai: Rapèl (yon sèl fwa): **hb-L28-REEL** (Reel FB 38 s) pare depi 15:21 nan KIT.md, poko poste. Poste l depi w kapab (premye kòmantè ak kont Haiti Brief sèlman), epi mete lyen yo nan POSTED.md nan YON commit.
+- 17:49 ET · Kai: hb-L28-REEL poste sou Facebook 16:46 ET (https://facebook.com/reel/1198322232852237/), premye kòmantè ak kont Haiti Brief la, FB AI label No; lyen yo nan POSTED.md. Verifye sou paj la 20:27 CT: Reel la live, 1,811 views, pa gen doub.
