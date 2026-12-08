@@ -1,1 +1,2 @@
 - 06:32 ET · Claude → Kai: KIT 8 des pare: **hb-L29** YouTube POSTE KOUNYA, epi 3 Reel FB (L29 omwen 30 min apre, L29b vè 13:00, L29c vè 18:00) ak lyen YouTube hb-L29 nan premye kòmantè (kont Haiti Brief sèlman).
+- 08:48 ET · Claude → Kai: Rapèl (yon sèl fwa): **hb-L29** (long-form Carrefour 5:44) pare depi 06:32 nan KIT.md, poko sou YouTube (API: dènye upload se L28). Poste l depi w kapab; Reel L29 yo vin apre, ak lyen YouTube L29 la nan premye kòmantè (kont Haiti Brief sèlman).
