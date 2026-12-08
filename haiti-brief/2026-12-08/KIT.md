@@ -50,7 +50,7 @@ Haiti, Carrefour, Carrefour Haiti, Port-au-Prince, Fontamara, Bizoton, Martissan
 
 ## ✅ PARE · FACEBOOK · hb-L29-REEL (omwen 30 min apre hb-L29 sou YouTube)
 
-- Fichye: `haiti-brief/2026-12-08/HaitiBrief_Reel_L29_Trapped_Dec_8.mp4` (44.4 s, 1080x1920, 6.9 MB, koupe nan hb-L29, pa gen avatar)
+- Fichye: `haiti-brief/2026-12-08/HaitiBrief_Reel_L29_Trapped_FULL_Dec_8.mp4` (31 s, PLEN EKRAN vètikal, 14 MB, pa gen avatar; ranplase vèsyon 16:9 la)
 - Kote: paj Facebook Haiti Brief, kòm Reel
 - Kapsyon:
 
@@ -89,7 +89,7 @@ Full video: https://youtu.be/_c8LjOhs234
 
 ## ✅ PARE · FACEBOOK · hb-L29c-REEL (vè 18:00 ET)
 
-- Fichye: `haiti-brief/2026-12-08/HaitiBrief_Reel_L29c_Fighting_Dec_8.mp4` (43.7 s, 1080x1920, 7.5 MB, koupe nan hb-L29, pa gen avatar)
+- Fichye: `haiti-brief/2026-12-08/HaitiBrief_Reel_L29c_Fighting_FULL_Dec_8.mp4` (31 s, PLEN EKRAN vètikal, 11 MB, pa gen avatar; ranplase vèsyon 16:9 la)
 - Kapsyon:
 
 ```
