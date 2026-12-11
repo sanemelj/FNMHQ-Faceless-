@@ -10,14 +10,14 @@ LÒD POU POSTE (≥1 è ant chak): 1) L30 bilten KOUNYA → 2) Short FRP +1 è �
 Haiti Today: Police Push Into Carrefour, Candidate Deadline Passes
 
 **Description**
-Haiti news for Friday, December 11, 2026, most important first. Haiti's police released new video from inside Carrefour, as the operation to retake the commune and reopen National Route 2 continues. Also today: the presidential race after the Dec. 10 filing deadline and the OAS warning about the vote, the Wharf Jérémie massacre case sent to trial, an accused arms trafficker in a Florida federal court, and a new 60-day deadline for Haitian families in the United States.
+Haiti news for Friday, December 11, 2026. Haiti's police released new video from inside Carrefour, as the operation to retake the commune and reopen National Route 2 continues. Also today: the presidential race after the Dec. 10 filing deadline and the OAS warning about the vote, the Wharf Jérémie massacre case sent to trial, an accused arms trafficker in a Florida federal court, and a new 60-day deadline for Haitian families in the United States.
 
 Chapters
 0:00 What's new today
-0:28 Carrefour Today
-3:32 The Race
-5:14 The Courts
-6:18 For Haitians In The U.S.
+0:27 Carrefour Today
+3:31 The Race
+5:13 The Courts
+6:17 For Haitians In The U.S.
 
 Sources
 Haitian National Police / DICOP videos, Dec. 10 and Dec. 11, 2026 (titles and on-screen text translated from Haitian Creole).
