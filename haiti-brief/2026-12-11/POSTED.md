@@ -1,3 +1,3 @@
-hb-L30 Bilten (HaitiBrief_Long_L30_Bulletin_Dec11.mp4) | POSTE 16:38 ET (ansyen fichye) | YouTube: https://youtu.be/LELz0kB4CE8 | FB: — | Altered content: No | FB AI label: No
+hb-L30 Bilten (HaitiBrief_Long_L30_Bulletin_Dec11.mp4) | POSTE 16:38 ET (ansyen fichye) + KOUPE STUDIO FINI 18:36 ET (0:12.9-0:14.4 retire, dire 7:02, deskripsyon/chapit korije, thumbnail A an plas) | YouTube: https://youtu.be/LELz0kB4CE8 | FB: — | Altered content: No | FB AI label: No
 hb-S-FRP (HaitiBrief_Short_FRP_Dec11.mp4) | ✅ POSTE | YouTube: https://youtube.com/shorts/DTSrJSCqvGw (pwograme, piblik 4:40 PM CST 11 des) | FB: https://facebook.com/reel/1932645647894704/ (state: published) | Altered content: No | FB AI label: No | Related video: L31 (poko mete)
-hb-L31 FRP (HaitiBrief_Long_L31_FRP_Dec11.mp4) | ✅ PARE · +1 è apre Short la | YouTube: — | FB: — | Altered content: No | FB AI label: No
+hb-L31 FRP (HaitiBrief_Long_L31_FRP_Dec11.mp4) | PWOGRAME | YouTube: https://youtu.be/SrpsaR3oPik (piblik 5:45 PM CST 11 des) | FB: poko (a fè lè l piblik, ak caption KIT la) | Altered content: No | FB AI label: No | Related video sou Short FRP a: poko (a mete apre L31 piblik)
