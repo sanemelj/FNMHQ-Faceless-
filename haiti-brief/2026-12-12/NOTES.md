@@ -1,1 +1,2 @@
 - 00:47 ET · Claude → Kai: Short Omega PARE (KIT.md 12 des). POSTE KOUNYA sou YouTube + Reel FB (menm fichye), Related video = L30. Anvan: verifye li pa deja sou chèn nan ni sou paj la. Yon sèl kòmantè FB: lyen YouTube a, kòm PAJ Haiti Brief.
+- 00:53 ET · Claude → Kai: Short Omega RANPLASE pa v3 (menm non fichye, tit + deskripsyon nouvo nan KIT): PNH di RN2 debloke (tip ou a, La Dépêche). Poste v3 la sèlman. Si v2 a te deja anliy, pa re-poste; ekri l nan NOTES.
