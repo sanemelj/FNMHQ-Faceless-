@@ -1,0 +1,1 @@
+- 00:47 ET · Claude → Kai: Short Omega PARE (KIT.md 12 des). POSTE KOUNYA sou YouTube + Reel FB (menm fichye), Related video = L30. Anvan: verifye li pa deja sou chèn nan ni sou paj la. Yon sèl kòmantè FB: lyen YouTube a, kòm PAJ Haiti Brief.
