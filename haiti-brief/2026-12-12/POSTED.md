@@ -1,3 +1,3 @@
 hb-S-Omega (HaitiBrief_Short_Omega_Dec11.mp4) | ✅ POSTE | YouTube: https://youtube.com/shorts/9b2ksF8aL7g | FB: https://facebook.com/reel/2235877167309655/ | Altered content: No | FB AI label: No | Related video: L30
 hb-S-Drone2 (HaitiBrief_Short_BukeleDrone_Dec11.mp4) | ✅ POSTE | YouTube: https://youtube.com/shorts/PkKXc9IzF1s | FB: https://facebook.com/reel/2005240403978353/ | Altered content: No | FB AI label: No | Related video: gT1wn1sJ2yk
-hb-L32 (HaitiBrief_Long_L32_Bulletin_Dec12.mp4) | ✅ PARE · POSTE KOUNYA | YouTube: — | FB: — | Altered content: No | FB AI label: No | Related/end screen: gT1wn1sJ2yk
+hb-L32 Bilten (HaitiBrief_Long_L32_Bulletin_Dec12.mp4) | ✅ POSTE | YouTube: https://youtu.be/p9ue8B-C2kU | FB: https://facebook.com/reel/927614277030248/ | Altered content: No | FB AI label: No | End screens: gT1wn1sJ2yk + L30 | Kòmantè epingle YT mete
