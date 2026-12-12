@@ -111,3 +111,15 @@ Saneme pa renmen lè kat dèyè Claire ak Marc la flou, ni lè logo HAITI BRIEF 
 - Kadraj mwayen-lajè: tou de prezantatè yo antye anlè biwo a, ak **devan biwo a ki vizib ak "HAITI BRIEF" / "Haiti Reports | English"** an antye.
 - Pa gen lòt tèks sou kat la (pa gen non peyi). Lè rad la chanje (WARDROBE.md), estidyo a, kat la ak logo a rete menm jan.
 - Nan edit la, Claude pa kouvri logo a: soutit yo ak ba chapit la monte anlè biwo a sou plan avatar yo (template long_tpl).
+
+## Estidyo v3: refè estidyo a nèt (Sam, 12 des 2026)
+Poukisa: referans twoshot ki la a (refs/HaitiBrief_ref_twoshot.jpg) gen tèks fantòm ki pa li byen sou kat la, e pin wouj la tonbe sou fwontyè Ayiti/RD la. Jeneratè a fè tèks sa yo tounen non peyi ki fo ("Puerto Rico" sou Repiblik Dominikèn nan videyo drone 10 des la; moun yo wè l nan kòmantè yo). Depi kounya, referans sa a ak L2–L6 yo PA BON ANKÒ.
+
+Sa Kai dwe fè:
+1. Jenere 2 nouvo imaj referans: `refs/HaitiBrief_ref_twoshot_v3.jpg` (de prezantatè yo) ak `refs/HaitiBrief_ref_wide_v3.jpg` (plan lajè). Menm figi Claire ak Marc, menm rad jan WARDROBE.md di, menm biwo a.
+2. Pwomt (an anglè, mo pou mo):
+   "Photorealistic TV news studio, medium-wide two-shot. The same two presenters as the reference image, faces unchanged: the man in the LEFT seat, the woman in the RIGHT seat, seated at a curved glossy anchor desk with desk microphones and papers. The front of the desk reads exactly "HAITI BRIEF" in large red letters, with "Haiti Reports | English" in blue below it. This is the ONLY text anywhere in the image. Behind them, a large, sharp, in-focus dark-blue wall map of the Caribbean, drawn only with thin light-blue coastlines: NO country names, NO city names, NO labels, NO letters, NO numbers anywhere on the map. One single red location pin stands in the western third of the island of Hispaniola, on Haiti near Port-au-Prince, clearly to the left of the Haiti–Dominican Republic border. No side screens, no data panels. Even studio lighting, no bokeh, no shallow depth of field."
+3. Tcheke imaj la ou menm anvan w voye l: zoum 200% sou kat la. PA DWE GEN OKENN lèt oswa chif sou kat la, menm si yo flou. Pin lan dwe sou Ayiti (bò goch zile a), pa sou fwontyè a. Tèks biwo a dwe egzak. Si youn nan bagay sa yo pa bon, refè l anvan w voye l.
+4. Voye 2 imaj yo nan YON sèl commit (`.jpg` oswa `.b64.txt`). Claude fè QC final la anvan yo vin referans ofisyèl yo.
+5. Apre QC a, chak nouvo klip avatar sèvi ak v3 sèlman. Premye frame chak klip ale bay Claude pou tcheke tèks kat la anvan l poste.
+Videyo ki deja anliy yo: pa re-poste yo. Se YouTube Studio Blur sèlman sou tèks kat la (gade NOTES 12 des).
