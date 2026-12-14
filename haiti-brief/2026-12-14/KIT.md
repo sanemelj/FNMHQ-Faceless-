@@ -19,3 +19,21 @@ Tag: Haiti, Haiti news, Carrefour Haiti, Carrefour evacuation, Haiti boats, Leog
 Kòmantè epingle: Do you have family in Carrefour or Léogâne? How are they doing?
 
 Facebook: Thousands of people left Carrefour by boat on Saturday, the AP reported. Boats went from the Kwawolli wharf to the main port of Port-au-Prince, then on to Léogâne, where schools are used as shelters. No official count yet. The UN migration agency counted more than 2,800 people displaced in the area from Dec. 1 to 9. #Haiti #HaitiNews #BreakingNews #Carrefour #Leogane #Diaspora #HaitianDiaspora #ElSalvador #Bukele
+
+## ✅ hb-L34 · Long-form bilten 3:09 · POSTE KOUNYA (Sam ap poste l; Kai sou poz jiska 16 des)
+Fichye: HaitiBrief_Long_L34_Bulletin_Dec14.mp4 + .srt · Thumbnail: HaitiBrief_Thumb_L34_A.jpg (B = altènativ) · End screens: L33 + Subscribe · Altered content: No
+
+Tit: Haiti Today: Bangladesh Troops Head In, Pastor Held in Moïse Case
+
+Deskripsyon:
+Bangladesh is sending 317 military and police personnel to Haiti's Gang Suppression Force, The Defense Post and the Jamaica Observer report. The contingent was scheduled to leave Dhaka on Monday, Dec. 14, on a UN-chartered aircraft; an 87-member advance team is already in Haiti. Bangladesh's military press office (ISPR) says the contingent will carry out targeted operations against armed gangs, secure critical facilities and infrastructure, and help strengthen the Haitian National Police and the Armed Forces of Haiti. It is part of a planned Bangladeshi contribution of 1,600 personnel. The UN Security Council set a ceiling of 5,500 uniformed personnel for the force.
+
+In the Artibonite, the Gang Suppression Force says one of its patrols killed two gang members near Pandou, north of Gros-Morne, on Saturday, Dec. 12, and seized weapons, ammunition and a phone.
+
+In the investigation into the assassination of President Jovenel Moïse, the judicial police (DCPJ) arrested pastor Gérald Forges (spelled Gérard in some reports) on Sunday, Dec. 13, on a warrant from the investigating judge, Vant Bèf Info reports. Juno7 reports he was detained in Tabarre after a church service and links the warrant to judge Jean Denis Cyprien. No charges have been reported, and the judge's reasons have not been made public. Forges is presumed innocent.
+
+Sources: The Defense Post (Dec. 14), Jamaica Observer (Dec. 13, ISPR statement), Rezo Nòdwès and Vant Bèf Info (Dec. 13, GSF statement), Vant Bèf Info and Juno7 (Dec. 13), Le Nouvelliste (Oct. 2025). File footage: Haitian National Police (PNH/DICOP), Carrefour, Dec. 11, and Lamentin, Dec. 3. Maps © OpenStreetMap contributors.
+
+Tag: Haiti, Haiti news, Haiti Brief, Gang Suppression Force, Bangladesh Haiti, Bangladesh troops, GSF Haiti, Gros-Morne, Artibonite, Jovenel Moise, Jovenel Moise investigation, Haiti police, DCPJ, Haiti gangs, Carrefour Haiti
+
+Kòmantè epingle: Should more countries send troops to the Gang Suppression Force? Tell us below.
