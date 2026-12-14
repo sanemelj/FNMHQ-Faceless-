@@ -51,4 +51,4 @@ Tag: Haiti, Haiti news, Haiti jet fuel, Port-au-Prince airport, Toussaint Louver
 
 Kòmantè epingle: Flying to Haiti between Dec. 12 and 19? Has your airline told you anything about your flight?
 
-Facebook: No jet fuel at Haiti's two international airports from Dec. 12 to 19, according to Haiti's civil aviation office (OFNAC), as reported by Le Nouvelliste. The fuel is stored at the Thor terminal in Carrefour, where the fighting has disrupted supply. Flying this week? Check with your airline. #Haiti #HaitiNews #Carrefour
+Facebook: No jet fuel at Haiti's two international airports from Dec. 12 to 19, according to Haiti's civil aviation office (OFNAC), as reported by Le Nouvelliste. The fuel is stored at the Thor terminal in Carrefour, where the fighting has disrupted supply. Flying this week? Check with your airline. #Haiti #HaitiNews #BreakingNews #Carrefour #PortauPrince #Diaspora #HaitianDiaspora #Travel #ElSalvador #Bukele

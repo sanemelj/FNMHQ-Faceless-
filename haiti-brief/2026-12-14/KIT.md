@@ -18,4 +18,4 @@ Tag: Haiti, Haiti news, Carrefour Haiti, Carrefour evacuation, Haiti boats, Leog
 
 Kòmantè epingle: Do you have family in Carrefour or Léogâne? How are they doing?
 
-Facebook: Thousands of people left Carrefour by boat on Saturday, the AP reported. Boats went from the Kwawolli wharf to the main port of Port-au-Prince, then on to Léogâne, where schools are used as shelters. No official count yet. The UN migration agency counted more than 2,800 people displaced in the area from Dec. 1 to 9. #Haiti #HaitiNews #Carrefour
+Facebook: Thousands of people left Carrefour by boat on Saturday, the AP reported. Boats went from the Kwawolli wharf to the main port of Port-au-Prince, then on to Léogâne, where schools are used as shelters. No official count yet. The UN migration agency counted more than 2,800 people displaced in the area from Dec. 1 to 9. #Haiti #HaitiNews #BreakingNews #Carrefour #Leogane #Diaspora #HaitianDiaspora #ElSalvador #Bukele
