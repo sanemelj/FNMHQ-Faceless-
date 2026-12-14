@@ -37,3 +37,8 @@ Sources: The Defense Post (Dec. 14), Jamaica Observer (Dec. 13, ISPR statement),
 Tag: Haiti, Haiti news, Haiti Brief, Gang Suppression Force, Bangladesh Haiti, Bangladesh troops, GSF Haiti, Gros-Morne, Artibonite, Jovenel Moise, Jovenel Moise investigation, Haiti police, DCPJ, Haiti gangs, Carrefour Haiti
 
 Kòmantè epingle: Should more countries send troops to the Gang Suppression Force? Tell us below.
+
+## ✅ hb-L34-V · Reel FB 9:16 (3:09) · vèsyon vètikal L34 (Sam mande l, 14 des)
+Fichye: HaitiBrief_Reel_L34_Vertical_Dec14.mp4 + .srt · Cover: HaitiBrief_Cover_L34_Vertical_Dec14.jpg · Menm vwa/fè ak L34 (https://youtu.be/EsomJ08LwV4) · FB AI label: No
+Caption FB: Haiti today: Bangladesh is sending 317 troops and police to the Gang Suppression Force, a GSF patrol says it killed two gang members near Gros-Morne, and police arrested a pastor in the Jovenel Moïse investigation. No charges have been reported and he is presumed innocent. Full video on YouTube: Haiti Brief.
+#Haiti #HaitiNews #BreakingNews #Diaspora #GangSuppressionForce #Bangladesh #JovenelMoise #Artibonite #PortAuPrince
