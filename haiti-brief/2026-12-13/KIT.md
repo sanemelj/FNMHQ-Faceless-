@@ -43,7 +43,7 @@ Haiti's two international airports, Toussaint Louverture in Port-au-Prince and C
 
 Full story: https://youtu.be/xuKUJrqguJw
 
-Sources: Le Nouvelliste, Dec. 12 (two reports, OFNAC notice). Footage: Haitian National Police (PNH/DICOP), Carrefour, Dec. 11. Maps © OpenStreetMap contributors.
+Sources: Le Nouvelliste, Dec. 12 (two reports, OFNAC notice). Footage: Haitian National Police (PNH/DICOP), Carrefour, Dec. 10. Maps © OpenStreetMap contributors.
 
 #Haiti #Shorts #HaitiNews
 
@@ -52,3 +52,5 @@ Tag: Haiti, Haiti news, Haiti jet fuel, Port-au-Prince airport, Toussaint Louver
 Kòmantè epingle: Flying to Haiti between Dec. 12 and 19? Has your airline told you anything about your flight?
 
 Facebook: No jet fuel at Haiti's two international airports from Dec. 12 to 19, according to Haiti's civil aviation office (OFNAC), as reported by Le Nouvelliste. The fuel is stored at the Thor terminal in Carrefour, where the fighting has disrupted supply. Flying this week? Check with your airline. #Haiti #HaitiNews #BreakingNews #Carrefour #PortauPrince #Diaspora #HaitianDiaspora #Travel #ElSalvador #Bukele
+
+> v2 (Dec. 14): new opening (airport map) and PNH/DICOP Carrefour Dec. 10 footage, so it does not look like the Omega Reel (same Dec. 11 clip). Post the _v2 files; v1 not to be posted.
