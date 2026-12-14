@@ -32,3 +32,23 @@ Haiti, Haiti news, jet fuel, Haiti airport, Toussaint Louverture airport, Cap-Ha
 Caption: No jet fuel at Haiti's two international airports until Dec. 19, and thousands leave Carrefour by boat. Haiti news for Dec. 13. #Haiti #Carrefour #HaitiNews
 Yon sèl kòmantè: lyen YouTube a, kòm PAJ Haiti Brief.
 FB AI label: No · Altered content (YouTube): No
+
+## ✅ hb-S-JetFuel · Short dokimantè 0:35 (san avata) · Sam ap poste l (Kai sou poz jiska 16 des)
+Fichye: HaitiBrief_Short_S_JetFuel_Dec13.mp4 + .srt + HaitiBrief_Cover_S_JetFuel_Dec13.jpg · Related video: hb-L33 https://youtu.be/xuKUJrqguJw · Altered content: No · FB AI label: No
+
+Tit: Haiti's Airports Have No Jet Fuel This Week. Here's Why.
+
+Deskripsyon:
+Haiti's two international airports, Toussaint Louverture in Port-au-Prince and Cap-Haïtien, have no Jet A-1 fuel from December 12 to 19, according to a notice from OFNAC, Haiti's civil aviation office, reported by Le Nouvelliste. The paper says the fuel is stored only at the Thor terminal in the Carrefour area, where the fight against the gangs has disrupted supply. An industry source told the paper the authorities are looking for alternatives. Flying to Haiti this week? Check with your airline.
+
+Full story: https://youtu.be/xuKUJrqguJw
+
+Sources: Le Nouvelliste, Dec. 12 (two reports, OFNAC notice). Footage: Haitian National Police (PNH/DICOP), Carrefour, Dec. 11. Maps © OpenStreetMap contributors.
+
+#Haiti #Shorts #HaitiNews
+
+Tag: Haiti, Haiti news, Haiti jet fuel, Port-au-Prince airport, Toussaint Louverture airport, Cap-Haitien airport, Carrefour Haiti, OFNAC, Haiti flights, Thor terminal, Haiti gangs, Haiti Brief
+
+Kòmantè epingle: Flying to Haiti between Dec. 12 and 19? Has your airline told you anything about your flight?
+
+Facebook: No jet fuel at Haiti's two international airports from Dec. 12 to 19, according to Haiti's civil aviation office (OFNAC), as reported by Le Nouvelliste. The fuel is stored at the Thor terminal in Carrefour, where the fighting has disrupted supply. Flying this week? Check with your airline. #Haiti #HaitiNews #Carrefour
