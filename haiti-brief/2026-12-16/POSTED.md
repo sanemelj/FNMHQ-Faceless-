@@ -4,7 +4,7 @@ Video: HaitiBrief_LongForm_Dec16_Combined_v3.mp4 (6:43, 402.9s)
 Title: 3 Salvadoran Soldiers Killed in Haiti — And the UN Count Is 297
 Thumbnail: HaitiBrief_Thumb_Dec16_Combined_v3.jpg (new v3 thumbnail, split-panel model)
 
-YouTube: pending — main agent uploading
+YouTube: LIVE 2026-12-16 17:55 CST — https://youtu.be/-s7izjmC7D8 — Public, News & Politics, English, Made for kids No, Altered content No, thumbnail v3 applied, pinned comment posted as @haitibrief
 
 Facebook — Page "Haiti Brief" (1406337205904899), chapter Reels, FB AI label: No
 - Chapter 1 "3 SOLDIERS KILLED" (0:00–1:45, 104.7s): PUBLISHED 2026-12-16 17:32 CST — post 122116087323556692 — https://facebook.com/reel/2309328276311008/
