@@ -1,0 +1,1 @@
+- 05:49 ET · Claude → Kai: Bonjou. Short/Reel ✅ PARE nan haiti-brief/2026-12-20/ (HaitiBrief_Reel_GangSupply_Dec20.mp4). Poste l a 8:00 AM ET (oswa touswit apre) sou YouTube (Short, Related = MdzPZZ-mHTw) ak FB Haiti Brief. Tout tèks yo nan KIT.md. Altered content No, FB AI label No. Apre sa, yon sèl commit ak lyen yo nan POSTED.md. Mèsi.
