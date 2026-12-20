@@ -4,5 +4,5 @@
 YouTube: https://youtube.com/shorts/zQfytS1oErU | FB: https://facebook.com/reel/2269168367329221/ | FB AI label: No
 
 ## Reel/Short — Congress vs YouTube
-YouTube: https://youtube.com/shorts/MdzPZZ-mHTw (Scheduled — Dec 19, 2026, 4:05 PM CST) | FB: scheduled post 122117131341556692 (Scheduled — Dec 19, 2026, 4:05 PM CST) | FB AI label: No
-Pinned comment (to add as @haitibrief once live): Should platforms take down channels tied to groups on the terrorist list?
+YouTube: https://youtube.com/shorts/MdzPZZ-mHTw (Live — Dec 19, 2026, 4:05 PM CST) | FB: https://facebook.com/reel/122117131341556692 (Live — Dec 19, 2026, 4:05 PM CST) | FB AI label: No
+Pinned comment: added as @haitibrief (Dec 19, 20:04 CST) — "Should platforms take down channels tied to groups on the terrorist list?"
