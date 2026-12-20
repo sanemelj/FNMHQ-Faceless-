@@ -25,3 +25,31 @@ How do you think gangs keep getting supplies inside the capital?
 Facebook caption:
 Haiti's police say a suspect routed motorcycles and iPhones to the Village-de-Dieu gang. He has not been tried; the investigation continues.
 #haiti #portauprince #haitinews #breakingnews #police #villagededieu #diaspora #news
+
+## ✅ PARE — POSTE KOUNYA — Short/Reel: Cap-Haïtien jet fuel (cards + map, no footage)
+File: HaitiBrief_Reel_CapFuel_Dec20.mp4 (9:16, 36 s) · cover: HaitiBrief_Reel_CapFuel_Dec20_cover.jpg · captions: .srt
+Post: YouTube Short + Facebook Reel (Page "Haiti Brief"), NOW (previous upload 8:00 AM ET). Altered content: No · FB AI label: No.
+Related video (YouTube): iPhones and Motorcycles for a Gang? (https://youtube.com/shorts/TR1LBv9UXvA)
+
+YouTube title:
+Flying to Cap-Haïtien? Flights Are Detouring to the DR for Fuel #Shorts
+
+Description:
+Jet fuel supply at Cap-Haïtien airport has still not returned to normal, Sunrise Airways said in a statement on Dec. 18, five days after Haiti's civil aviation authority (OFNAC) said jet fuel was available again at Port-au-Prince and Cap-Haïtien. The airline says some of its flights now make refueling stops in the Dominican Republic, schedules may change, and weight limits may send some checked bags on later flights. Sunrise asked the authorities for a timeline. Check your flight before you travel.
+
+Subscribe to Haiti Brief and turn on notifications for news from Haiti.
+
+Sources:
+- Sunrise Airways statement, Dec. 18, 2026, as reported by HaitiLibre (Dec. 19)
+- OFNAC notice, Dec. 13, 2026
+- Rezo Nòdwès, Dec. 19, 2026
+Map: © OpenStreetMap contributors (ODbL)
+
+Tags: Haiti, Cap-Haitien, Sunrise Airways, jet fuel, Haiti travel, flights to Haiti, Dominican Republic, Haiti news, diaspora
+
+Pinned comment:
+Are you traveling to Haiti for the holidays? Has your flight changed?
+
+Facebook caption:
+Flying to Cap-Haïtien for the holidays? Sunrise Airways says jet fuel is still not back to normal and some flights are stopping in the Dominican Republic to refuel.
+#haiti #caphaitien #haititravel #diaspora #sunriseairways #haitinews #christmas #travelnews
