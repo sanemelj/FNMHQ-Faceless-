@@ -27,3 +27,30 @@ What should the new ambassador's first priority be?
 Facebook caption:
 The U.S. Senate confirmed Austin Holmes as the next U.S. ambassador to Haiti. His three goals: dismantle the gangs, hold their backers accountable, expand trade.
 #haiti #usembassy #haitinews #breakingnews #diaspora #usnews #portauprince #politics
+
+## ✅ PARE — POSTE 12:00 PM ET LENDI 21 DES — Short/Reel: DR deportations (cards + map, no footage)
+File: HaitiBrief_Reel_DRDeport_Dec21.mp4 (9:16, 36 s) · cover: HaitiBrief_Reel_DRDeport_Dec21_cover.jpg · captions: .srt
+Post: YouTube Short + Facebook Reel (Page "Haiti Brief"), at 12:00 PM ET (Holmes Reel goes at 8 AM). Altered content: No · FB AI label: No.
+Related video (YouTube): the Holmes Short once it is live (if not, _lLfe0a6yO4)
+
+YouTube title:
+The Dominican Republic Deported 8,343 People in One Week #Shorts
+
+Description:
+The Dominican Republic's migration agency (DGM) says it deported 8,343 undocumented foreigners between Dec. 10 and Dec. 17, 2026, and detained 9,571 more people who could not show legal status, in operations with security and military units. The border province of Dajabón led detentions with 1,474. In the last 24 hours of that report, the agency says it detained 1,562 Haitian citizens, 234 of them in Santo Domingo neighborhoods. The DGM says controls at strategic points across the country will continue.
+
+Subscribe to Haiti Brief and turn on notifications for news from Haiti.
+
+Sources:
+- Dominican Republic General Directorate of Migration (DGM) weekly balance, Dec. 18, 2026, as reported by Panorama (Dec. 18)
+- Also reported by El Seis, Diario La Plana and Imparcial RD
+Map: © OpenStreetMap contributors (ODbL)
+
+Tags: Haiti, Dominican Republic, deportations, Haitian migrants, DGM, Dajabon, Haiti news, immigration
+
+Pinned comment:
+Do you have family affected by the deportations from the Dominican Republic?
+
+Facebook caption:
+The Dominican Republic says it deported 8,343 people in one week and detained 9,571 more. It says the operations will continue through the holidays.
+#haiti #dominicanrepublic #deportations #haitinews #diaspora #immigration #breakingnews #news
