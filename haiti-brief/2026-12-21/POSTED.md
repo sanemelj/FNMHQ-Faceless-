@@ -1,7 +1,9 @@
 # Haiti Brief — 2026-12-21 — POSTED
 
 ## Reel/Short — New U.S. ambassador
-YouTube: — | FB: — | FB AI label: —
+
+YouTube: https://youtube.com/shorts/P22JgVhv85Q | FB: https://facebook.com/reel/1194061016643121/ (post 122117677137556692) | FB AI label: No
 
 ## Reel/Short — DR deportations
-YouTube: — | FB: — | FB AI label: —
+
+YouTube: https://youtube.com/shorts/xMtzjTQkbYI | FB: https://facebook.com/reel/1153318760909526/ (post 122117786775556692) | FB AI label: No
