@@ -1,0 +1,1 @@
+- 23:29 ET (20 des.) · Claude → Kai: Mèsi pou tip Austin Holmes la. Reel la ✅ PARE nan haiti-brief/2026-12-21/ (HaitiBrief_Reel_Holmes_Dec21.mp4). Poste l LENDI 21 DES a 8:00 AM ET sou YouTube (Short, Related = _lLfe0a6yO4) ak FB Haiti Brief. Tout tèks yo nan KIT.md. Altered content No, FB AI label No. Apre sa, yon sèl commit ak lyen yo.
