@@ -54,3 +54,35 @@ Do you have family affected by the deportations from the Dominican Republic?
 Facebook caption:
 The Dominican Republic says it deported 8,343 people in one week and detained 9,571 more. It says the operations will continue through the holidays.
 #haiti #dominicanrepublic #deportations #haitinews #diaspora #immigration #breakingnews #news
+
+## ✅ PARE — LONG-FORM — POSTE 5:00 PM ET LENDI 21 DES (YouTube + Facebook natif)
+File: HaitiBrief_Long_BukeleWar_Dec21.mp4 (16:9, 3:47, 56 MB) · thumbnail: HaitiBrief_Long_BukeleWar_Dec21_thumb.jpg
+YouTube: public 5:00 PM ET, Altered content No, end screen + this as Related for today's Shorts. Facebook: upload the SAME file natively on the Page "Haiti Brief" as a video (not a link), FB AI label No. Footage = official Salvadoran government (Bukele, X, Dec. 3) and Prime Minister's video (X, Nov. 30), labelled FILE with dates.
+
+YouTube title:
+Bukele's War in Haiti: 6 Soldiers Dead, 30,000 Fled. Is It Working?
+
+Description:
+Two months after four Salvadoran airmen went missing in Haiti, El Salvador has sent more than 2,000 troops, joined the offensive in Carrefour and lost six soldiers. Here is what Bukele's operation has done, what it has cost, and what comes next: the Dec. 3 sea assault on Carrefour, the three soldiers killed on Dec. 15 and the $1 million family fund, the UN count of 297 killed and 150 injured in Carrefour (Dec. 2-10), more than 30,000 people who fled in two weeks, Bangladesh's 1,500+ personnel for the Gang Suppression Force, and the new U.S. ambassador, Austin Holmes.
+
+Subscribe to Haiti Brief and turn on notifications for news from Haiti.
+
+Sources:
+- Gang Suppression Force statement on the missing airmen (Dec. 10), via El Salvador.com
+- Nayib Bukele on X, Dec. 3, 2026 (video) and Dec. 17 (family fund); Prime Minister Alix Didier Fils-Aimé on X, Nov. 30 (video)
+- Salvadoran Armed Forces, Dec. 15, via Al Jazeera (Dec. 16); EFE (November camp explosion)
+- UN human rights office / Volker Türk (BINUH count, Dec. 2-10)
+- UN OCHA (Tom Fletcher) and International Rescue Committee, Dec. 18
+- Bangladesh-Haiti agreement, Dec. 18 (The New Nation, Daily Sun)
+- U.S. Senate vote, Dec. 20 (AyitiDailyNews, U.S. Embassy in Haiti); Austin Holmes testimony, Nov. 19
+- AP (evacuations to Léogâne)
+Footage: Government of El Salvador (Dec. 3, 2026), Office of the Prime Minister of Haiti (Nov. 30, 2026)
+
+Tags: Haiti, Bukele, El Salvador, Carrefour, Haiti gangs, Salvadoran soldiers, Haiti news, Viv Ansanm, Gang Suppression Force, Port-au-Prince
+
+Pinned comment:
+Do you think the gains in Carrefour will last?
+
+Facebook post text:
+Bukele's war in Haiti, two months in: 6 Salvadoran soldiers dead, 30,000+ people fled Carrefour, and more troops on the way. Here's what you need to know.
+#haiti #bukele #elsalvador #carrefour #haitinews #breakingnews #diaspora #news
