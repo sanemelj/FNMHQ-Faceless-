@@ -9,4 +9,4 @@ YouTube: https://youtube.com/shorts/P22JgVhv85Q | FB: https://facebook.com/reel/
 YouTube: https://youtube.com/shorts/xMtzjTQkbYI | FB: https://facebook.com/reel/1153318760909526/ (post 122117786775556692) | FB AI label: No
 
 ## LONG-FORM — Bukele war
-YouTube: — | FB: — | FB AI label: —
+YouTube: https://youtube.com/watch?v=n6rRh9ksoZY | FB: https://facebook.com/1406337205904899/posts/122117817513556692 (post 122117817513556692, native video, published Dec 21 5:00 PM ET) | FB AI label: No
