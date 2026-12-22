@@ -57,3 +57,30 @@ Caption: The Dominican Republic says it deported 8,343 people in one week and de
 4) 9:00 PM ET · HaitiBrief_FBReel_L36_US_Dec22.mp4 · comment: the L36 YouTube link
 Caption: 1,373 people deported from the U.S. to Haiti on 17 flights since TPS ended, Human Rights Watch says.
 #haiti #tps #deportations #immigration #haitinews #diaspora #usnews #news
+
+## ✅ PARE — POSTE 1:30 PM ET — Short/Reel: Gangs hit back in Carrefour (YouTube Short + FB Reel)
+File: HaitiBrief_Reel_KafouBack_Dec22.mp4 (9:16, 43 s) · cover: HaitiBrief_Reel_KafouBack_Dec22_cover.jpg · captions: .srt
+Opening footage = Salvadoran government video, Dec. 3, labelled FILE on screen. Altered content: No · FB AI label: No.
+Related video (YouTube): https://youtu.be/n6rRh9ksoZY
+
+YouTube title:
+Gangs Hit Back in Carrefour. Haiti Charters a Ship to Get People Out #Shorts
+
+Description:
+Gangs have launched a counter-offensive in Carrefour a week after police and Salvadoran troops celebrated retaking the area, residents told NAGO News: gang members broke through walls between houses to move unseen, blocked roads and beat people trying to leave. The government has chartered a large ship to evacuate thousands of residents stranded for days at the Abraham Terminal, taking them mainly to Miragoâne and Petit-Goâve, Communication Secretary Lucien Jura said. Clashes keep returning in Bizoton, Thorland, Fontamara and Martissant. More than 30,000 people have fled Carrefour in two weeks (UN OCHA, IRC); experts quoted by NAGO News say the real number is higher.
+
+Subscribe to Haiti Brief and turn on notifications for news from Haiti.
+
+Sources:
+- NAGO News, Dec. 21 and Dec. 22, 2026; Televizyon Lakay, Dec. 22
+- UN OCHA and IRC, Dec. 18
+Footage: Government of El Salvador, Dec. 3, 2026 (file). Map: © OpenStreetMap contributors (ODbL)
+
+Tags: Haiti, Carrefour, Haiti gangs, evacuation, Port-au-Prince, Haiti news, Martissant, Salvadoran troops
+
+Pinned comment:
+Do you know someone still stuck in Carrefour?
+
+Facebook caption:
+Gangs are hitting back in Carrefour, residents say, and the government has chartered a ship to evacuate thousands.
+#haiti #carrefour #haitinews #breakingnews #bukele #diaspora #portauprince #news
