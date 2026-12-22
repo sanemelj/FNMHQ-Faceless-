@@ -9,7 +9,7 @@ Facebook caption:
 Six Salvadoran soldiers have died in Haiti since October, and more than 30,000 people have fled Carrefour. Bukele's war in Haiti, two months in.
 #haiti #bukele #elsalvador #carrefour #haitinews #breakingnews #diaspora #news
 
-## ✅ PARE — LONG-FORM hb-L36 (nouvo montaj, 9:05) — POSTE 7:00 PM ET (YOUTUBE SÈLMAN, pa Facebook aswè a)
+## ✅ PARE — LONG-FORM hb-L36 (nouvo montaj, 9:05) — POSTE 8:00 PM ET (YOUTUBE SÈLMAN, pa Facebook aswè a)
 File: HaitiBrief_Long_950aDay_Dec22.mp4 (16:9, 9:05)
 Thumbnail YouTube, Test & Compare: A = HaitiBrief_Long_950aDay_Dec22_thumbA.jpg (ble, THEN WHAT?), B = HaitiBrief_Long_950aDay_Dec22_thumbB.jpg (wouj). Facebook: A.
 YouTube: Altered content No. FB: upload the same file natively on the Page; FB AI label mirrors YouTube.
@@ -128,7 +128,7 @@ Facebook:
 Haiti's judicial police arrested attorney Palvin Phizéma this Tuesday, in the investigation into the killing of President Jovenel Moïse. The authorities have not said why. He is presumed innocent.
 #haiti #jovenelmoise #haitinews
 
-## ✅ PARE — FACEBOOK SÈLMAN — POSTE 8:30 PM ET — Reel: Champ de Mars lights up again (bon nouvèl jodi a)
+## ✅ PARE — FACEBOOK SÈLMAN — POSTE 8:45 PM ET — Reel: Champ de Mars lights up again (bon nouvèl jodi a)
 File: HaitiBrief_FBReel_ChampDeMars_Dec22.mp4 (9:16, 37 s) · cover: HaitiBrief_FBReel_ChampDeMars_Dec22_cover.jpg · FB AI label: No (animated illustration)
 Pa sou YouTube aswè a: nou deja gen 2 Shorts jodi a.
 
@@ -140,3 +140,27 @@ Would you go?
 
 First comment (as the Page):
 Sources: Le Nouvelliste, AlterPresse, Vant Bèf Info. Dec. 22, 2026
+
+## ✅ PARE — Reel: 28 bus passengers reported kidnapped in Gros-Morne — FACEBOOK 7:30 PM ET ASWÈ A · YOUTUBE Short 23 des. 7:00 AM ET (sèlman si Claude konfime l nan NOTES)
+File: HaitiBrief_Reel_GrosMorne_Dec22.mp4 (9:16, 41 s) · cover: HaitiBrief_Reel_GrosMorne_Dec22_cover.jpg
+Altered content / FB AI label: No (animated graphics)
+
+YouTube title:
+28 Bus Passengers Reported Kidnapped in Gros-Morne, Haiti #Shorts
+
+Description:
+Armed men hijacked a Sans Souci company bus at Carrefour Telle in Gros-Morne, Artibonite, and 28 passengers are reported kidnapped. Mayor Hubert Cénéac said on Tuesday, Dec. 22 that he cannot confirm the kidnappings. He confirmed the death of a van owner, shot on Monday near the Acul bridge. At least 13 people were killed in Acul on Dec. 14. The gang Kokorat San Ras is being blamed. The mayor is asking drivers and passengers to avoid that stretch of road.
+
+Sources: Haiti Press Network, Vant Bèf Info (Dec. 22, 2026)
+Music: Monthaholic, Schwartzy (YouTube Audio Library)
+
+Tags: Haiti, Gros-Morne, Artibonite, Haiti news, kidnapping, Haiti travel
+
+Pinned comment:
+Do you have family traveling through the Artibonite this week?
+
+Facebook:
+Armed men hijacked a bus in Gros-Morne, and 28 passengers are reported kidnapped. The mayor says he can't confirm the kidnappings yet, and he's asking everyone to stay off that road.
+
+If someone you love is traveling through the Artibonite this week, send them this.
+#haiti #grosmorne #artibonite #haitinews

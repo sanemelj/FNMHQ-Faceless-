@@ -17,3 +17,6 @@ YouTube: — | FB: — | FB AI label: —
 
 ## FB-only Reel — Champ de Mars
 FB: — | FB AI label: —
+
+## Reel/Short — Gros-Morne bus
+FB: — | YouTube (23 des.): — | FB AI label: —
