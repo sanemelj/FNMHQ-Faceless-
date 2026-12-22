@@ -11,3 +11,6 @@ L35 Cost: https://facebook.com/reel/1950976352562264/ (post 122118117765556692) 
 
 ## Reel/Short — Gangs hit back in Carrefour
 YouTube: — | FB: — | FB AI label: —
+
+## Reel/Short — Attorney arrested, Moïse case
+YouTube: — | FB: — | FB AI label: —

@@ -102,3 +102,28 @@ Do you know someone still stuck in Carrefour?
 Facebook caption:
 Gangs are hitting back in Carrefour, residents say, and the government has chartered a ship to evacuate thousands.
 #haiti #carrefour #haitinews #breakingnews #bukele #diaspora #portauprince #news
+
+## ✅ PARE — POSTE KOUNYA (anvan 6:00 PM ET) — Short/Reel: attorney arrested in the Moïse case (YouTube Short + FB Reel)
+File: HaitiBrief_Reel_AttorneyArrest_Dec22.mp4 (9:16, 41 s) · cover: HaitiBrief_Reel_AttorneyArrest_Dec22_cover.jpg
+YouTube: Altered content No. FB AI label mirrors YouTube.
+
+YouTube title:
+1,994 Days Later, Haiti Arrests an Attorney in the Moïse Case #Shorts
+
+Description:
+Haiti's judicial police (DCPJ) arrested attorney Palvin Phizéma on Tuesday, Dec. 22, on a warrant from investigating judge Jean Denis Cyprien, in the investigation into the July 7, 2021 killing of President Jovenel Moïse. The authorities have not said why, and he is presumed innocent. Pastor Gérard Forges was detained in the same case on Dec. 13. The case in Haiti has not produced a final conviction.
+
+Subscribe to Haiti Brief and turn on notifications for news from Haiti.
+
+Sources: Haiti Press Network, Vant Bèf Info, Juno7 (Dec. 22, 2026)
+Music: The Marble Cinematic University, Ezra Lipp (YouTube Audio Library)
+The warrant and the house on screen are graphics, not real documents or images.
+
+Tags: Haiti, Jovenel Moise, Haiti news, DCPJ, Moise assassination, Port-au-Prince, Haiti justice
+
+Pinned comment:
+Do you think Haiti's courts will finish this case?
+
+Facebook:
+Haiti's judicial police arrested attorney Palvin Phizéma this Tuesday, in the investigation into the killing of President Jovenel Moïse. The authorities have not said why. He is presumed innocent.
+#haiti #jovenelmoise #haitinews
