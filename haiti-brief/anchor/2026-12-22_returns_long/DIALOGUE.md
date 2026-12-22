@@ -13,6 +13,6 @@ Livre A1–A3 → `anchor/2026-12-22_returns_long/from_kai/` (`HaitiBrief_L36_A1
 ## A1 — CLAIRE · ouvèti (~8 s)
 > Claire says: "More than two hundred ninety-seven thousand Haitians were sent back to Haiti this year, the U.N. migration agency says."
 ## A2 — MARC · mitan (~7 s)
-> Marc says: "Most of them came from the Dominican Republic, where deportations have not slowed down."
+> Marc says: "In one week in December alone, the Dominican Republic deported more than eight thousand people."
 ## A3 — CLAIRE · fèmti (~8 s)
 > Claire says: "Do you have family who was sent back this year? Tell us in the comments, and subscribe to Haiti Brief."
