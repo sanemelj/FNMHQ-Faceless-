@@ -8,3 +8,33 @@ First comment (as the Page "Haiti Brief", check the posting identity): Full vide
 Facebook caption:
 Six Salvadoran soldiers have died in Haiti since October, and more than 30,000 people have fled Carrefour. Bukele's war in Haiti, two months in.
 #haiti #bukele #elsalvador #carrefour #haitinews #breakingnews #diaspora #news
+
+## ✅ PARE (vèsyon san avatar) — LONG-FORM hb-L36 — POSTE 5:00 PM ET (YouTube + Facebook natif)
+File: HaitiBrief_Long_Returns_Dec22_noav.mp4 (16:9, 2:50, 43 MB) · thumbnail: HaitiBrief_Long_Returns_Dec22_thumb.jpg
+If Claude adds a version WITH the avatar clips before 4:00 PM ET, it will be HaitiBrief_Long_Returns_Dec22.mp4: post that one instead. Otherwise post this file at 5 PM ET.
+YouTube: Altered content No for this file (Yes only for the avatar version). FB: upload the same file natively on the Page; FB AI label mirrors YouTube.
+
+YouTube title:
+297,000 Haitians Sent Back in 2026. Where They're Coming From
+
+Description:
+More than 297,000 Haitians were forcibly returned to Haiti in 2026 from countries across the Americas, the UN migration agency (IOM) said on Dec. 21, up from 283,000+ on Dec. 1. IOM is asking for $76.8 million to help more than 600,000 Haitians in 2027; its 2026 plan received less than half of the $60 million it needed. The Dominican Republic says it deported 8,343 undocumented foreigners in one week (Dec. 10-17) and detained 9,571 more. Human Rights Watch counted 1,373 people deported from the U.S. on 17 flights to Cap-Haïtien since TPS ended (as of Dec. 10). A House bill to extend TPS for Haiti passed in April; the Senate has not voted, and this Congress ends Jan. 3. Inside Haiti, nearly 1.5 million people are displaced. More than 300 Bangladeshi soldiers and police arrived on Dec. 21 to join the Gang Suppression Force.
+
+Subscribe to Haiti Brief and turn on notifications for news from Haiti.
+
+Sources:
+- IOM announcement, Dec. 21, 2026 (via Passport File, Mirage News, Vant Bèf Info)
+- Dominican Republic General Directorate of Migration (DGM), Dec. 18, via Panorama
+- Human Rights Watch, citing IOM and Haiti's National Migration Office (ONM), as of Dec. 10
+- UN OCHA and IRC, Dec. 18
+- Gang Suppression Force, Dec. 21 (via La Tribune News, Gazette Haiti); EFE
+Maps: © OpenStreetMap contributors (ODbL)
+
+Tags: Haiti, deportations, IOM, Dominican Republic, TPS, Haitian migrants, Haiti news, Cap-Haitien, immigration
+
+Pinned comment:
+Was someone in your family sent back this year?
+
+Facebook post text:
+More than 297,000 Haitians were sent back to Haiti in 2026, the UN migration agency says. In one week in December, the Dominican Republic deported 8,343 people. Here's the full picture.
+#haiti #deportations #dominicanrepublic #tps #haitinews #diaspora #immigration #news

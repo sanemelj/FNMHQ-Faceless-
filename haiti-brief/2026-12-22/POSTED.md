@@ -2,3 +2,6 @@
 
 ## FB-only Reel — Bukele war cut
 FB: — | FB AI label: —
+
+## LONG-FORM hb-L36 — Returns
+YouTube: — | FB: — | FB AI label: —
