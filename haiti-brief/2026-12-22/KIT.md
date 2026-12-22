@@ -38,3 +38,22 @@ Was someone in your family sent back this year?
 Facebook post text:
 More than 297,000 Haitians were sent back to Haiti in 2026, the UN migration agency says. In one week in December, the Dominican Republic deported 8,343 people. Here's the full picture.
 #haiti #deportations #dominicanrepublic #tps #haitinews #diaspora #immigration #news
+
+## ✅ PARE — FACEBOOK SÈLMAN — 4 Reel chapit koupe nan long-form yo (Sam, 22 des: "mete long form lan sou Facebook tou menm si ou divize li an short")
+Post each on the Page "Haiti Brief" ONLY (not YouTube), at least 1 h apart, with the first comment (as the Page) = the full video link. FB AI label: No.
+
+1) 11:30 AM ET · HaitiBrief_FBReel_L35_Cost_Dec22.mp4 · comment: Full video: https://youtu.be/n6rRh9ksoZY
+Caption: Six Salvadoran soldiers have died in Haiti since October, and four airmen are still missing. Here's what Bukele's war in Haiti has cost so far.
+#haiti #bukele #elsalvador #haitinews #breakingnews #diaspora #carrefour #news
+
+2) 2:30 PM ET · HaitiBrief_FBReel_L35_People_Dec22.mp4 · comment: Full video: https://youtu.be/n6rRh9ksoZY
+Caption: The UN counted at least 297 people killed in Carrefour between Dec. 2 and 10, and more than 30,000 have fled in two weeks.
+#haiti #carrefour #haitinews #un #breakingnews #diaspora #bukele #news
+
+3) 7:00 PM ET (after the L36 long-form is live) · HaitiBrief_FBReel_L36_DR_Dec22.mp4 · comment: the L36 YouTube link from POSTED.md
+Caption: The Dominican Republic says it deported 8,343 people in one week and detained 9,571 more.
+#haiti #dominicanrepublic #deportations #haitinews #diaspora #immigration #breakingnews #news
+
+4) 9:00 PM ET · HaitiBrief_FBReel_L36_US_Dec22.mp4 · comment: the L36 YouTube link
+Caption: 1,373 people deported from the U.S. to Haiti on 17 flights since TPS ended, Human Rights Watch says.
+#haiti #tps #deportations #immigration #haitinews #diaspora #usnews #news

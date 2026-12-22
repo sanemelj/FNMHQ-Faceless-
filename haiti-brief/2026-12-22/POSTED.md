@@ -5,3 +5,6 @@ FB: — | FB AI label: —
 
 ## LONG-FORM hb-L36 — Returns
 YouTube: — | FB: — | FB AI label: —
+
+## FB-only chapter Reels (4)
+L35 Cost: — | L35 People: — | L36 DR: — | L36 US: —
