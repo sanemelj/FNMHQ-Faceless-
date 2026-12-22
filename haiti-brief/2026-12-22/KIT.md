@@ -127,3 +127,16 @@ Do you think Haiti's courts will finish this case?
 Facebook:
 Haiti's judicial police arrested attorney Palvin Phizéma this Tuesday, in the investigation into the killing of President Jovenel Moïse. The authorities have not said why. He is presumed innocent.
 #haiti #jovenelmoise #haitinews
+
+## ✅ PARE — FACEBOOK SÈLMAN — POSTE 8:30 PM ET — Reel: Champ de Mars lights up again (bon nouvèl jodi a)
+File: HaitiBrief_FBReel_ChampDeMars_Dec22.mp4 (9:16, 37 s) · cover: HaitiBrief_FBReel_ChampDeMars_Dec22_cover.jpg · FB AI label: No (animated illustration)
+Pa sou YouTube aswè a: nou deja gen 2 Shorts jodi a.
+
+Facebook:
+Haiti's Commerce Ministry went back to work on the Champ de Mars today, two years after gang violence shut it down. Three nights ago, Tour 2004 was lit again, and people have been coming out in the evening.
+
+Would you go?
+#haiti #portauprince #champdemars #haitinews
+
+First comment (as the Page):
+Sources: Le Nouvelliste, AlterPresse, Vant Bèf Info. Dec. 22, 2026

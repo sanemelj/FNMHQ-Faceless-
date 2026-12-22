@@ -14,3 +14,6 @@ YouTube: — | FB: — | FB AI label: —
 
 ## Reel/Short — Attorney arrested, Moïse case
 YouTube: — | FB: — | FB AI label: —
+
+## FB-only Reel — Champ de Mars
+FB: — | FB AI label: —
