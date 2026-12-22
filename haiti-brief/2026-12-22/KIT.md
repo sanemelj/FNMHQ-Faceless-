@@ -9,7 +9,7 @@ Facebook caption:
 Six Salvadoran soldiers have died in Haiti since October, and more than 30,000 people have fled Carrefour. Bukele's war in Haiti, two months in.
 #haiti #bukele #elsalvador #carrefour #haitinews #breakingnews #diaspora #news
 
-## ✅ PARE — LONG-FORM hb-L36 (nouvo montaj, 9:05) — POSTE 7:00 PM ET (YouTube + Facebook natif)
+## ✅ PARE — LONG-FORM hb-L36 (nouvo montaj, 9:05) — POSTE 7:00 PM ET (YOUTUBE SÈLMAN, pa Facebook aswè a)
 File: HaitiBrief_Long_950aDay_Dec22.mp4 (16:9, 9:05)
 Thumbnail YouTube, Test & Compare: A = HaitiBrief_Long_950aDay_Dec22_thumbA.jpg (ble, THEN WHAT?), B = HaitiBrief_Long_950aDay_Dec22_thumbB.jpg (wouj). Facebook: A.
 YouTube: Altered content No. FB: upload the same file natively on the Page; FB AI label mirrors YouTube.
@@ -68,11 +68,11 @@ Caption: Six Salvadoran soldiers have died in Haiti since October, and four airm
 Caption: The UN counted at least 297 people killed in Carrefour between Dec. 2 and 10, and more than 30,000 have fled in two weeks.
 #haiti #carrefour #haitinews #un #breakingnews #diaspora #bukele #news
 
-3) 8:30 PM ET · HaitiBrief_FBReel_L36_DR_Dec22.mp4 · comment: the L36 YouTube link
+3) ⛔ ANILE, PA POSTE (repetisyon) · HaitiBrief_FBReel_L36_DR_Dec22.mp4 · comment: the L36 YouTube link
 Caption: The Dominican Republic says it deported 8,343 people in one week and detained 9,571 more.
 #haiti #dominicanrepublic #deportations #haitinews #diaspora #immigration #breakingnews #news
 
-4) 10:00 PM ET · HaitiBrief_FBReel_L36_US_Dec22.mp4 · comment: the L36 YouTube link
+4) ⛔ ANILE, PA POSTE (repetisyon) · HaitiBrief_FBReel_L36_US_Dec22.mp4 · comment: the L36 YouTube link
 Caption: 1,373 people deported from the U.S. to Haiti on 17 flights since TPS ended, Human Rights Watch says.
 #haiti #tps #deportations #immigration #haitinews #diaspora #usnews #news
 
