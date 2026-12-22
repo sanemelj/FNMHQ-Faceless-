@@ -9,10 +9,9 @@ Facebook caption:
 Six Salvadoran soldiers have died in Haiti since October, and more than 30,000 people have fled Carrefour. Bukele's war in Haiti, two months in.
 #haiti #bukele #elsalvador #carrefour #haitinews #breakingnews #diaspora #news
 
-## ⛔ PA POSTE JODI A — LONG-FORM hb-L36 — montaj la ap refèt, nouvo lè a ap nan NOTES 23 des.
-File: HaitiBrief_Long_Returns_Dec22_FULL.mp4 (16:9, 9:05) · thumbnail: HaitiBrief_Long_Returns_Dec22_thumb.jpg
-Vèsyon 2:50 la (_noav) retire: pa poste l.
-YouTube Test & Compare (thumbnail): A = HaitiBrief_Long_Returns_Dec22_thumb.jpg, B = HaitiBrief_Long_Returns_Dec22_thumbB.jpg.
+## ✅ PARE — LONG-FORM hb-L36 (nouvo montaj, 9:05) — POSTE 7:00 PM ET (YouTube + Facebook natif)
+File: HaitiBrief_Long_950aDay_Dec22.mp4 (16:9, 9:05)
+Thumbnail YouTube, Test & Compare: A = HaitiBrief_Long_950aDay_Dec22_thumbA.jpg (ble, THEN WHAT?), B = HaitiBrief_Long_950aDay_Dec22_thumbB.jpg (wouj). Facebook: A.
 YouTube: Altered content No. FB: upload the same file natively on the Page; FB AI label mirrors YouTube.
 
 YouTube title:
@@ -45,8 +44,8 @@ Sources:
 - Human Rights Watch, Sept. 21 and Dec. 16, 2026
 - Le Nouvelliste, Dec. 4, 2026; Miami Herald (UN speech, Sept. 25)
 - UN OCHA and IRC, Dec. 18; Gang Suppression Force, Dec. 21; EFE
-Maps: © OpenStreetMap contributors (ODbL)
-Photos: Stefan Krasowski (CC BY 2.0); Bdx (CC BY-SA 4.0); Joe Ravi (CC BY-SA 3.0); Architect of the Capitol (public domain); MichelleWalz (CC BY 2.0), via Wikimedia Commons and Flickr. Images cropped, darkened and blurred.
+Photos: Stefan Krasowski (CC BY 2.0); Bdx (CC BY-SA 4.0); Joe Ravi (CC BY-SA 3.0); Architect of the Capitol (public domain); MichelleWalz (CC BY 2.0), via Wikimedia Commons and Flickr. Images cropped and converted to dots.
+Icons: Font Awesome Free (CC BY 4.0). Borders: Natural Earth (public domain).
 Archive footage: Presidency of El Salvador, Dec. 3, 2026
 
 Tags: Haiti, Haiti deportations, TPS Haiti, Dominican Republic, Haitian migrants, Cap-Haitien, IOM, Haiti news, immigration
@@ -69,11 +68,11 @@ Caption: Six Salvadoran soldiers have died in Haiti since October, and four airm
 Caption: The UN counted at least 297 people killed in Carrefour between Dec. 2 and 10, and more than 30,000 have fled in two weeks.
 #haiti #carrefour #haitinews #un #breakingnews #diaspora #bukele #news
 
-3) 8:30 PM ET · HaitiBrief_FBReel_L36_DR_Dec22.mp4 · comment: none tonight
+3) 8:30 PM ET · HaitiBrief_FBReel_L36_DR_Dec22.mp4 · comment: the L36 YouTube link
 Caption: The Dominican Republic says it deported 8,343 people in one week and detained 9,571 more.
 #haiti #dominicanrepublic #deportations #haitinews #diaspora #immigration #breakingnews #news
 
-4) 10:00 PM ET · HaitiBrief_FBReel_L36_US_Dec22.mp4 · comment: none tonight
+4) 10:00 PM ET · HaitiBrief_FBReel_L36_US_Dec22.mp4 · comment: the L36 YouTube link
 Caption: 1,373 people deported from the U.S. to Haiti on 17 flights since TPS ended, Human Rights Watch says.
 #haiti #tps #deportations #immigration #haitinews #diaspora #usnews #news
 
