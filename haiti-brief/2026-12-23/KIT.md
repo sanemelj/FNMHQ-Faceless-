@@ -18,3 +18,33 @@ Tags: Haiti, Gros-Morne, Artibonite, Haiti news, Cap-Haitien, Haiti travel, Koko
 
 Pinned comment:
 Do you have family traveling between Port-au-Prince and Cap-Haïtien this week?
+
+## ✅ PARE — LONG-FORM hb-L37 (8:31) — POSTE 5:00 PM ET — YOUTUBE
+File: HaitiBrief_Long_WhosInCharge_Dec23.mp4 (16:9, 8:31)
+Thumbnail, Test & Compare: A = HaitiBrief_Long_WhosInCharge_Dec23_thumbA.jpg (EMPTY SINCE 2021), B = HaitiBrief_Long_WhosInCharge_Dec23_thumbB.jpg (WHO CHOSE HIM?)
+Altered content: No (animated graphics and official photos). Facebook: upload the same file natively Dec. 24 at 12:00 PM ET.
+Before posting: read NOTES. Claude re-checks the facts at 3 PM ET (did the prime minister answer or resign?). If NOTES says TANN, wait.
+
+YouTube title:
+Haiti Hasn't Voted in Almost 10 Years. So Who's in Charge?
+
+Description:
+Haiti has no elected president, no elected senator and no elected mayor. The last vote was held on January 29, 2017. On Monday, December 21, 2026, a group of political parties and civil society organizations asked Prime Minister Alix Didier Fils-Aimé and his cabinet to leave. Who put him in charge, what the constitution says, and when Haitians are supposed to vote again.
+
+Dates to watch: December 26 (first list of candidates), January 18, 2027 (final list), July 18, 2027 (first round), October 4, 2027 (second round and local elections).
+
+Subscribe to Haiti Brief and turn on notifications for news from Haiti.
+
+Sources:
+- Provisional Electoral Council (CEP), electoral calendar, Oct. 28 and Dec. 1, 2026
+- Le Nouvelliste, AlterPresse, Rezo Nòdwès, Haiti Press Network, Juno7, Vant Bèf Info, Radio Télé Caramel, The Haitian Times
+- Miami Herald (voter registration), IOM (displacement), Al Jazeera and NPR (end of parliamentary terms)
+
+Photos: Office of the Prime Minister of Haiti (Nov. 18, 2026); White House / U.S. Embassy in Haiti, public domain (2018)
+Icons: Font Awesome Free (CC BY 4.0). Map: Natural Earth.
+Music: Obon Fog, The Mini Vandals (YouTube Audio Library)
+
+Tags: Haiti, Haiti elections, Haiti news, Alix Didier Fils-Aimé, Haiti prime minister, Haiti election 2027, Haiti government, Michel Martelly, CEP Haiti, Port-au-Prince
+
+Pinned comment:
+Should the prime minister stay until the July vote, or leave now? Tell us why, and where you're watching from.
