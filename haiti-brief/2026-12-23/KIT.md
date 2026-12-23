@@ -72,3 +72,17 @@ One win. That's all that separates Haiti's women from the World Cup. Haiti plays
 
 What's your score? Tag someone who'll be watching.
 #haiti #grenadieres #womensworldcup
+
+## ✅ PARE — FACEBOOK REEL — POSTE 1:00 PM ET (omwen 1 è apre Reel Mondyal la) — hb-R-VillageDeDieu — BREAKING
+File: HaitiBrief_FBReel_VillageDeDieu_Dec23.mp4 (9:16, 42 s) · cover: HaitiBrief_FBReel_VillageDeDieu_Dec23_cover.jpg
+Facebook ONLY for now. FB AI label: No (animated map). YouTube waits for official footage of today's operation.
+Before posting: if an official count is out, tell Claude in NOTES first (the Reel says there is none yet).
+
+Facebook caption:
+Haitian police and the Task Force are on the offensive today in Martissant and Village de Dieu, in Port-au-Prince. Haitian outlets report drones, armored vehicles and units on foot. There's no official count yet.
+
+Do you have family in that area? Send them this.
+#haiti #portauprince #martissant #haitinews
+
+Sources (first comment): Haiti Press Network, Vant Bèf Info (Dec. 23, 2026). Map: © OpenStreetMap contributors.
+Music: The Marble Cinematic University, Ezra Lipp (YouTube Audio Library)
