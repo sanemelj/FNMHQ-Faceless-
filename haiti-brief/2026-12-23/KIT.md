@@ -86,3 +86,30 @@ Do you have family in that area? Send them this.
 
 Sources (first comment): Haiti Press Network, Vant Bèf Info (Dec. 23, 2026). Map: © OpenStreetMap contributors.
 Music: The Marble Cinematic University, Ezra Lipp (YouTube Audio Library)
+
+## ✅ PARE — hb-R-293Soldiers (39 s, imaj OFISYÈL Bukele jodi a) — PRIYORITE #1
+File: HaitiBrief_Short_293Soldiers_Dec23.mp4 (9:16) · cover: HaitiBrief_Short_293Soldiers_Dec23_cover.jpg
+FACEBOOK REEL: POSTE 8:00 PM ET ASWÈ A (23 des.)
+YOUTUBE SHORT: 7:00 AM ET 24 des. SI NOTES di "YOUTUBE ASWÈ A", poste l touswit olye 7 AM.
+Altered content / FB AI label: No (real official footage). Related video (YT): https://youtube.com/watch?v=gT1wn1sJ2yk
+
+YouTube title:
+293 Salvadoran Soldiers Just Left Haiti. 293 Replaced Them #Shorts
+
+Description:
+President Nayib Bukele announced on Wednesday, Dec. 23, 2026 that 293 Salvadoran soldiers chose to return home from Haiti, with no sanctions, and that 293 others were selected from more than 5,000 volunteers to replace them. It is the second group: 96 went home in November, 389 in all. The announcement comes eight days after three Salvadoran soldiers were killed in Haiti; Bukele did not link the two.
+
+Video: Nayib Bukele (@nayibbukele), Dec. 23, 2026
+Sources: Nayib Bukele on X, El Diario de Hoy, elsalvador.com, Infobae/EFE, Vant Bèf Info, Le Nouvelliste (Dec. 23, 2026)
+Music: Monthaholic, Schwartzy (YouTube Audio Library)
+
+Tags: Bukele, Haiti, El Salvador, Salvadoran soldiers, Haiti news, Bukele Haiti, Haiti gangs, Fuerza Armada El Salvador
+
+Pinned comment:
+If you were them, would you stay or go home?
+
+Facebook:
+293 Salvadoran soldiers just left Haiti. Bukele says they chose to go home, and nobody will be punished. 293 volunteers are taking their place.
+
+If you were them, would you stay or go home?
+#haiti #bukele #elsalvador #haitinews

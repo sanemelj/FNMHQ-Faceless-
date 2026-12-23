@@ -4,3 +4,4 @@
 - hb-L37 (long-form): YouTube: — (pou 5:00 PM ET, apre re-verifikasyon reyalite Claude la a 3 PM ET; FB natif dwe 24 des. 12:00 PM ET)
 - hb-R-WomenWorldCup (Short + Reel): YouTube: https://youtube.com/shorts/_1gKIYvE_Ms (Public, Related = https://youtu.be/oJZ0EiIHSeo, kòmantè epengle kòm @haitibrief, Altered content: No, checks: no issues) | FB: https://facebook.com/reel/1158014113661776/ (post 122118439905556692, state: published) | FB AI label: No
 - hb-R-VillageDeDieu (Reel FB, BREAKING): FB: PWOGRAME pou 1:00 PM ET 23 des. (scheduled post 122118448581556692, state: scheduled) | FB AI label: No | YouTube: ap tann imaj ofisyèl
+- hb-R-293Soldiers (Reel FB 8 PM ET 23 des. + YT Short 7 AM ET 24 des.): FB: — | YouTube: —
