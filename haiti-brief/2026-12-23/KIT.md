@@ -48,3 +48,27 @@ Tags: Haiti, Haiti elections, Haiti news, Alix Didier Fils-Aimé, Haiti prime mi
 
 Pinned comment:
 Should the prime minister stay until the July vote, or leave now? Tell us why, and where you're watching from.
+
+## ✅ PARE — YOUTUBE SHORT + FACEBOOK REEL — POSTE 12:00 PM ET — hb-R-WomenWorldCup (bon nouvèl jodi a)
+File: HaitiBrief_Short_WomenWorldCup_Dec23.mp4 (9:16, 41 s) · cover: HaitiBrief_Short_WomenWorldCup_Dec23_cover.jpg
+YouTube + Facebook. Altered content / FB AI label: No (animated graphics). Related video: https://youtu.be/oJZ0EiIHSeo
+
+YouTube title:
+Haiti's Women Are 1 Win From the 2027 World Cup #Shorts
+
+Description:
+FIFA has confirmed the schedule: Haiti plays Ghana on Friday, February 26, 2027, at 8 PM local time in Rabat, Morocco. One match, and the winner qualifies for the 2027 Women's World Cup in Brazil, in Group E with Germany, South Korea and Norway. Haiti reached the playoff by beating Panama 6-0 on December 2, with three goals from Brittany Raphino. It would be Haiti's second World Cup in a row, after 2023.
+
+Sources: FIFA, Concacaf, The Haitian Times, ESPN, Hespress, Ghana Broadcasting Corporation (Dec. 2-23, 2026)
+Music: Monthaholic, Schwartzy (YouTube Audio Library)
+
+Tags: Haiti women's soccer, Haiti vs Ghana, Women's World Cup 2027, Melchie Dumornay, Brittany Raphino, Haiti football, Grenadieres
+
+Pinned comment:
+Haiti vs Ghana, February 26. What's your score?
+
+Facebook:
+One win. That's all that separates Haiti's women from the World Cup. Haiti plays Ghana on February 26 in Morocco, and the winner goes to Brazil. 🇭🇹
+
+What's your score? Tag someone who'll be watching.
+#haiti #grenadieres #womensworldcup
