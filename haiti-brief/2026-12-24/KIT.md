@@ -2,6 +2,23 @@
 
 YouTube today: the BREAKING Short below as soon as you see it, then the 293 Short at 7:00 AM ET (2026-12-23/KIT.md), then this long-form at 10:00 AM ET. Nothing else on YouTube, except a new BREAKING card. Facebook: L37 native at 12:00 PM ET (2026-12-23/KIT.md).
 
+## 🔴 BREAKING — POSTE KOUNYA — FACEBOOK SÈLMAN — hb-R-VddDay2 (33 s, dezyèm jou ofansif Vilaj de Dye)
+File: HaitiBrief_Reel_VddDay2_Dec24.mp4 (9:16) · cover: HaitiBrief_Reel_VddDay2_Dec24_cover.jpg
+Facebook only for now. Post it the moment you read this, even if L37 just went out. FB AI label: No (animated graphic and text). YouTube waits for official footage shot on Dec. 24.
+Before posting: if an official count is out, write it in NOTES and wait (the Reel says there is none yet).
+
+Facebook caption:
+Christmas Eve in Port-au-Prince started with gunfire. Haitian police are in Village de Dieu for a second day, with the Task Force and Salvadoran soldiers. It's the base of gang leader Izo. There's no official count yet.
+
+Do you have family nearby? Send them this.
+#haiti #portauprince #villagededieu #haitinews
+
+Sources (first comment): Vant Bèf Info, Impulse Web Médias (Dec. 24, 2026)
+Music: The Marble Cinematic University, Ezra Lipp (YouTube Audio Library)
+
+Pinned comment:
+What are you or your family hearing in Port-au-Prince today?
+
 ## 🔴 BREAKING — POSTE KOUNYA — FACEBOOK SÈLMAN — hb-R-PetitGoaveFire (36 s, gwo dife Ti Gwav)
 File: HaitiBrief_Reel_PetitGoaveFire_Dec24.mp4 (9:16) · cover: HaitiBrief_Reel_PetitGoaveFire_Dec24_cover.jpg
 Facebook only (no YouTube). Post it the moment you read this. FB AI label: No (map graphic and text).
