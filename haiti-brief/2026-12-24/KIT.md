@@ -1,0 +1,45 @@
+# Haiti Brief — 2026-12-24 — KIT
+
+YouTube today = ONE story (Sam): the 293 Short at 7:00 AM ET (2026-12-23/KIT.md), then this long-form at 10:00 AM ET. Nothing else on YouTube. Facebook: L37 native at 12:00 PM ET (2026-12-23/KIT.md).
+
+## ✅ PARE — LONG-FORM hb-L38 (8:03) — POSTE 10:00 AM ET — YOUTUBE
+File: HaitiBrief_Long_389Soldiers_Dec24.mp4 (16:9, 8:03)
+Thumbnail, Test & Compare: A = HaitiBrief_Long_389Soldiers_Dec24_thumbA.jpg (389 LEFT, soldiers), B = HaitiBrief_Long_389Soldiers_Dec24_thumbB.jpg (389 GONE, plane)
+Altered content: No (official footage with text). Facebook: same file, native, Dec. 25 at 12:00 PM ET.
+Before posting: read NOTES. Claude re-checks the facts in the morning. If NOTES says TANN, wait.
+After posting: set this video as the Related video of the 293 Soldiers Short, and put its link in the Short's pinned comment.
+
+YouTube title:
+389 of Bukele's Soldiers Left Haiti. What's Going On?
+
+Description:
+On December 23, 2026, President Nayib Bukele said 293 Salvadoran soldiers had chosen to go home from Haiti, and that 293 volunteers were replacing them. With the 96 who left in November, that makes 389 in less than a month. Who is leaving, who is replacing them, what the mission has been through since October, and three things to watch next.
+
+Bukele gave no individual reasons for the departures, and he did not link them to the deaths of six Salvadoran soldiers.
+
+Subscribe to Haiti Brief and turn on notifications for news from Haiti.
+
+Chapters:
+0:00 389 soldiers in less than a month
+0:29 The December 23 announcement
+1:31 The first group: 96
+2:13 What happened in between
+3:12 The place they left
+5:08 The money
+5:43 The view from Haiti
+7:08 Three things to watch
+
+Sources:
+- Nayib Bukele on X (Nov. 10, 29 and 30, Dec. 3, 17 and 23, 2026)
+- elsalvador.com, El Diario de Hoy, La Prensa Gráfica, Infobae, EFE
+- AlterPresse, Haiti Press Network, Vant Bèf Info, Le Nouvelliste, Rezo Nòdwès
+- UN human rights office (OHCHR), UN humanitarian office (OCHA), Amnesty International
+
+Video: Nayib Bukele / Presidency of El Salvador, on X. File footage is dated on screen.
+Map: © OpenStreetMap contributors. Icons: Font Awesome Free (CC BY 4.0).
+Music: Monthaholic, Schwartzy; Obon Fog, The Mini Vandals; The Marble Cinematic University, Ezra Lipp (YouTube Audio Library)
+
+Tags: Haiti, Bukele, Bukele Haiti, El Salvador army, Salvadoran soldiers Haiti, Carrefour Haiti, Haiti news, Haiti gangs, Village de Dieu, Port-au-Prince
+
+Pinned comment:
+If you were one of those soldiers, would you stay or go home? Tell us where you're watching from.
