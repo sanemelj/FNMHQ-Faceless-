@@ -2,7 +2,39 @@
 
 YouTube today: the BREAKING Short below as soon as you see it, then the 293 Short at 7:00 AM ET (2026-12-23/KIT.md), then this long-form at 10:00 AM ET. Nothing else on YouTube, except a new BREAKING card. Facebook: L37 native at 12:00 PM ET (2026-12-23/KIT.md).
 
-## 🔴 BREAKING — POSTE KOUNYA — FACEBOOK SÈLMAN — hb-R-VddDay2 (33 s, dezyèm jou ofansif Vilaj de Dye)
+## 🔴 BREAKING — POSTE KOUNYA — YOUTUBE + FACEBOOK — hb-R-VddExcavator (33 s, nouvo videyo ofisyèl PNH, 4:08 PM ET)
+File: HaitiBrief_Short_VddExcavator_Dec24.mp4 (9:16) · cover: HaitiBrief_Short_VddExcavator_Dec24_cover.jpg
+Post on both the moment you read this. No slot, no 1-hour wait. Altered content / FB AI label: No (real official footage). Related video (YT): https://youtu.be/5o6nmNUzbhA
+It REPLACES hb-R-VddDay2: if VddDay2 is not on Facebook yet, do NOT post it.
+Before posting: if an official count is out, write it in NOTES and wait (the Short says there are no numbers yet).
+
+YouTube title:
+Excavator Rips Into Izo's Stronghold in Haiti. Police Release Video #Shorts
+
+YouTube description:
+Haitian police released new drone video from Village de Dieu on Christmas Eve. It shows an excavator tearing into a building with an armored vehicle beside it. Police say the operation in Martissant continued on Dec. 24 with the Task Force and Salvadoran soldiers. They have not said whose building it is, and there is no official count of deaths or arrests.
+
+389 of Bukele's soldiers left Haiti. The full story: https://youtu.be/5o6nmNUzbhA
+
+Video: Police Nationale d'Haïti (PNH/DICOP), Dec. 24, 2026
+Sources: PNH statement, Dec. 24, 2026; Vant Bèf Info
+Music: Monthaholic, Schwartzy (YouTube Audio Library)
+#haiti #villagededieu #haitinews
+
+Tags: haiti, village de dieu, izo, haiti police, haiti news, martissant, port-au-prince
+
+Facebook caption:
+An excavator is ripping into a building in Village de Dieu, with an armored vehicle right beside it. Haitian police released the video on Christmas Eve. They say the operation is still going with the Task Force and Salvadoran soldiers. They haven't said whose building it is, and there's no official count yet.
+
+If the gangs were gone, would you rebuild there?
+#haiti #villagededieu #haitinews
+
+Video: Police Nationale d'Haïti (PNH), Dec. 24, 2026
+
+Pinned comment:
+If the gangs were gone, would you rebuild in Village de Dieu?
+
+## 🔴 BREAKING — PA POSTE ANKÒ si l poko soti (hb-R-VddExcavator ranplase l) — FACEBOOK SÈLMAN — hb-R-VddDay2 (33 s, dezyèm jou ofansif Vilaj de Dye)
 File: HaitiBrief_Reel_VddDay2_Dec24.mp4 (9:16) · cover: HaitiBrief_Reel_VddDay2_Dec24_cover.jpg
 Facebook only for now. Post it the moment you read this, even if L37 just went out. FB AI label: No (animated graphic and text). YouTube waits for official footage shot on Dec. 24.
 Before posting: if an official count is out, write it in NOTES and wait (the Reel says there is none yet).

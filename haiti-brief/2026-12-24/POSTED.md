@@ -5,3 +5,4 @@
 - hb-L38 (long-form): rete pou 10:00 AM ET 24 des., enfòmasyon re-tcheke pa Claude maten an (pa gen TANN nan NOTES).
 - hb-L37 (Facebook natif): PWOGRAME pou 12:00 PM ET 24 des. (scheduled post 122118743133556692, state: scheduled) | FB AI label: No
 - hb-R-PetitGoaveFire (Reel FB, POSTE KOUNYA): FB: https://facebook.com/reel/1234505675900917/ (post 122118742725556692, state: published, pibliye 24 des. ~09:33 ET) | FB AI label: No
+- hb-R-VddExcavator (Short + Reel, BREAKING): YouTube: — | FB: — | FB AI label: —
