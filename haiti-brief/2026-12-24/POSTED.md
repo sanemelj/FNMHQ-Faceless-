@@ -6,4 +6,4 @@
 - hb-L37 (Facebook natif): https://facebook.com/reel/1637188227722563/ (post 122118743133556692, state: published 24 des. 12:01 PM ET) | FB AI label: No
 - hb-R-PetitGoaveFire (Reel FB, POSTE KOUNYA): FB: https://facebook.com/reel/1234505675900917/ (post 122118742725556692, state: published, pibliye 24 des. ~09:33 ET) | FB AI label: No
 - hb-R-VddDay2 (Reel FB): FB: https://facebook.com/reel/919272397916197/ (post 122118796647556692, state: published ~15:00 ET — anvan nòt ranplasman 16:17 ET a; Claude/Saneme pou deside) | FB AI label: No
-- hb-R-VddExcavator (Short, BREAKING): FB: https://facebook.com/reel/1168947552712548/ (post 122118839505556692, state: published) | YouTube: an kou via browser Studio (fichye pare verifye 12,718,509 bytes) — lyen ap vini | FB AI label: No
+- hb-R-VddExcavator (Short, BREAKING): YouTube: https://youtube.com/shorts/4bzGUtJ_KAM (Public, pibliye 24 des., Related = https://youtu.be/5o6nmNUzbhA, kòmantè epengle kòm @haitibrief, Altered content: No, checks: no claims / no copyright issues) | FB: https://facebook.com/reel/1168947552712548/ (post 122118839505556692, state: published) | FB AI label: No
