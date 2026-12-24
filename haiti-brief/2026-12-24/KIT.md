@@ -2,7 +2,21 @@
 
 YouTube today: the BREAKING Short below as soon as you see it, then the 293 Short at 7:00 AM ET (2026-12-23/KIT.md), then this long-form at 10:00 AM ET. Nothing else on YouTube, except a new BREAKING card. Facebook: L37 native at 12:00 PM ET (2026-12-23/KIT.md).
 
-## 🔴 BREAKING — POSTE KOUNYA — YOUTUBE + FACEBOOK — hb-R-VddExcavator (33 s, nouvo videyo ofisyèl PNH, 4:08 PM ET)
+## 🔴 POSTE KOUNYA — FACEBOOK SÈLMAN — hb-R-ElectionMoney (43 s, PNUD konfime lajan eleksyon an sou yon kont pèsonèl)
+File: HaitiBrief_Reel_ElectionMoney_Dec24.mp4 (9:16) · cover: HaitiBrief_Reel_ElectionMoney_Dec24_cover.jpg
+Facebook only. FB AI label: No (animated graphic and text). Do not name the official in the caption or comments: nobody has been charged.
+
+Facebook caption:
+A UN agency just confirmed that money for Haiti's election went into one official's personal bank account. UNDP says it broke its usual payment procedures, the money was fully returned in November, and its audit office will review the case. AyiboPost puts the first payment at 36 million gourdes, about $275,000. The council's former director says UNDP proposed the arrangement and the council accepted it.
+
+Who should answer for this?
+#haiti #haitielections #haitinews
+
+Pinned comment:
+Sources: UNDP statement, Dec. 24, 2026; HPN; AyiboPost (Dec. 23); RHINEWS. Who should answer for this: the UN agency, the council, or both?
+Music: Obon Fog, The Mini Vandals (YouTube Audio Library)
+
+## 🔴 BREAKING — ✅ POSTE — YOUTUBE + FACEBOOK — hb-R-VddExcavator (33 s, nouvo videyo ofisyèl PNH, 4:08 PM ET)
 File: HaitiBrief_Short_VddExcavator_Dec24.mp4 (9:16) · cover: HaitiBrief_Short_VddExcavator_Dec24_cover.jpg
 Post on both the moment you read this. No slot, no 1-hour wait. Altered content / FB AI label: No (real official footage). Related video (YT): https://youtu.be/5o6nmNUzbhA
 It REPLACES hb-R-VddDay2: if VddDay2 is not on Facebook yet, do NOT post it.
