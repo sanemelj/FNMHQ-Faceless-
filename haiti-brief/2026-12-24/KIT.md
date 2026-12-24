@@ -2,6 +2,22 @@
 
 YouTube today: the BREAKING Short below as soon as you see it, then the 293 Short at 7:00 AM ET (2026-12-23/KIT.md), then this long-form at 10:00 AM ET. Nothing else on YouTube, except a new BREAKING card. Facebook: L37 native at 12:00 PM ET (2026-12-23/KIT.md).
 
+## 🔴 BREAKING — POSTE KOUNYA — FACEBOOK SÈLMAN — hb-R-PetitGoaveFire (36 s, gwo dife Ti Gwav)
+File: HaitiBrief_Reel_PetitGoaveFire_Dec24.mp4 (9:16) · cover: HaitiBrief_Reel_PetitGoaveFire_Dec24_cover.jpg
+Facebook only (no YouTube). Post it the moment you read this. FB AI label: No (map graphic and text).
+Before posting: if an official count of victims or homes is out, write it in NOTES and wait (the Reel says there is no official count).
+
+Facebook caption:
+A big fire tore through downtown Petit-Goâve last night, hours before Christmas Eve. Juno7 reports flames in several areas, including Nan Sinistre, Mache Dimanch and Rue La Justice, in a town with no fire department. The cause isn't confirmed, and there's no official count of victims or homes yet.
+
+Do you have family in Petit-Goâve? Tell us how they're doing.
+#haiti #petitgoave #haitinews
+
+Source: Juno7 (Dec. 24, 2026). Map: © OpenStreetMap contributors. Music: Obon Fog, The Mini Vandals (YouTube Audio Library)
+
+Pinned comment:
+Were you in Petit-Goâve last night? Tell us what you saw.
+
 ## 🔴 BREAKING — POSTE KOUNYA — YOUTUBE + FACEBOOK — hb-R-VddDrone (31 s, videyo ofisyèl PNH)
 File: HaitiBrief_Short_VddDrone_Dec24.mp4 (9:16) · cover: HaitiBrief_Short_VddDrone_Dec24_cover.jpg
 Post on both the moment you read this. Do not wait for a slot and do not wait 1 hour. The 293 Short keeps 7:00 AM ET (or 30 minutes after this one if you read this after 6:30 AM), L38 keeps 10:00 AM ET.
