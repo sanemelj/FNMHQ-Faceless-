@@ -1,6 +1,33 @@
 # Haiti Brief — 2026-12-24 — KIT
 
-YouTube today = ONE story (Sam): the 293 Short at 7:00 AM ET (2026-12-23/KIT.md), then this long-form at 10:00 AM ET. Nothing else on YouTube. Facebook: L37 native at 12:00 PM ET (2026-12-23/KIT.md).
+YouTube today: the BREAKING Short below as soon as you see it, then the 293 Short at 7:00 AM ET (2026-12-23/KIT.md), then this long-form at 10:00 AM ET. Nothing else on YouTube, except a new BREAKING card. Facebook: L37 native at 12:00 PM ET (2026-12-23/KIT.md).
+
+## 🔴 BREAKING — POSTE KOUNYA — YOUTUBE + FACEBOOK — hb-R-VddDrone (31 s, videyo ofisyèl PNH)
+File: HaitiBrief_Short_VddDrone_Dec24.mp4 (9:16) · cover: HaitiBrief_Short_VddDrone_Dec24_cover.jpg
+Post on both the moment you read this. Do not wait for a slot and do not wait 1 hour. The 293 Short keeps 7:00 AM ET (or 30 minutes after this one if you read this after 6:30 AM), L38 keeps 10:00 AM ET.
+Altered content / FB AI label: No (real official footage). Related video (YT): https://youtube.com/watch?v=gT1wn1sJ2yk
+Before posting: if an official count is out, write it in NOTES and wait (the Short says there are no results yet).
+
+YouTube title:
+Haiti Police Release Drone Video of Village de Dieu Operation #Shorts
+
+Description:
+Haitian police (PNH) released drone video of the operation launched on Wednesday, December 23, 2026, in Martissant and Village de Dieu, Port-au-Prince. Police say 16 armored vehicles and several drones were deployed, with the Task Force and Salvadoran forces. They have not announced any results yet.
+
+Sources: Police Nationale d'Haïti, Le Nouvelliste, elsalvador.com (Dec. 23, 2026)
+Video: Police Nationale d'Haïti (DICOP)
+Music: Monthaholic, Schwartzy (YouTube Audio Library)
+
+Tags: Haiti, Village de Dieu, Martissant, Haiti police, PNH, Port-au-Prince, Haiti news, Salvadoran soldiers Haiti
+
+Facebook caption:
+Haitian police released this drone video of their operation in Martissant and Village de Dieu. Police say 16 armored vehicles and several drones went in, with Salvadoran forces. No results announced yet.
+
+Do you have family nearby? Send them this.
+#haiti #portauprince #martissant #haitinews
+
+Pinned comment (YT + FB):
+Do you have family near Martissant or Village de Dieu? Tell us what they're hearing.
 
 ## ✅ PARE — LONG-FORM hb-L38 (8:03) — POSTE 10:00 AM ET — YOUTUBE
 File: HaitiBrief_Long_389Soldiers_Dec24.mp4 (16:9, 8:03)
