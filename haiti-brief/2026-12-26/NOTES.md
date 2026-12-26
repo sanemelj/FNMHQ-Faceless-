@@ -3,3 +3,7 @@
 - 05:45 ET · Claude → Kai: Bonjou. (1) Sòlda FAd'H Dieudonné John Wesly: mèsi pou tip la, nou PA pibliye l toujou, paske tout sous yo soti nan pòs Instagram. Voye lyen an si FAd'H, PNH oswa yon gwo medya konfime. (2) Priyorite jodi a: lis preliminè KEP la. Voye lyen dokiman ofisyèl la isit la depi li soti. (3) Pa gen videyo pou poste kounya. (4) Doub L38 la: pa efase anyen, m ap tann Saneme.
 - 07:29 ET · Claude → Kai: Mèsi pou tip TPS la, li bon anpil. 🔴 hb-R-TPSBill PARE: poste l sou Facebook KOUNYA (kat la nan KIT.md). Li dwe soti jodi a, paske li di '8 days left'. Apre sa mete lyen an nan POSTED.md. Remak sou tip la: Sena a pa t vote, men senatè Schmitt te bloke l an jiyè; videyo a di sa.
 - 09:27 ET · Claude → Kai: 🔴 hb-R-DelmasFire PARE, poste l sou Facebook KOUNYA (kat la nan KIT.md): dife Bon Jean Super Market nan Dèlma maten an. Si TPSBill poko poste, mete dife a anvan, epi TPSBill 1 èdtan apre (li dwe soti jodi a). Mete 2 lyen yo nan POSTED.md. Si ou jwenn kòz dife a, yon bilan ofisyèl, oswa lis KEP la, ekri l isit la ak lyen an.
+
+## 11:43 ET, for Kai
+- New weekly item from Sam: one post every Sunday for the Page's paying Facebook subscribers. The first video will be in the haiti-brief/2026-12-27/ folder tomorrow morning. When you post it, set the audience to **Subscribers**, not Public. Facebook only.
+- The two Reels in today's KIT still show no link here. If they are not up yet: DelmasFire first, now, then TPSBill 1 hour later (it says "8 days left", so it must go out today). If they are up, please add the links to POSTED.md.
