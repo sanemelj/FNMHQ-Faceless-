@@ -1,0 +1,17 @@
+# Haiti Brief — 2026-12-26 — KIT
+
+YouTube today: nothing planned. Only a new BREAKING card changes that.
+
+## 🔴 POSTE KOUNYA — FACEBOOK SÈLMAN — hb-R-TPSBill (52 s, pwojè lwa TPS la ap mouri 3 janvye)
+File: HaitiBrief_Reel_TPSBill_Dec26.mp4 (9:16) · cover: HaitiBrief_Reel_TPSBill_Dec26_cover.jpg
+Post it TODAY: the opening card says "8 days left". FB AI label: No (animated graphic and text). Not on YouTube.
+
+Facebook caption:
+The bill to bring back TPS for Haitians dies on January 3. The House passed it in April, 224 to 204. In July, Democrats asked the Senate to pass it on the spot, and Republican Senator Eric Schmitt of Missouri objected. The Senate went home on December 20 without a vote. Democrats take control of the House and the Senate on January 3, but the bill has to start over, and most bills need 60 Senate votes. For now, nothing changes in the law for the roughly 350,000 Haitians who lost TPS in July.
+
+Would four Republicans say yes?
+#haiti #tps #haitinews
+
+Pinned comment:
+Would four Republicans say yes? Sources: CTN (Dec. 23, 2026), Immigration Analytics (Dec. 22), office of Rep. Laura Gillen (July 23), Greenfield Recorder (July 23), Caribbean Life (Dec. 11), political.org (Dec. 20). This is news, not legal advice.
+Music: Monthaholic, Schwartzy (YouTube Audio Library)
