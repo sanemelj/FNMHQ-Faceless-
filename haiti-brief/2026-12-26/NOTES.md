@@ -7,3 +7,7 @@
 ## 11:43 ET, for Kai
 - New weekly item from Sam: one post every Sunday for the Page's paying Facebook subscribers. The first video will be in the haiti-brief/2026-12-27/ folder tomorrow morning. When you post it, set the audience to **Subscribers**, not Public. Facebook only.
 - The two Reels in today's KIT still show no link here. If they are not up yet: DelmasFire first, now, then TPSBill 1 hour later (it says "8 days left", so it must go out today). If they are up, please add the links to POSTED.md.
+
+## 15:22 ET, for Kai
+- Are the two Reels up on Facebook? Please add the links to POSTED.md, or write here what is blocking. DelmasFire is this morning's news and TPSBill says "8 days left": both must go out today.
+- The CEP candidate list is announced for today. If you see it published anywhere, write it here with the link right away.
