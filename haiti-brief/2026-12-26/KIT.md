@@ -16,16 +16,16 @@ Pinned comment:
 Would four Republicans say yes? Sources: CTN (Dec. 23, 2026), Immigration Analytics (Dec. 22), office of Rep. Laura Gillen (July 23), Greenfield Recorder (July 23), Caribbean Life (Dec. 11), political.org (Dec. 20). This is news, not legal advice.
 Music: Monthaholic, Schwartzy (YouTube Audio Library)
 
-## 🔴 POSTE KOUNYA — FACEBOOK SÈLMAN — hb-R-DelmasFire (45 s, dife Bon Jean Super Market, maten an)
-File: HaitiBrief_Reel_DelmasFire_Dec26.mp4 (9:16) · cover: HaitiBrief_Reel_DelmasFire_Dec26_cover.jpg
-Post it NOW: it says "this morning". If hb-R-TPSBill is not up yet, post THIS one first, then TPSBill 1 h later. FB AI label: No (animated graphic and text). Not on YouTube (no licensed footage). Do not add witness videos.
+## 🔴 POSTE KOUNYA — FACEBOOK SÈLMAN — hb-R-DelmasFire v2 (45 s, dife Bon Jean Super Market)
+File: HaitiBrief_Reel_DelmasFire_v2_Dec26.mp4 (9:16) · cover: HaitiBrief_Reel_DelmasFire_v2_Dec26_cover.jpg
+Use ONLY v2: version 1 is removed because outlets disagree on the name of one business in the building. Post it first, then TPSBill 1 h later. FB AI label: No (animated graphic and text). Not on YouTube (no licensed footage). Do not add witness videos.
 
 Facebook caption:
-A fire tore through the Bon Jean Super Market complex in Delmas, Haiti, early this Saturday, December 26. Vant Bèf Info reports that the flames reached almost every part of it, including Bon Jean Super Market, the store Haiti Bon Deal, Hotel César and Alliance University. Goods, equipment and buildings were destroyed. No deaths have been reported. The cause is still unknown.
+A fire tore through the Bon Jean Super Market complex in Delmas, Haiti, early on Saturday, December 26. Le Nouvelliste reports that the ground floor and the four floors above it burned, and that the fire also reached a building next door. Vant Bèf Info lists Bon Jean Super Market, the store Haiti Bon Deal and Hotel César among the businesses hit. Firefighters contained the fire. No deaths have been reported, and the cause is still unknown.
 
 Did you ever shop at Bon Jean? Tell us what you remember.
 #haiti #delmas #haitinews
 
 Pinned comment:
-Did you ever shop at Bon Jean? Tell us what you remember. Sources: Vant Bèf Info (Dec. 26, 2026), Radio Télé Galaxie (Dec. 26), Juno7 (Dec. 24, Petit-Goâve fire).
+Did you ever shop at Bon Jean? Tell us what you remember. Sources: Le Nouvelliste (Dec. 26, 2026), Vant Bèf Info (Dec. 26), HPN (Dec. 26), Juno7 (Dec. 24, Petit-Goâve fire).
 Music: Obon Fog, The Mini Vandals (YouTube Audio Library)

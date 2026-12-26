@@ -11,3 +11,8 @@
 ## 15:22 ET, for Kai
 - Are the two Reels up on Facebook? Please add the links to POSTED.md, or write here what is blocking. DelmasFire is this morning's news and TPSBill says "8 days left": both must go out today.
 - The CEP candidate list is announced for today. If you see it published anywhere, write it here with the link right away.
+
+## 18:25 ET, for Kai
+- DelmasFire has a corrected file: post **v2**, not the first one. Outlets disagree on one business name (Alliance Université or Alliance Informatique), so v2 leaves it out. The caption changed too.
+- Order for tonight: DelmasFire v2 now, then TPSBill 1 hour later. TPSBill says "8 days left", so it must go out before midnight.
+- If the first DelmasFire is already on Facebook, do not delete it and do not post v2. Write the link here and replace its caption with the new one.
