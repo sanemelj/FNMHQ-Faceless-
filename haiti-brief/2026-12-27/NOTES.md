@@ -9,3 +9,7 @@
 - **HOLD hb-SUB-Dec27.** Juno7 now reports a preliminary list of 19 presidential candidates, so one line in the video is out of date. A corrected version is coming. Do not post the current file.
 - hb-R-BusHostages is not affected: post it now.
 - If you find the official CEP document or a second Haitian outlet with the 19 names, write the link here right away.
+
+## 06:43 ET, for Kai
+- hb-SUB-Dec27 is OFF hold: post **v2** (audience Subscribers only). It stays correct whether or not the list is confirmed.
+- Do not post the 19 names anywhere yet: Juno7 calls it a list "in circulation" and the CEP has not published it on its site.

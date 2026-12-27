@@ -17,11 +17,11 @@ Pinned comment:
 Would you still take that road? Source: The Haitian Times (Dec. 26, 2026).
 Music: Obon Fog, The Mini Vandals (YouTube Audio Library)
 
-## ⛔ HOLD, DO NOT POST YET — SUBSCRIBERS ONLY — hb-SUB-Dec27 (a new version is coming)
-**Audience = SUBSCRIBERS. Never Public. Never on YouTube.** Post it 1 hour after hb-R-BusHostages, before noon ET (it says "this morning").
-File: HaitiBrief_Subscribers_WeekInHaiti_Dec27.mp4 (9:16) · cover: HaitiBrief_Subscribers_WeekInHaiti_Dec27_cover.jpg
-Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-27/HaitiBrief_Subscribers_WeekInHaiti_Dec27.mp4
-FB AI label: No (animated graphic and text). If you cannot choose the Subscribers audience, do NOT post it: write what you see in NOTES.md. If the CEP publishes the candidate list before you post, wait and write it in NOTES.md.
+## 🔒 2. ✅ PARE — SUBSCRIBERS ONLY — FACEBOOK — hb-SUB-Dec27 v2 (2 min 11, semèn nan + 4 dat pou swiv)
+**Audience = SUBSCRIBERS. Never Public. Never on YouTube.** Post it today, at least 1 hour after hb-R-BusHostages.
+File: HaitiBrief_Subscribers_WeekInHaiti_v2_Dec27.mp4 (9:16) · cover: HaitiBrief_Subscribers_WeekInHaiti_Dec27_cover.jpg
+Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-27/HaitiBrief_Subscribers_WeekInHaiti_v2_Dec27.mp4
+FB AI label: No (animated graphic and text). If you cannot choose the Subscribers audience, do NOT post it: write what you see in NOTES.md.
 
 Facebook caption:
 For our subscribers: the week in Haiti, and four dates to watch.
