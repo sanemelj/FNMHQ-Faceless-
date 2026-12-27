@@ -17,7 +17,7 @@ Pinned comment:
 Would you still take that road? Source: The Haitian Times (Dec. 26, 2026).
 Music: Obon Fog, The Mini Vandals (YouTube Audio Library)
 
-## 🔒 2. SUBSCRIBERS ONLY — FACEBOOK — hb-SUB-Dec27 (2 min 11, semèn nan + 4 dat pou swiv)
+## ⛔ HOLD, DO NOT POST YET — SUBSCRIBERS ONLY — hb-SUB-Dec27 (a new version is coming)
 **Audience = SUBSCRIBERS. Never Public. Never on YouTube.** Post it 1 hour after hb-R-BusHostages, before noon ET (it says "this morning").
 File: HaitiBrief_Subscribers_WeekInHaiti_Dec27.mp4 (9:16) · cover: HaitiBrief_Subscribers_WeekInHaiti_Dec27_cover.jpg
 Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-27/HaitiBrief_Subscribers_WeekInHaiti_Dec27.mp4
