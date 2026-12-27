@@ -2,7 +2,22 @@
 
 YouTube today: nothing planned (no fresh official footage). Only a new BREAKING card changes that.
 
-## 🔴 1. ✅ PARE, POSTE KOUNYA — FACEBOOK, PUBLIC — hb-R-BusHostages (52 s, 27 otaj bis yo)
+## 🔴🔴 BREAKING, POSTE KOUNYA, ANVAN TOUT LÒT — FACEBOOK, PUBLIC — hb-R-CandidateList (42 s, lis ofisyèl KEP la: 19 kandida, Martelly pa ladan l)
+File: HaitiBrief_Reel_CandidateList_Dec27.mp4 (9:16) · cover: HaitiBrief_Reel_CandidateList_Dec27_cover.jpg
+Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-27/HaitiBrief_Reel_CandidateList_Dec27.mp4
+FB AI label: No (official document and graphics). Not on YouTube. In the post and in replies, say "not on the list". Never write "rejected" or give a reason: the document gives none.
+
+Facebook caption:
+Haiti's electoral council has published its preliminary list of approved presidential candidates. There are 19 names out of 33 people who registered. Former president Michel Martelly is not on it. Neither are Martine Moïse, Claude Joseph and Jean Ernest Muscadin. Jude Célestin, Jerry Tardieu and Etzer Émile are on it, and Savannah Savary is the only woman. The document gives no reason for the missing names. On the official calendar, challenges close on Monday, December 28, and the final list is due January 18.
+
+Who did you expect to see on that list?
+#haiti #haitielections #martelly #haitinews
+
+Pinned comment:
+Who did you expect to see on that list? Sources: CEP press note 130 and official list (Dec. 27, 2026, cephaiti.ht), CEP revised calendar, Juno7 (Dec. 27).
+Music: The Marble Cinematic University, Ezra Lipp (YouTube Audio Library)
+
+## 🔴 1. ✅ PARE, 1 èdtan apre CandidateList — FACEBOOK, PUBLIC — hb-R-BusHostages (52 s, 27 otaj bis yo)
 File: HaitiBrief_Reel_BusHostages_Dec27.mp4 (9:16) · cover: HaitiBrief_Reel_BusHostages_Dec27_cover.jpg
 Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-27/HaitiBrief_Reel_BusHostages_Dec27.mp4
 FB AI label: No (animated graphic and text). Not on YouTube. If the passengers are freed before you post, STOP and write it in NOTES.md.

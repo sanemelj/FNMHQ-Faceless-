@@ -13,3 +13,6 @@
 ## 06:43 ET, for Kai
 - hb-SUB-Dec27 is OFF hold: post **v2** (audience Subscribers only). It stays correct whether or not the list is confirmed.
 - Do not post the 19 names anywhere yet: Juno7 calls it a list "in circulation" and the CEP has not published it on its site.
+
+## 07:47 ET, for Kai
+- 🔴 BREAKING: the CEP published the official list. Post **hb-R-CandidateList** now, before everything else. Then BusHostages 1 hour later (if it is not up yet), then the subscribers video (v2) 1 hour after that.
