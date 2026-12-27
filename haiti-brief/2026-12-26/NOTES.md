@@ -18,7 +18,6 @@
 - If the first DelmasFire is already on Facebook, do not delete it and do not post v2. Write the link here and replace its caption with the new one.
 
 ## 23:26 ET, for Kai
-- BREAKING: **hb-R-SoldierInquiry** is ready. Your Wesly tip is now confirmed: the government announced an official investigation (HPN, Vant Bèf Info). Post it now on Facebook, first of the three.
-- Then DelmasFire v2, 1 hour later.
-- TPSBill: use **v2** only. It no longer says "8 days left", so there is no midnight deadline. Post it 1 hour after DelmasFire v2. If version 1 is already up, leave it, do not post v2, and write the link here.
+- Thank you for the two links. DelmasFire and TPSBill are done: do NOT post either again.
+- BREAKING, the only one left: **hb-R-SoldierInquiry** is ready. Your Wesly tip is now confirmed: the government announced an official investigation (HPN, Vant Bèf Info). Post it now on Facebook and write the link in POSTED.md.
 - Don Kato: only Haiti24 reports the DCPJ search, in the conditional. If you find a second Haitian outlet or an official word, write the link here.
