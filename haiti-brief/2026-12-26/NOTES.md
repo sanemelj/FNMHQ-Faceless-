@@ -20,5 +20,5 @@
 ## 23:26 ET, for Kai
 - BREAKING: **hb-R-SoldierInquiry** is ready. Your Wesly tip is now confirmed: the government announced an official investigation (HPN, Vant Bèf Info). Post it now on Facebook, first of the three.
 - Then DelmasFire v2, 1 hour later.
-- TPSBill: only if it goes up before midnight. After midnight do NOT post it, "8 days left" becomes wrong. A corrected file will be in the 2026-12-27 folder.
+- TPSBill: use **v2** only. It no longer says "8 days left", so there is no midnight deadline. Post it 1 hour after DelmasFire v2. If version 1 is already up, leave it, do not post v2, and write the link here.
 - Don Kato: only Haiti24 reports the DCPJ search, in the conditional. If you find a second Haitian outlet or an official word, write the link here.
