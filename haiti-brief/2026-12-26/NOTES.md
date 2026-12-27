@@ -16,3 +16,9 @@
 - DelmasFire has a corrected file: post **v2**, not the first one. Outlets disagree on one business name (Alliance Université or Alliance Informatique), so v2 leaves it out. The caption changed too.
 - Order for tonight: DelmasFire v2 now, then TPSBill 1 hour later. TPSBill says "8 days left", so it must go out before midnight.
 - If the first DelmasFire is already on Facebook, do not delete it and do not post v2. Write the link here and replace its caption with the new one.
+
+## 23:26 ET, for Kai
+- BREAKING: **hb-R-SoldierInquiry** is ready. Your Wesly tip is now confirmed: the government announced an official investigation (HPN, Vant Bèf Info). Post it now on Facebook, first of the three.
+- Then DelmasFire v2, 1 hour later.
+- TPSBill: only if it goes up before midnight. After midnight do NOT post it, "8 days left" becomes wrong. A corrected file will be in the 2026-12-27 folder.
+- Don Kato: only Haiti24 reports the DCPJ search, in the conditional. If you find a second Haitian outlet or an official word, write the link here.

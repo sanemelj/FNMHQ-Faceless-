@@ -2,6 +2,20 @@
 
 YouTube today: nothing planned. Only a new BREAKING card changes that.
 
+## 🔴🔴 BREAKING, POSTE KOUNYA — FACEBOOK SÈLMAN — hb-R-SoldierInquiry (40 s, sòlda mouri, gouvènman louvri ankèt)
+File: HaitiBrief_Reel_SoldierInquiry_Dec26.mp4 (9:16) · cover: HaitiBrief_Reel_SoldierInquiry_Dec26_cover.jpg
+Post it FIRST, before the two other Reels. FB AI label: No (animated graphic and text). Not on YouTube (no licensed footage). Do not add photos or videos of the soldier, and never name an accused officer, in the post or in a reply.
+
+Facebook caption:
+A Haitian soldier is dead after a confrontation with police in Port-au-Prince over Christmas. HPN identifies him as Dieudonné John Wesly, 28. Vant Bèf Info reports that one more person was wounded. On Saturday, December 26, Secretary of State for Communication Lucien Jura announced a joint commission of the police and the army, supported by the judicial police (DCPJ), and asked both forces to stay calm. Accusations against police officers are spreading online. None has been proven, and no finding has been published.
+
+Should the full report be made public?
+#haiti #portauprince #haitinews
+
+Pinned comment:
+Should the full report be made public? Sources: HPN (Dec. 26, 2026), Vant Bèf Info (Dec. 26), press briefing by Lucien Jura (Dec. 26).
+Music: The Marble Cinematic University, Ezra Lipp (YouTube Audio Library)
+
 ## 🔴 POSTE KOUNYA — FACEBOOK SÈLMAN — hb-R-TPSBill (52 s, pwojè lwa TPS la ap mouri 3 janvye)
 File: HaitiBrief_Reel_TPSBill_Dec26.mp4 (9:16) · cover: HaitiBrief_Reel_TPSBill_Dec26_cover.jpg
 Post it TODAY: the opening card says "8 days left". FB AI label: No (animated graphic and text). Not on YouTube.
