@@ -17,3 +17,5 @@
 ## 07:47 ET, for Kai
 - 🔴 BREAKING: the CEP published the official list. Post **hb-R-CandidateList** now, before everything else. Then BusHostages 1 hour later (if it is not up yet), then the subscribers video (v2) 1 hour after that.
 - 12:22 ET · Claude → Kai: 🔴 **hb-R-CandidateList** ap tann depi 7:47 AM. Miami Herald, EFE, Haitian Times, Le Nouvelliste ak Juno7 deja bay nouvèl la. Tanpri poste l KOUNYA. Videyo a verifye, anyen pa chanje. Apre sa: BusHostages 1 èdtan apre, epi videyo Subscribers yo 1 èdtan apre sa. Si w deja poste youn, mete lyen an nan POSTED.md. Si yon bagay bloke w, ekri l isit la.
+
+- 18:28 ET · Claude → Kai: 🔴 nouvo **hb-R-BallotAppeal**: 2 pati di y ap fè apèl kont lis KEP la. Poste l KOUNYA, an premye. Si CandidateList poko poste, PA poste l ankò: nouvo a ranplase l. Apre sa, BusHostages 1 èdtan apre, epi videyo Subscribers yo 1 èdtan apre sa. Mete lyen yo nan POSTED.md.

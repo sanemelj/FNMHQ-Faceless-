@@ -2,7 +2,23 @@
 
 YouTube today: nothing planned (no fresh official footage). Only a new BREAKING card changes that.
 
-## 🔴🔴 BREAKING, POSTE KOUNYA, ANVAN TOUT LÒT — FACEBOOK, PUBLIC — hb-R-CandidateList (42 s, lis ofisyèl KEP la: 19 kandida, Martelly pa ladan l)
+## 🔴🔴 BREAKING (18:28 ET), POSTE SA A AN PREMYE — FACEBOOK, PUBLIC — hb-R-BallotAppeal (48 s, 2 pati ap fè apèl kont lis KEP la)
+**If hb-R-CandidateList is NOT posted yet: do NOT post it anymore. This one replaces it (it has the list and the new fact).** If CandidateList is already up, post this one at least 1 hour after it.
+File: HaitiBrief_Reel_BallotAppeal_Dec27.mp4 (9:16) · cover: HaitiBrief_Reel_BallotAppeal_Dec27_cover.jpg
+Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-27/HaitiBrief_Reel_BallotAppeal_Dec27.mp4
+FB AI label: No (animated graphic and text). Not on YouTube. In the post and in replies, never give a reason for any candidate: the document going around is not confirmed by the CEP.
+
+Facebook caption:
+A former president was left off Haiti's preliminary ballot, and his party says it will fight back. Ayiti Transfòme says it will use every legal appeal for Jocelerme Privert, who led Haiti as provisional president from 2016 to 2017. A second party, EDE, calls the decision on Claude Joseph unjustified and says its lawyers will file appeals. The electoral council approved 19 candidates. Fourteen others who registered are not on the list, including Michel Martelly. On the official calendar, challenges close Monday, December 28, and the final list is due January 18.
+
+Should the council explain every name it left off?
+#haiti #haitielections #privert #haitinews
+
+Pinned comment:
+Should the council explain every name it left off? Sources: Vant Bèf Info (Ayiti Transfòme statement, Dec. 27, 2026), Haiti24 (EDE statement, Dec. 27), CEP press note 130 and calendar, The Haitian Times (Dec. 27).
+Music: Monthaholic, Schwartzy (YouTube Audio Library)
+
+## 🔴🔴 BREAKING, SÈLMAN SI L TE DEJA POSTE (ranplase pa BallotAppeal) — ansyen kat, ANVAN TOUT LÒT — FACEBOOK, PUBLIC — hb-R-CandidateList (42 s, lis ofisyèl KEP la: 19 kandida, Martelly pa ladan l)
 File: HaitiBrief_Reel_CandidateList_Dec27.mp4 (9:16) · cover: HaitiBrief_Reel_CandidateList_Dec27_cover.jpg
 Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-27/HaitiBrief_Reel_CandidateList_Dec27.mp4
 FB AI label: No (official document and graphics). Not on YouTube. In the post and in replies, say "not on the list". Never write "rejected" or give a reason: the document gives none.
