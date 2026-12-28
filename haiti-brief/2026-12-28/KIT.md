@@ -69,3 +69,25 @@ Music: Obon Fog, The Mini Vandals (YouTube Audio Library)
 
 Pinned comment:
 Route 1, Route 2 or Route 3? Tell us which one you need, and the last time you could travel it.
+
+## 🔴🔴🔴 BREAKING — POSTE KOUNYA, ANVAN TOUT LÒT — FACEBOOK SÈLMAN (PUBLIC) — hb-R-CubaStrike (54 s, Etazini bonbade Kiba, vwazen Ayiti)
+File: HaitiBrief_Reel_CubaStrike_Dec28.mp4 (9:16) · cover: HaitiBrief_Reel_CubaStrike_Dec28_cover.jpg
+Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-28/HaitiBrief_Reel_CubaStrike_Dec28.mp4
+Post it now, Monday Dec 28. The story moves fast: if it is not up by tonight, ask Claude for an update before posting. No YouTube.
+
+Facebook caption:
+The United States bombed Haiti's neighbor this morning. Around 2 a.m., American F-35 jets hit four warehouses at the port of Havana, Cuba. President Trump says attack drones were being built there. Cuba says it has no weapons meant to attack the United States, and reports one person injured.
+
+Cuba and Haiti are about 50 miles apart at the closest point. On Sunday, CARICOM, the bloc that includes Haiti, had asked for restraint. Trinidad and Tobago stepped away from that statement and Guyana reserved its position. We have not found a statement on the strike from Haiti's government as of Monday morning.
+
+If family is flying to or from Haiti today, check the flight with the airline first.
+
+Should Haiti speak up, or stay out of it?
+
+Sources: White House statement; CBS News; NBC News (FAA notice); CARICOM statement of Dec. 27 via RHINEWS and Jamaica Gleaner; Cuban president's statement
+Photos: released by the White House, not independently verified
+Music: The Marble Cinematic University, Ezra Lipp (YouTube Audio Library)
+#haiti #cuba #caricom #haitinews
+
+Pinned comment:
+Do you have family traveling to or from Haiti this week? Tell us if the flight changed.
