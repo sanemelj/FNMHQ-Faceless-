@@ -192,7 +192,7 @@ The final list is due January 18. Whose name are you waiting for?
 ## 🔴🔴 KOUNYA — hb-L39, 2yèm vèsyon ak Trump (Sam mande l)
 Video: https://youtu.be/QFexAaMHHoA (deja live). Fichye a pa chanje.
 Second title:
-Trump Bombed Cuba and Invited 14 Countries. Haiti Isn't One.
-Second thumbnail: HaitiBrief_Long_CubaCutsTies_Dec28_thumbC.jpg (TRUMP BOMBED CUBA / HAITI LEFT OUT)
+After Trump Bombed Cuba, 3 Risks for Haitians
+Second thumbnail: HaitiBrief_Long_CubaCutsTies_Dec28_thumbC.jpg (Trump, “PHASE 1”). thumbA was replaced too: it now says 50 MILES AWAY. Download both again.
 In Test & Compare, choose "Title and thumbnail": version 1 = current title + thumbA, version 2 = second title + thumbC. If a test is already running, stop it and start this one. If that option is not offered, use version 2 directly as the title and thumbnail.
 For the native Facebook upload, use the second title and thumbC.
