@@ -196,3 +196,39 @@ After Trump Bombed Cuba, 3 Risks for Haitians
 Second thumbnail: HaitiBrief_Long_CubaCutsTies_Dec28_thumbC.jpg (Trump, “PHASE 1”). thumbA was replaced too: it now says 50 MILES AWAY. Download both again.
 In Test & Compare, choose "Title and thumbnail": version 1 = current title + thumbA, version 2 = second title + thumbC. If a test is already running, stop it and start this one. If that option is not offered, use version 2 directly as the title and thumbnail.
 For the native Facebook upload, use the second title and thumbC.
+
+## 🔴🔴🔴 BREAKING — POSTE KOUNYA — YOUTUBE + FACEBOOK (PUBLIC) — hb-R-FlightsToHaiti (56 s, yon vòl Miami pou Ayiti anile)
+File: HaitiBrief_Short_FlightsToHaiti_Dec28.mp4 (9:16) · cover: HaitiBrief_Short_FlightsToHaiti_Dec28_cover.jpg
+Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-28/HaitiBrief_Short_FlightsToHaiti_Dec28.mp4
+Post on both the moment you read this. It must be up tonight: the airspace notice runs until Tuesday 9 AM ET. If it is not up by Tuesday 9 AM ET, do not post it, write in NOTES. Altered content / FB AI label: No (maps and graphics). Related video (YT): https://youtu.be/QFexAaMHHoA
+In replies: never say the Cuba strikes caused this cancellation. No official reason is confirmed. Never promise a refund or a free change, tell people to ask their airline.
+
+YouTube title:
+Flying to Haiti This Week? A Miami Flight Was Just Canceled #Shorts
+
+YouTube description:
+A flight from Miami to Haiti was canceled on Monday, December 28. A Dominican outlet at the airport, Bávaro Digital, identifies it as flight 607, due out at 3 PM. Vant Bèf Info also reports a canceled American Airlines flight to Cap-Haïtien. No official reason has been confirmed.
+
+After the U.S. strikes on Havana, the FAA barred U.S. airlines from Cuba's airspace until 9 AM ET on Tuesday, December 29. By 12:30 PM on Monday, more than 120 flights to and from Miami were canceled and more than 240 delayed.
+
+What the strikes on Cuba could mean for Haiti: https://youtu.be/QFexAaMHHoA
+
+Sources: Bávaro Digital, Vant Bèf Info, PBS NewsHour (FAA, FlightAware, Miami International Airport), Dec. 28, 2026
+Music: Obon Fog, The Mini Vandals (YouTube Audio Library)
+#haiti #miami #caphaitien
+
+Tags: haiti, flights to haiti, cap-haitien, miami airport, haiti news, cuba airspace, american airlines haiti
+
+Facebook caption:
+Flying to Haiti this week? Check your flight first. A flight from Miami to Haiti was canceled Monday, and passengers at the airport were upset. No official reason has been confirmed.
+
+What we know: U.S. airlines are barred from Cuba's airspace until 9 AM Tuesday, and Miami had more than 120 canceled flights by midday.
+
+Is your flight still on? Tell us which city you leave from, and share this with someone who is traveling.
+
+Sources: Bávaro Digital, Vant Bèf Info, PBS NewsHour, Dec. 28, 2026
+Music: Obon Fog, The Mini Vandals
+#haiti #caphaitien #miami #haitinews
+
+Pinned comment:
+Is your flight to Haiti still on? Tell us the city, the airline and the date.

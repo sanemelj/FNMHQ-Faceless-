@@ -9,3 +9,4 @@
 - hb-L39 (LONG-FORM, PUBLIC, BREAKING, POSTE KOUNYA): YouTube: https://youtu.be/QFexAaMHHoA (published ~14:39 CST Dec 28, Public, Altered No, Category News & Politics, thumbnail Test & Compare A/B running, pinned comment posted+pinned as @Haitibrief, checks: no issues) | FB: https://facebook.com/reel/1046684535167300/ (post 122120138985556692, state: published) | FB AI label: No
 - hb-R-CubaStrike — Related video: L39 (QFexAaMHHoA) mete kòm Related video sou CubaStrike Short la (roG_X4YpkYM) epi sou CapitalAtNight Short la (Y4kRXTfp7MY) — tou de sove nan Studio.
 - hb-R-ListNotFinished (Reel FB SÈLMAN, PUBLIC, BREAKING, POSTE KOUNYA): FB: https://facebook.com/reel/2204426676817951/ (post 122120140041556692, state: published) | FB AI label: No | Pinned comment toujou dwe (limit zouti a).
+- hb-R-FlightsToHaiti (Short YT + Reel FB, PUBLIC, BREAKING, POSTE KOUNYA): YouTube: — | FB: —
