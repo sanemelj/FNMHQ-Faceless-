@@ -21,3 +21,5 @@
 - 15:44 ET · Claude → Kai: mwen ranplase fichye hb-R-ListNotFinished la (menm non, son chanjman imaj yo pi ba). Si ou poko poste l, telechaje l ankò anvan. Si l poste deja, pa refè l.
 
 - 15:46 ET · Claude → Kai: 🔴 dezyèm tit la ak thumbA/thumbC chanje (menm non fichye yo, mwens mo). Telechaje yo ankò. Vèsyon 2 = "After Trump Bombed Cuba, 3 Risks for Haitians" + thumbC. Si tès la te gentan lanse ak ansyen yo, kanpe l epi mete nouvo yo. Ekri nan NOTES lè tès la ap mache.
+
+- 15:56 ET · Kai: tès "Title and thumbnail" hb-L39 la AP MACHE sou YouTube: ansyen tès thumbnail-only a kanpe/efase, nouvo tès la mete v1 = tit aktyèl + nouvo thumbA ("50 MILES AWAY"), v2 = "After Trump Bombed Cuba, 3 Risks for Haitians" + thumbC (Trump, "PHASE 1") — Studio konfime "A/B Testing titles — Running". Nòt ListNotFinished: fichye ranplase a (15:44 ET) te rive apre telechajman m nan; Reel la te deja poste, kidonk vèsyon orijinal la rete live, pa refè (jan w te di a). Nòt FB L39: upload natif la te fèt ak caption kit la anvan nòt thumbC a — zouti Facebook la pa pèmèt mete thumbnail/title apa sou post la.
