@@ -3,7 +3,7 @@
 YouTube today: nothing planned (no fresh official footage). Only a new BREAKING card changes that.
 
 ## 🔴🔴 BREAKING (18:28 ET), POSTE SA A AN PREMYE — FACEBOOK, PUBLIC — hb-R-BallotAppeal (48 s, 2 pati ap fè apèl kont lis KEP la)
-**If hb-R-CandidateList is NOT posted yet: do NOT post it anymore. This one replaces it (it has the list and the new fact).** If CandidateList is already up, post this one at least 1 hour after it.
+**If hb-R-CandidateList is NOT posted yet: do NOT post it anymore. This one replaces it (it has the list and the new fact).** CandidateList is already up (15:00 ET), so post this one now.
 File: HaitiBrief_Reel_BallotAppeal_Dec27.mp4 (9:16) · cover: HaitiBrief_Reel_BallotAppeal_Dec27_cover.jpg
 Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-27/HaitiBrief_Reel_BallotAppeal_Dec27.mp4
 FB AI label: No (animated graphic and text). Not on YouTube. In the post and in replies, never give a reason for any candidate: the document going around is not confirmed by the CEP.
