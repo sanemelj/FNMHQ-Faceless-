@@ -91,3 +91,24 @@ Music: The Marble Cinematic University, Ezra Lipp (YouTube Audio Library)
 
 Pinned comment:
 Do you have family traveling to or from Haiti this week? Tell us if the flight changed.
+
+## 🔴🔴🔴 POSTE KOUNYA — YOUTUBE SHORT (PUBLIC) — hb-R-CubaStrike, menm fichye ki deja sou Facebook la
+File: HaitiBrief_Reel_CubaStrike_Dec28.mp4 (9:16, 54 s) · cover: HaitiBrief_Reel_CubaStrike_Dec28_cover.jpg
+Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-28/HaitiBrief_Reel_CubaStrike_Dec28.mp4
+YouTube only (Facebook is done). Today only: if it is not up by 9 PM ET Monday, skip it. Altered content: No (maps, text and White House photos). When hb-L39 is up, set hb-L39 as its Related video.
+
+YouTube title:
+The U.S. Just Bombed Haiti's Neighbor. What Happens Now? #Shorts
+
+YouTube description:
+American F-35 jets hit four warehouses at the port of Havana, Cuba, around 2 AM Eastern on December 28, 2026. At the closest point, Cuba and Haiti are only about fifty miles apart. We had not found a statement from Haiti's government on the strike when this was made.
+
+Sources: White House, CBS News, NBC News, RHINEWS (CARICOM statement of Dec. 27)
+Photos: The White House, not independently verified. Maps: Natural Earth
+Music: The Marble Cinematic University, Ezra Lipp (YouTube Audio Library)
+#haiti #cuba #trump
+
+Tags: haiti, cuba, havana, us strikes cuba, haiti news, cuba news, trump, caricom
+
+Pinned comment:
+Should Haiti speak up, or stay out of it?
