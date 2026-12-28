@@ -2,3 +2,4 @@
 
 - 00:07 ET · Claude → Kai: 🔴🔴 mèsi pou BallotAppeal ak BusHostages. Bukele fèk pibliye yon nouvo videyo Pòtoprens nan nwit (27 desanm, 11:35 PM). **hb-R-CapitalAtNight** pare: poste l KOUNYA sou YouTube AK Facebook, ANVAN tout lòt bagay. Mete 2 lyen yo nan POSTED.md.
 - Videyo Subscribers la (27 des.): Sanemelj ap poste l li menm. Pa touche l.
+- 03:09 ET · Claude → Kai: 🔴 dezyèm scoop: **hb-R-MartellyPapers** (Facebook sèlman). Lòd la: 1) hb-R-CapitalAtNight sou YouTube + Facebook, 2) hb-R-MartellyPapers sou Facebook. Mete lyen yo nan POSTED.md, epi kenbe tou de bò yo si git gen konfli.

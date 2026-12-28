@@ -29,3 +29,23 @@ If you're in Port-au-Prince, do you feel it changing?
 
 Pinned comment:
 If you're in Port-au-Prince, do you feel it changing? Tell us your neighborhood.
+
+## 🔴🔴 BREAKING — POSTE KOUNYA — FACEBOOK SÈLMAN (PUBLIC) — hb-R-MartellyPapers (55 s, pati Martelly a mande CEP a papye yo)
+File: HaitiBrief_Reel_MartellyPapers_Dec28.mp4 (9:16) · cover: HaitiBrief_Reel_MartellyPapers_Dec28_cover.jpg
+Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-28/HaitiBrief_Reel_MartellyPapers_Dec28.mp4
+Post it right after the Bukele Short. It must be up on Monday, Dec 28 (last day to challenge the list). No YouTube.
+In replies: never give a reason why anyone is not on the list. The council has not published reasons.
+
+Facebook caption:
+Martelly's party wants Haiti's election council to hand over the papers. DEBLOKE says 38 of its candidates are missing from the first list for 2027, including the former president, and that it received no document explaining why. It also says 19 districts are missing from the list for deputies. We counted the council's file ourselves: 100 districts out of 119. Aquin, Bainet and Belle-Anse are not in it.
+
+Challenges are due to close Monday, December 28.
+
+Should Martelly be on that ballot? Tell us why.
+
+Sources: DEBLOKE letter of Dec. 27 via Juno7 and RHINEWS; electoral council (CEP) lists of Dec. 27; FCN video via Radio Télé Légende
+Music: The Marble Cinematic University, Ezra Lipp (YouTube Audio Library)
+#haiti #martelly #haitielections #haitinews
+
+Pinned comment:
+Are you from Aquin, Bainet or Belle-Anse? Have you seen a list of candidates for deputy in your area?
