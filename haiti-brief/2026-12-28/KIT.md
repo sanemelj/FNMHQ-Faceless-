@@ -112,3 +112,59 @@ Tags: haiti, cuba, havana, us strikes cuba, haiti news, cuba news, trump, carico
 
 Pinned comment:
 Should Haiti speak up, or stay out of it?
+
+## 🔴🔴🔴 BREAKING — POSTE KOUNYA — YOUTUBE + FACEBOOK (PUBLIC) — LONG-FORM hb-L39 (8:24, Kiba koupe relasyon ak Etazini, sa sa vle di pou Ayiti)
+File: HaitiBrief_Long_CubaCutsTies_Dec28.mp4 (16:9)
+Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-28/HaitiBrief_Long_CubaCutsTies_Dec28.mp4
+Thumbnail, Test & Compare: A = HaitiBrief_Long_CubaCutsTies_Dec28_thumbA.jpg (map), B = HaitiBrief_Long_CubaCutsTies_Dec28_thumbB.jpg (14 invited)
+Post on YouTube the moment you read this, then the same file, native, on Facebook. No slot, no 1-hour wait. It must be up tonight, before the Mar-a-Lago dinner on Tuesday at 6 PM ET. If it is not up by Tuesday noon, ask Claude for an update first.
+Altered content / FB AI label: No (official footage, maps and text). Mid-roll ads: not available on this channel yet.
+After posting: make it the Related video of the Bukele night Short (https://youtube.com/shorts/Y4kRXTfp7MY).
+In replies: never say Haiti is a target. Never say Haiti's government supports or condemns the strike: no statement was found.
+
+YouTube title:
+Cuba Just Cut Ties With the U.S. What Happens to Haiti Now?
+
+YouTube description:
+Hours after American jets bombed the port of Havana on December 28, 2026, Cuba broke diplomatic relations with the United States. Haiti is only about fifty miles away. What was hit, how Cuba answered, and three things this could change for Haitians: the sea, Cuban medical teams in Haiti, and flights. Also, President Trump invited 14 countries to a dinner at Mar-a-Lago on December 29, and Haiti is not one of them.
+
+As of Monday afternoon, December 28, we had not found a statement from Haiti's government on the strike.
+
+Subscribe to Haiti Brief for news from Haiti.
+
+Chapters:
+0:00 Cuba cuts ties
+0:34 What was hit in Havana
+2:08 Cuba's answer
+3:23 Fifty miles from Haiti
+4:01 The sea
+4:31 Cuban doctors in Haiti
+5:12 Flights
+5:42 Haiti's government
+6:24 The dinner without Haiti
+7:34 A split region
+7:57 Four things to watch
+
+Sources:
+- White House video, photos and statement (Dec. 28, 2026)
+- CBS News, NPR, Fox News, NBC News, NBC 6 South Florida, Al Jazeera, UPI, Latin Times, The New York Times (FAA ban)
+- RHINEWS, Rezo Nòdwès, Vant Bèf Info, Radio Télé Signal, The Haitian Times, HaitiLibre
+- DR1, El Diario de Hoy, Aroma de Cuba, U.S. Coast Guard
+
+Video: The White House (Dec. 28, 2026); Nayib Bukele on X and TikTok, dated on screen. Photos: The White House, not independently verified.
+Maps: Natural Earth
+Music: Monthaholic, Schwartzy; Obon Fog, The Mini Vandals; The Marble Cinematic University, Ezra Lipp (YouTube Audio Library)
+#haiti #cuba #trump
+
+Tags: cuba, haiti, cuba news, haiti news, cuba us relations, havana strike, trump cuba, windward passage, shield of the americas, mar-a-lago, caricom, caribbean news
+
+Facebook caption:
+Cuba just cut diplomatic ties with the United States, hours after American jets bombed the port of Havana. Haiti is only about fifty miles away.
+
+In this video: what was hit, how Cuba answered, and what it could change for Haitians at sea, in hospitals and on flights. And why Haiti's name is missing from Tuesday's dinner at Mar-a-Lago.
+
+Should Haiti speak up, or stay out of it?
+#haiti #cuba #haitinews
+
+Pinned comment:
+If you were running Haiti today, would you speak up or stay out of it? Tell us where you're watching from.

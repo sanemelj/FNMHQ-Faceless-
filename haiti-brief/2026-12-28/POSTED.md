@@ -5,3 +5,4 @@
 - hb-R-RoadDeadline (Reel FB SÈLMAN, PUBLIC, ≥1 è apre MartellyPapers): FB: https://facebook.com/reel/2271997527533593/ (post 122120007735556692, published 06:52 CST Dec 28, verified live on the Page in the 07:00 CST watcher run — not re-posted) | FB AI label: No
 - hb-R-CubaStrike (Reel FB SÈLMAN, PUBLIC, BREAKING, POSTE KOUNYA, ANVAN TOUT LÒT): FB: https://facebook.com/reel/1501208835465930/ (post 122120074785556692, state: published, posted in the 07:00 CST watcher run) | FB AI label: No
 - hb-R-CubaStrike sou YOUTUBE (Short, PUBLIC, POSTE KOUNYA): YouTube: —
+- hb-L39 (LONG-FORM 8:24, YOUTUBE + FB natif, PUBLIC, BREAKING, POSTE KOUNYA): YouTube: — | FB: —
