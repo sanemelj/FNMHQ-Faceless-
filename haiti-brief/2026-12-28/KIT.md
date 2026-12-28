@@ -168,3 +168,23 @@ Should Haiti speak up, or stay out of it?
 
 Pinned comment:
 If you were running Haiti today, would you speak up or stay out of it? Tell us where you're watching from.
+
+## 🔴🔴 BREAKING — POSTE KOUNYA — FACEBOOK SÈLMAN (PUBLIC) — hb-R-ListNotFinished (46 s, CEP a di lis kandida yo poko fini)
+File: HaitiBrief_Reel_ListNotFinished_Dec28.mp4 (9:16) · cover: HaitiBrief_Reel_ListNotFinished_Dec28_cover.jpg
+Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-28/HaitiBrief_Reel_ListNotFinished_Dec28.mp4
+No YouTube. FB AI label: No. hb-L39 on YouTube comes first, then this one on Facebook.
+In replies: never say a named person will be added or is out for good. The council named nobody.
+
+Facebook caption:
+Haiti's list of candidates isn't finished. The electoral council said Monday that it's still working on files to complete the first list, mainly because some documents came in late. It doesn't say whose files.
+
+Nineteen people are approved for president so far. Michel Martelly and Martine Moïse were not on Sunday's list.
+
+Whose name are you waiting for?
+
+Sources: electoral council (CEP) note 132, Dec. 28; CEP lists of Dec. 27
+Music: Monthaholic, Schwartzy (YouTube Audio Library)
+#haiti #haitielections #martelly #haitinews
+
+Pinned comment:
+The final list is due January 18. Whose name are you waiting for?
