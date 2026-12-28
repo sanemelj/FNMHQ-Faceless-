@@ -49,3 +49,23 @@ Music: The Marble Cinematic University, Ezra Lipp (YouTube Audio Library)
 
 Pinned comment:
 Are you from Aquin, Bainet or Belle-Anse? Have you seen a list of candidates for deputy in your area?
+
+## 🔴 POSTE KOUNYA — FACEBOOK SÈLMAN (PUBLIC) — hb-R-RoadDeadline (45 s, sendika yo: louvri wout yo anvan 1 janvye oswa ale)
+File: HaitiBrief_Reel_RoadDeadline_Dec28.mp4 (9:16) · cover: HaitiBrief_Reel_RoadDeadline_Dec28_cover.jpg
+Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-28/HaitiBrief_Reel_RoadDeadline_Dec28.mp4
+Post it at least 1 hour after the Martelly Reel, and before Tuesday. No YouTube.
+In replies: never repeat any claim that the prime minister works with gangs. It is an accusation with no proof shown.
+
+Facebook caption:
+Open Haiti's main roads by January 1, or leave. That is the message unions carried through Port-au-Prince on Sunday, December 27. RHINEWS reports that police broke up the march with tear gas at Delmas 48 and Delmas 60.
+
+The unions also want displaced families safely back home before January 1. On December 11, police said Route 2 was unblocked around Carrefour. We have not found a government answer to the deadline yet.
+
+Which road needs to open first, and what would it change for you?
+
+Sources: union statement of Dec. 22 via Rezo Nòdwès; RHINEWS, Dec. 27; Haiti police note, Dec. 11
+Music: Obon Fog, The Mini Vandals (YouTube Audio Library)
+#haiti #portauprince #haitinews #delmas
+
+Pinned comment:
+Route 1, Route 2 or Route 3? Tell us which one you need, and the last time you could travel it.
