@@ -1,5 +1,66 @@
 # Haiti Brief — 2026-12-29 — KIT
 
+## 🔴🔴🔴 POSTE KOUNYA — YOUTUBE + FACEBOOK (PUBLIC) — LONG-FORM hb-L40 (8:02, Trump frape Venezuela ak Kiba: e Ayiti?)
+File: HaitiBrief_Long_TrumpHaiti_Dec29.mp4 (16:9)
+Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-29/HaitiBrief_Long_TrumpHaiti_Dec29.mp4
+Post on YouTube the moment you read this, then the same file, native, on Facebook (version 1 title and thumbnail). No slot, no 1-hour wait. It has to be up before the Mar-a-Lago dinner at 6 PM ET today.
+Altered content / FB AI label: No (official footage, maps and text).
+Test & Compare, "Title and thumbnail": version 1 = title 1 + HaitiBrief_Long_TrumpHaiti_Dec29_thumbA.jpg (Trump). Version 2 = title 2 + HaitiBrief_Long_TrumpHaiti_Dec29_thumbB.jpg (Rubio).
+After posting: make it the Related video of hb-R-760Soldiers, hb-R-StudentsInCuba, hb-R-HaitiSpeaksCuba and hb-R-CubaStrike.
+In replies: there is no announced U.S. plan to strike Haiti. Never say Haiti is a target. "Do what you have to do" and "off the radar" come from sources quoted by Axios, not from a public statement.
+
+Title 1:
+Trump Hit Venezuela and Cuba in 1 Year. What About Haiti?
+
+Title 2:
+What Trump Is Really Doing in Haiti, in 3 Dates
+
+YouTube description:
+Trump struck Venezuela in January 2026 and Cuba on December 28. What does that mean for Haiti? There is no announced plan for a U.S. strike there, but Washington already has a big hand in what happens next.
+
+A U.S. warship in Port-au-Prince bay one month after Caracas, two Haitian gang coalitions on the terrorist list, a phone call with Nayib Bukele, and three dates to watch: the Mar-a-Lago dinner, March 31 and July 18, 2027.
+
+Chapters:
+0:00 The short answer
+0:30 What happened in Venezuela
+1:21 A warship off Port-au-Prince
+2:27 The terrorist label
+3:27 October: Trump, Bukele and Rubio
+5:05 Cuba
+6:10 Three dates to watch
+7:28 The short version
+
+Haitian students and Cuba: https://youtube.com/shorts/BackayxUvqw
+What Cuba's break with the U.S. changes for Haitians: https://youtu.be/QFexAaMHHoA
+
+Sources:
+- The White House, CBS News (Dec. 28-29, 2026), PBS NewsHour, CNN (Jan. 3, 2026)
+- Atlantic Council and House of Commons Library (Venezuela)
+- The Haitian Times (Feb. 4, 2026), Le Nouvelliste, EFE, RHINEWS
+- Axios (Oct. 30, 2026), Council on Foreign Relations (Nov. 17, 2026), CSIS, Latin Times
+- UN News, RFI, The Defense Post, Asharq Al-Awsat
+
+Video: The White House (Jan. 3-4 and Dec. 28, 2026); Nayib Bukele (Nov. 10 to Dec. 28, 2026), dated on screen. Photos: The White House, not independently verified.
+Maps: Natural Earth
+Music: The Marble Cinematic University, Ezra Lipp; Obon Fog, The Mini Vandals; Monthaholic, Schwartzy (YouTube Audio Library)
+#haiti #trump #cuba
+
+Tags: haiti, trump haiti, haiti news, cuba, venezuela, trump cuba, bukele haiti, rubio haiti, viv ansanm, gang suppression force, us warship haiti, mar-a-lago dinner, port-au-prince, caribbean news
+
+Facebook caption:
+Trump struck Venezuela in January and Cuba on Monday. What about Haiti?
+
+We found no announced plan for a U.S. strike there. But a warship, a terrorist label and one phone call with Bukele say a lot about how Washington works in Haiti. And three dates could change it.
+
+What does Haiti need from the United States right now: soldiers, money, or distance?
+
+Sources: Axios, The Haitian Times, Council on Foreign Relations, CBS News, UN News, RHINEWS
+Music: The Marble Cinematic University, Ezra Lipp; Obon Fog, The Mini Vandals; Monthaholic, Schwartzy
+#haiti #trump #haitinews
+
+Pinned comment:
+Soldiers, money, or distance: what does Haiti need from the United States right now?
+
 ## 🔴🔴🔴 BREAKING — POSTE KOUNYA — YOUTUBE + FACEBOOK (PUBLIC) — hb-R-760Soldiers (48 s, sòlda Kòtdivwa, premye ekip la dwe pati jodi a)
 File: HaitiBrief_Short_760Soldiers_Dec29.mp4 (9:16) · cover: HaitiBrief_Short_760Soldiers_Dec29_cover.jpg
 Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-29/HaitiBrief_Short_760Soldiers_Dec29.mp4
