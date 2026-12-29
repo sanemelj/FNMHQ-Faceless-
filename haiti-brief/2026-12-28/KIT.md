@@ -232,3 +232,39 @@ Music: Obon Fog, The Mini Vandals
 
 Pinned comment:
 Is your flight to Haiti still on? Tell us the city, the airline and the date.
+
+## 🔴🔴🔴 BREAKING — POSTE KOUNYA — YOUTUBE + FACEBOOK (PUBLIC) — hb-R-HaitiSpeaksCuba (50 s, Ayiti reponn sou grèv Kiba a)
+File: HaitiBrief_Short_HaitiSpeaksCuba_Dec28.mp4 (9:16) · cover: HaitiBrief_Short_HaitiSpeaksCuba_Dec28_cover.jpg
+Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-28/HaitiBrief_Short_HaitiSpeaksCuba_Dec28.mp4
+Post on both the moment you read this. No slot, no 1-hour wait. Altered content / FB AI label: No (own graphics). Related video (YT): https://youtu.be/QFexAaMHHoA
+In replies: do not say Haiti refused to condemn the strike. We have only seen the parts of the statement published by Le Nouvelliste and EFE.
+
+YouTube title:
+Trump Bombed Cuba. Haiti Just Answered #Shorts
+
+YouTube description:
+Haiti's Foreign Ministry responded on Monday, December 28, to the U.S. strike on Cuba. It says it is committed to peace and stability in the region, and asks Haitians in Cuba to be very careful, limit their movements to what is strictly necessary and stay in touch with the Haitian embassy in Havana. It says it is arranging consular help, especially for students.
+
+In the parts of the statement published so far, it blames neither Washington nor Havana. Mexico condemned the attack, Colombia backed it and CARICOM deplored it, though Trinidad and Tobago distanced itself from the CARICOM statement and Guyana reserved its position. In Haiti, the party Rasin Kan Pèp La called the strike criminal and totally unjustified.
+
+What Cuba's break with the U.S. could mean for Haiti: https://youtu.be/QFexAaMHHoA
+
+Sources: Le Nouvelliste, EFE, AlterPresse, Reuters, Fox 8, Antigua News Room, Dec. 28, 2026
+Music: Monthaholic, Schwartzy (YouTube Audio Library)
+#haiti #cuba #trump
+
+Tags: haiti, haiti cuba, haiti news, cuba strike, trump cuba, haitians in cuba, haitian embassy havana
+
+Facebook caption:
+Haiti has responded to the U.S. strike on Cuba, and it has a warning for Haitians living there: be very careful, limit your movements and stay in touch with the Haitian embassy in Havana.
+
+The Foreign Ministry says it is committed to peace and stability in the region. In the parts published so far, it blames neither side. One Haitian party, Rasin Kan Pèp La, called the strike criminal.
+
+Should Haiti condemn it, or stay careful? If you have family or a student in Cuba, share this with them.
+
+Sources: Le Nouvelliste, EFE, AlterPresse, Reuters, Dec. 28, 2026
+Music: Monthaholic, Schwartzy
+#haiti #cuba #haitinews
+
+Pinned comment:
+Do you have family or friends studying in Cuba? How are they tonight?
