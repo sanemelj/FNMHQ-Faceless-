@@ -206,3 +206,54 @@ Music: Obon Fog, The Mini Vandals
 
 Pinned comment:
 Drones or cobalt? Tell us which one you believe, and why.
+
+## 🔴🔴🔴 NOUVO LONG-FORM — YOUTUBE + FACEBOOK NATIF (PUBLIC) — hb-L41 (8:14, Trump, Kiba ak kobalt) — POSTE KOUNYA
+File: HaitiBrief_Long_CobaltClaims_Dec29.mp4 (16:9)
+Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-29/HaitiBrief_Long_CobaltClaims_Dec29.mp4
+Altered content / FB AI label: No (White House video and photos, NASA/ESA satellite images, own graphics).
+Publish with title 1 + thumbA, then start ONE "Title and thumbnail" test in Studio with version 2.
+
+Title 1 + thumbA (Trump, "THE REAL REASON?"):
+Did Trump Bomb Cuba for Cobalt? We Checked 3 Claims
+
+Title 2 + thumbB (mine from space, "WHO GETS THIS?"):
+A Trump Donor Wants 55% of the Company Behind Cuba's Cobalt
+
+After publishing: set this video as the Related video of the Short hb-R-CobaltClaims.
+In replies: never say cobalt was the reason, and never say it was not. There is no proof either way. No accusation against any named person.
+
+YouTube description:
+Did Donald Trump bomb Cuba for its cobalt? The cobalt is real, and a Trump donor is trying to buy into the company behind Cuba's biggest mine. But nobody has shown proof that it's why the strike happened.
+
+We go claim by claim: how much cobalt Cuba really has, who owns the Moa mine, what Ray Washburne's firm is offering for Sherritt, what Vulcan Elements says about Donald Trump Jr. and cobalt, and what the White House says it hit in Havana.
+
+Chapters:
+0:00 The short answer
+0:31 The metal
+1:24 The mine
+2:58 The donor
+3:46 The Pentagon loan
+4:46 The strike
+5:58 For and against
+7:08 What to watch
+
+Sources: Reuters, Snopes, CBC, The Globe and Mail, Newsweek, The Hill, CBS News via The Defense Post, Mining.com, The Oregon Group, IBTimes UK, ProPublica via Snopes, Dec. 28-29, 2026; USGS Mineral Commodity Summaries 2026; office of Sen. John Hickenlooper
+Images: The White House; NASA/USGS Landsat and ESA Sentinel-2 (HLS)
+Music: The Marble Cinematic University, Ezra Lipp; Obon Fog, The Mini Vandals; Monthaholic, Schwartzy (YouTube Audio Library)
+
+#trump #cuba #cobalt
+
+Tags: donald trump, trump cuba, cuba cobalt, cuba strike, trump bombs cuba, sherritt, ray washburne, gillon capital, moa mine, vulcan elements, cobalt mine cuba, havana strike, dan koh, cuba news
+
+Facebook caption:
+Did Trump bomb Cuba for its cobalt? We checked the claims one by one.
+
+Cuba does have the cobalt. A Trump donor is trying to buy into the company that owns half of the biggest mine. But no deal is signed, and nobody has shown proof that cobalt is why the bombs fell.
+
+Drones, or cobalt? Tell us which one you believe.
+
+Sources: Reuters, Snopes, CBC, Newsweek, USGS
+#cuba #trump #cobalt
+
+Pinned comment:
+Was this about drones, or about cobalt? Tell us why, and tell us where you're watching from.
