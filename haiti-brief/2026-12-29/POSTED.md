@@ -4,3 +4,4 @@
 - hb-L40 (LONG-FORM YouTube + FB natif, PUBLIC, POSTE KOUNYA, anvan 6 PM ET): YouTube: https://youtu.be/_V22Qy_Gyq4 | FB: https://facebook.com/reel/2258179048065291/ | FB AI label: No
 - hb-R-CobaltClaims (Short YT + Reel FB, PUBLIC, BREAKING, POSTE KOUNYA): YouTube: https://youtube.com/shorts/mppjze8kX9Q | FB: https://facebook.com/reel/1157788056887207/ | FB AI label: No
 - hb-L41 (LONG-FORM YouTube + FB natif, PUBLIC, POSTE KOUNYA): YouTube: https://youtu.be/nP-1EQmy2GY | FB: https://facebook.com/reel/1628809302602430/ | FB AI label: No
+- hb-R-CastroCall (Short YT + Reel FB, PUBLIC, BREAKING, POSTE KOUNYA, YON SÈL FWA): YouTube: — | FB: —

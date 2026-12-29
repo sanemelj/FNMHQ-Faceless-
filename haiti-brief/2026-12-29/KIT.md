@@ -257,3 +257,34 @@ Sources: Reuters, Snopes, CBC, Newsweek, USGS
 
 Pinned comment:
 Was this about drones, or about cobalt? Tell us why, and tell us where you're watching from.
+
+## 🔴🔴🔴 BREAKING — YOUTUBE + FACEBOOK (PUBLIC) — hb-R-CastroCall (51 s, Rubio te rele yon Castro) — POSTE KOUNYA, YON SÈL FWA
+File: HaitiBrief_Short_CastroCall_Dec29.mp4 (9:16) · cover: HaitiBrief_Short_CastroCall_Dec29_cover.jpg
+Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-29/HaitiBrief_Short_CastroCall_Dec29.mp4
+Altered content / FB AI label: No (White House video, own graphics). Related video (YT): https://youtu.be/nP-1EQmy2GY
+In replies: the call is a New York Times report, and Cuba denies any talks. Never say a deal exists. "El Cangrejo" is a nickname used by the press: no jokes about his body or health.
+
+YouTube title:
+NYT: Rubio Called a Castro After Trump Bombed Cuba #Shorts
+
+YouTube description:
+Marco Rubio called Raúl Castro's grandson after the U.S. strike on Havana, The New York Times reports. Cuba's foreign minister says there have been no talks.
+
+The Times cites several people familiar with the call. They say it took place Monday, was brief, and that Rubio said Washington still wants a political deal, with more military action possible if there is no progress. They have not spoken again, as of Tuesday. Last week, The Washington Post reported that the U.S. had stopped negotiating with the same man because he had limited influence.
+
+Sources: The New York Times, Dec. 29, 2026 (via EFE/Infobae, Herald USA, CiberCuba); The Washington Post, Dec. 25, 2026 (via CiberCuba); Latin Times, Dec. 28, 2026
+Video: The White House
+Music: Monthaholic, Schwartzy (YouTube Audio Library)
+#cuba #trump #rubio
+
+Tags: marco rubio, trump cuba, raul castro grandson, el cangrejo, cuba talks, cuba strike, castro, bruno rodriguez, havana, cuba news
+
+Facebook caption:
+Cuba says there are no talks with Washington. The New York Times says Marco Rubio called Raúl Castro's grandson.
+
+His name is Raúl Guillermo Rodríguez Castro, and Cubans call him El Cangrejo, the Crab. The Times says the call was on Monday, after the strike on Havana, and it was short. Rubio said the U.S. still wants a deal, and that more strikes could come without progress.
+
+Should Washington make a deal with a Castro?
+
+Pinned comment (YouTube):
+Trump says they are talking. Cuba says they are not. Who do you believe?
