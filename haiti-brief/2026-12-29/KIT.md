@@ -288,3 +288,57 @@ Should Washington make a deal with a Castro?
 
 Pinned comment (YouTube):
 Trump says they are talking. Cuba says they are not. Who do you believe?
+
+## 🔴🔴🔴 NOUVO LONG-FORM — YOUTUBE + FACEBOOK NATIF (PUBLIC) — hb-L42 (9:37, Èske Kiba te vrèman yon menas?) — POSTE LI 3 ÈDTAN APRE hb-L41
+File: HaitiBrief_Long_CubaEvidence_Dec29.mp4 (16:9)
+Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-29/HaitiBrief_Long_CubaEvidence_Dec29.mp4
+Altered content / FB AI label: No (White House video, photos released by Donald Trump, NASA/ESA satellite images, own graphics).
+Publish with title 1 + thumbA, then start ONE "Title and thumbnail" test in Studio with version 2.
+
+Title 1 + thumbA (orange drone + Trump + $290, "CUBA'S WEAPON?"):
+A $290 Drone, 32 Bombs: Was Cuba a Real Threat?
+
+Title 2 + thumbB (gray drone + Trump, "CUBA'S TARGET?"):
+In 2025, Trump Was Told Cuba Could Hit Mar-a-Lago
+
+Related video of the Short hb-R-CastroCall after publishing: this video.
+In replies: stay neutral. The Rubio call is a New York Times report and Cuba denies any talks: never say a deal exists. We show both sides. Never say Trump lied, and never say Cuba was a threat: say what is shown and what is not.
+
+YouTube description:
+Was Cuba really a threat to the United States? Donald Trump says the strike on Havana destroyed drones and missiles that could hit America. Now photos, experts and a new Reuters report let us check that claim.
+
+We look at the drone photos Trump released, a 2025 briefing based on Israeli intelligence that named Mar-a-Lago as a possible target, what U.S. intelligence did and did not confirm, the case for the strike, the people who are not convinced, and a phone call The New York Times says Marco Rubio made to Raúl Castro's grandson while Cuba says there are no talks.
+
+Chapters:
+0:00 The short answer
+0:42 What we were told
+1:31 The photos
+3:10 The secret briefing
+4:24 The other side
+5:32 The doubters
+6:48 What we know, point by point
+7:34 The phone call to a Castro
+8:41 What happens next
+
+Sources: The New York Times, Dec. 29 (via EFE and CiberCuba), The Washington Post, Dec. 25 (via CiberCuba), USA Today, Dec. 28, Reuters, The War Zone (TWZ), sUAS News via TWZ, CBS News, ABC News (U.S.), ABC News (Australia), Defense One, Al Jazeera, Axios (May 2026, via Al Jazeera and Defense One), CNN, The Hill, The Defense Post, The Telegraph, Dec. 27-29, 2026; Skywalker X8 kit price: SpexDrone, Dec. 29, 2026; U.S. State Department report, July 2026 (via Reuters)
+Images: The White House; photos released by Donald Trump, Dec. 28, 2026; NASA/USGS Landsat and ESA Sentinel-2 (HLS)
+Music: The Marble Cinematic University, Ezra Lipp; Obon Fog, The Mini Vandals; Monthaholic, Schwartzy (YouTube Audio Library)
+
+#trump #cuba #drones
+
+Tags: donald trump, marco rubio, raul castro grandson, trump cuba, cuba drones, cuba strike, mar-a-lago, israeli intelligence, iran drones cuba, havana strike, cuba threat, skywalker x8, shahed 136, guantanamo bay, cuba news
+
+Facebook caption:
+Was Cuba a real threat, or was this a warning?
+
+Trump says he bombed weapons that could hit America. One of the drones in his own photos weighs about 15 pounds. Another was identified by specialists as a foam hobby plane. We found the empty kit online for $290. But U.S. officials say Cuba was buying parts from around the world, and Reuters reports that Trump was briefed in 2025 on a possible threat to Mar-a-Lago.
+
+And while Cuba says there are no talks, The New York Times reports that Marco Rubio called Raúl Castro's grandson.
+
+We put every piece of evidence side by side. You be the judge.
+
+Sources: Reuters, CBS News, ABC News, Defense One
+#cuba #trump #breakingnews
+
+Pinned comment:
+You've seen the evidence. Real threat, or a warning? Tell us why, and where you're watching from.
