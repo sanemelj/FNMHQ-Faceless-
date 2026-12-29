@@ -1,4 +1,4 @@
-- hb-R-StudentsInCuba (Short YT + Reel FB, PUBLIC, BREAKING, POSTE KOUNYA): YouTube: — | FB: —
-- hb-R-PlaneHitsTruck (Short YT + Reel FB, PUBLIC, BREAKING, 1 è apre StudentsInCuba): YouTube: — | FB: —
-- hb-R-760Soldiers (Short YT + Reel FB, PUBLIC, BREAKING, POSTE KOUNYA): YouTube: — | FB: —
-- hb-L40 (LONG-FORM YouTube + FB natif, PUBLIC, POSTE KOUNYA, anvan 6 PM ET): YouTube: — | FB: —
+- hb-R-StudentsInCuba (Short YT + Reel FB, PUBLIC, BREAKING, POSTE KOUNYA): YouTube: https://youtube.com/shorts/BackayxUvqw | FB: https://facebook.com/reel/1460453819411848/ + DOUB https://facebook.com/reel/1145778261616999/ (2 kopi FB live — desizyon Saneme poko bay, pa efase okenn) | FB AI label: No
+- hb-R-PlaneHitsTruck (Short YT + Reel FB, PUBLIC, BREAKING, 1 è apre StudentsInCuba): YouTube: https://youtube.com/shorts/5XxhSgnweV4 | FB: https://facebook.com/reel/2131561620832224/ | FB AI label: No
+- hb-R-760Soldiers (Short YT + Reel FB, PUBLIC, BREAKING, POSTE KOUNYA): YouTube: https://youtube.com/shorts/-ZzJFvES9uw | FB: https://facebook.com/reel/1733666631738498/ | FB AI label: No
+- hb-L40 (LONG-FORM YouTube + FB natif, PUBLIC, POSTE KOUNYA, anvan 6 PM ET): YouTube: https://youtu.be/_V22Qy_Gyq4 | FB: https://facebook.com/reel/2258179048065291/ | FB AI label: No
