@@ -1,5 +1,40 @@
 # Haiti Brief — 2026-12-29 — KIT
 
+## 🔴🔴🔴 BREAKING — POSTE KOUNYA — YOUTUBE + FACEBOOK (PUBLIC) — hb-R-760Soldiers (48 s, sòlda Kòtdivwa, premye ekip la dwe pati jodi a)
+File: HaitiBrief_Short_760Soldiers_Dec29.mp4 (9:16) · cover: HaitiBrief_Short_760Soldiers_Dec29_cover.jpg
+Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-29/HaitiBrief_Short_760Soldiers_Dec29.mp4
+Post on both the moment you read this. Altered content / FB AI label: No (own graphics). Related video (YT): https://youtu.be/QFexAaMHHoA
+DEADLINE: today only (the video says "today" and "92 days"). If an outlet reports the departure was postponed, do not post it.
+In replies: the army announced the departure starts Dec 29. Never say they have landed. If you find an official video of the departure or the arrival, send it as a tip at once.
+
+YouTube title:
+760 New Soldiers for Haiti. They Studied Creole #Shorts
+
+YouTube description:
+Ivory Coast is sending a battalion to Haiti to join the Gang Suppression Force. RFI puts it at 760 soldiers; the Ivorian News Agency says 750. The advance team is scheduled to start leaving Abidjan on Tuesday, December 29. It is the first time an Ivorian contingent goes on a mission outside Africa.
+
+The soldiers trained for nine months. The program covered human rights and Haiti's language and culture. The force's current UN mandate ends on March 31, 2027, and the Security Council can extend it. No date has been announced for the arrival of the full battalion.
+
+Sources: RFI, Dec. 29, 2026; RHINEWS, Dec. 25, 2026; The Defense Post, Dec. 27, 2026; UN News, Oct. 2026
+Music: Obon Fog, The Mini Vandals (YouTube Audio Library)
+#haiti #ivorycoast #haitinews
+
+Tags: haiti, haiti news, ivory coast soldiers haiti, gang suppression force, haiti gangs, haiti security, cote d'ivoire haiti
+
+Facebook caption:
+760 soldiers from Ivory Coast are heading to Haiti, and part of their nine months of training was the country's language and culture. The first team is set to leave today.
+
+The force they are joining has a UN mandate until March 31. That is 92 days from today, unless it is extended again.
+
+If you met one of them on your street, what would you say in Creole?
+
+Sources: RFI, Dec. 29, 2026; RHINEWS; The Defense Post; UN News
+Music: Obon Fog, The Mini Vandals
+#haiti #ivorycoast #haitinews
+
+Pinned comment:
+What is the first Creole sentence you would teach them?
+
 ## 🔴🔴🔴 BREAKING — POSTE KOUNYA — YOUTUBE + FACEBOOK (PUBLIC) — hb-R-StudentsInCuba (47 s, elèv ayisyen Kiba, pa gen plan evakyasyon)
 File: HaitiBrief_Short_StudentsInCuba_Dec29.mp4 (9:16) · cover: HaitiBrief_Short_StudentsInCuba_Dec29_cover.jpg
 Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-29/HaitiBrief_Short_StudentsInCuba_Dec29.mp4

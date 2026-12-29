@@ -1,2 +1,3 @@
 - hb-R-StudentsInCuba (Short YT + Reel FB, PUBLIC, BREAKING, POSTE KOUNYA): YouTube: — | FB: —
 - hb-R-PlaneHitsTruck (Short YT + Reel FB, PUBLIC, BREAKING, 1 è apre StudentsInCuba): YouTube: — | FB: —
+- hb-R-760Soldiers (Short YT + Reel FB, PUBLIC, BREAKING, POSTE KOUNYA): YouTube: — | FB: —
