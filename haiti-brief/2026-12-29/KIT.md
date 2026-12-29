@@ -213,10 +213,10 @@ Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief
 Altered content / FB AI label: No (White House video and photos, NASA/ESA satellite images, own graphics).
 Publish with title 1 + thumbA, then start ONE "Title and thumbnail" test in Studio with version 2.
 
-Title 1 + thumbA (Trump, "THE REAL REASON?"):
+Title 1 + thumbA (Trump, "CUBA: THE REAL REASON?"):
 Did Trump Bomb Cuba for Cobalt? We Checked 3 Claims
 
-Title 2 + thumbB (mine from space, "WHO GETS THIS?"):
+Title 2 + thumbB (mine from space, "WHO GETS CUBA'S COBALT?"):
 A Trump Donor Wants 55% of the Company Behind Cuba's Cobalt
 
 After publishing: set this video as the Related video of the Short hb-R-CobaltClaims.
