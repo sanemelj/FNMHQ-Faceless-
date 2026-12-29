@@ -168,3 +168,41 @@ Music: Monthaholic, Schwartzy
 
 Pinned comment:
 Have you ever landed in Port-de-Paix? Tell us how it went.
+
+## 🔴🔴🔴 BREAKING — YOUTUBE + FACEBOOK (PUBLIC) — hb-R-CobaltClaims (56 s, Trump, Kiba ak kobalt) — POSTE KOUNYA
+File: HaitiBrief_Short_CobaltClaims_Dec29.mp4 (9:16) · cover: HaitiBrief_Short_CobaltClaims_Dec29_cover.jpg
+Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-29/HaitiBrief_Short_CobaltClaims_Dec29.mp4
+Altered content / FB AI label: No (White House video and photo, NASA satellite images, own graphics). Related video (YT): https://youtu.be/_V22Qy_Gyq4
+In replies: never say cobalt was the reason, and never say it was not. There is no proof either way. No accusation against any named person.
+
+YouTube title:
+Did Trump Bomb Cuba for Cobalt? 4 Claims Checked #Shorts
+
+YouTube description:
+Did Donald Trump bomb Cuba for its cobalt? We checked four claims.
+
+1. Cuba is rich in cobalt: true. 500,000 metric tons in reserves, against 70,000 in the United States (USGS).
+2. A Trump donor owns 55 percent of the mine: not true. Ray Washburne's firm has been negotiating for up to 55 percent of Sherritt, the Canadian company that owns half of the Moa mine. No deal is signed.
+3. Donald Trump Jr. is in on it: no evidence. His investment firm has a stake in Vulcan Elements, a magnet company that says it does not use or plan to use cobalt.
+4. Cobalt was the reason for the strike: Snopes found no smoking gun. Trump says the target was drones and missiles.
+
+Sources: Snopes, Reuters, CBC, The Globe and Mail, Dec. 29, 2026; USGS Mineral Commodity Summaries 2026
+Images: The White House; NASA/USGS Landsat
+Music: Obon Fog, The Mini Vandals (YouTube Audio Library)
+#cuba #trump #cobalt
+
+Tags: donald trump, trump cuba, cuba cobalt, cuba strike, sherritt, ray washburne, moa cuba, cobalt mine, trump cobalt, cuba news
+
+Facebook caption:
+Did Trump bomb Cuba for its cobalt? Millions of people are asking, so we checked four claims.
+
+Cuba does have about seven times the cobalt reserves of the United States. A Trump donor is trying to buy into the company that owns half of the biggest mine, but no deal is signed. And nobody has shown proof that cobalt is why the bombs fell.
+
+Trump says the target was drones and missiles. Do you believe him?
+
+Sources: Snopes, Reuters, CBC, The Globe and Mail, USGS
+Music: Obon Fog, The Mini Vandals
+#cuba #trump #cobalt
+
+Pinned comment:
+Drones or cobalt? Tell us which one you believe, and why.
