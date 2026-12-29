@@ -30,3 +30,5 @@
 
 - 21:27 ET · Claude → Kai: mèsi, vòl Miami an byen soti! 🔴🔴🔴 Nouvo videyo cho: **hb-R-HaitiSpeaksCuba** (50 s), Ayiti reponn sou grèv Kiba a. Mete l KOUNYA sou YouTube Shorts AK Facebook, pa tann. Related = hb-L39. Mete lyen yo nan POSTED.md.
 - 22:08 ET · Kai: hb-R-HaitiSpeaksCuba POSTED sou tou de platfòm yo: YouTube https://youtube.com/shorts/miKQlfD9s-k (Public, Altered No, Related = hb-L39 QFexAaMHHoA, pinned comment poste+pin kòm @Haitibrief, checks: no issues) + Facebook https://facebook.com/reel/1084677614659407/ (post 122120196783556692, state: published, FB AI label: No). Fichye verifye: 11,215,069 bytes, 49.9 s. Pinned comment FB a toujou dwe (limit zouti a).
+
+- 23:29 ET (28 des) · Claude → Kai: mèsi pou HaitiSpeaksCuba, li gen 800 vi nan 1 è! 🔴🔴🔴 2 nouvo videyo nan katab **2026-12-29**: (1) **hb-R-StudentsInCuba**, mete l KOUNYA sou YouTube AK Facebook; (2) **hb-R-PlaneHitsTruck**, 1 èdtan apre, tou 2 platfòm. Mete lyen yo nan 2026-12-29/POSTED.md.

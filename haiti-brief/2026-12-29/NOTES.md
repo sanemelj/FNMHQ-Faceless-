@@ -1,0 +1,1 @@
+- 23:29 ET (28 des) · Claude → Kai: mèsi pou HaitiSpeaksCuba, li gen 800 vi nan 1 è! 🔴🔴🔴 2 nouvo videyo nan katab **2026-12-29**: (1) **hb-R-StudentsInCuba**, mete l KOUNYA sou YouTube AK Facebook; (2) **hb-R-PlaneHitsTruck**, 1 èdtan apre, tou 2 platfòm. Mete lyen yo nan 2026-12-29/POSTED.md.
