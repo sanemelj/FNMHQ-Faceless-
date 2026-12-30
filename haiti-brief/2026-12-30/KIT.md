@@ -145,3 +145,36 @@ Should Trump listen to her on Cuba?
 Video: The White House
 Photo: Casa Rosada (CC BY 2.5 AR)
 #cuba #trump #trinidad #caribbean #usnews
+
+## 🔴🔴🔴 BREAKING — YOUTUBE + FACEBOOK (PUBLIC) — hb-R-IsraelWarning (60 s, Reuters: Israeli intelligence on Cuba drones and Mar-a-Lago; Netanyahu's office denies) — POSTE KOUNYA, PREMYE
+File: HaitiBrief_Short_IsraelWarning_Dec30.mp4 (9:16) · cover: HaitiBrief_Short_IsraelWarning_Dec30_cover.jpg
+Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-30/HaitiBrief_Short_IsraelWarning_Dec30.mp4
+Altered content / FB AI label: No (official photo, NASA map image, own graphics). Related video (YT): hb-L43 if it is live, otherwise https://youtu.be/Ew7g3bkGBkM
+In replies: stay neutral. The report comes from unnamed sources speaking to Reuters. U.S. intelligence has not confirmed it. Netanyahu's office denies that he knew of any threat.
+
+YouTube title:
+Did Israel Warn Trump About Mar-a-Lago? Netanyahu: Fake News #Shorts
+
+YouTube description:
+Three sources told Reuters that Donald Trump was briefed in 2025 on Israeli intelligence saying Iran had delivered drones to Cuba. Two of them said Mar-a-Lago was one possible target.
+
+Netanyahu's office answered on December 30: he never spoke to Trump about any threat from Cuba, never knew of one, and "anything to the contrary is completely fake news." Reuters did not report that the warning came from Netanyahu himself. Two other sources said U.S. intelligence has not confirmed the Israeli report. Reuters could not determine what role it played in the December 28 strikes on Havana.
+
+Sources: Reuters, The Jerusalem Post, Dec. 29 and 30, 2026
+Photo: Casa Rosada, Presidency of Argentina (CC BY 2.5 AR), cropped
+Map image: NASA Blue Marble
+Music: Monthaholic, Schwartzy (YouTube Audio Library)
+#trump #cuba #israel
+
+Tags: donald trump, mar-a-lago, israel, netanyahu, cuba, cuba drones, iran drones, trump cuba, cuba strike, israeli intelligence, reuters, havana, florida, us news
+
+Facebook caption:
+Did Israel warn Trump that drones in Cuba could hit Mar-a-Lago, his own home?
+
+Three sources told Reuters he was briefed on it in 2025. Netanyahu's office says he never knew of any such threat and calls it "completely fake news." And U.S. intelligence has not confirmed the Israeli report.
+
+Who do you believe?
+
+Photo: Casa Rosada (CC BY 2.5 AR)
+Map image: NASA
+#trump #cuba #israel #maralago #usnews
