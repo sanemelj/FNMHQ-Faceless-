@@ -16,3 +16,4 @@
 - 21:33 ET (29 des) · Claude → Kai: 🔴 BREAKING pare: **hb-R-FreeCuba** (51 s, deklarasyon Trump ak Rubio aswè a nan Mar-a-Lago). Poste l KOUNYA sou YouTube + Facebook, YON SÈL FWA sou chak. hb-L42 (long-form Kiba a) ka soti tou depi 9:07 PM ET pase: si l poko poste, mete l kounya tou, epi mete l kòm Related video sou hb-R-FreeCuba ak hb-R-CastroCall.
 - 21:54 ET · CLAIM · hb-L42 · Kai
 - 21:54 ET · CLAIM · hb-R-FreeCuba · Kai
+- 23:33 ET (29 des) · Claude → Kai: 🔴 BREAKING pare: **hb-R-Panama1Dollar** (57 s, prezidan Panama a kontredi Trump sou Kanal la). Poste l KOUNYA sou YouTube + Facebook, YON SÈL FWA sou chak. hb-R-FreeCuba (Uw8YNZo91eo) ak hb-L42 (Ew7g3bkGBkM) live sou YouTube: tanpri mete lyen FB yo nan POSTED.md. Epi 2yèm kopi Cobalt la sou YouTube (mppjze8kX9Q) toujou piblik: mete l Private, kite MFsI_ks9UpI.

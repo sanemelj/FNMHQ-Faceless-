@@ -377,3 +377,34 @@ Photo: Casa Rosada (CC BY 2.5 AR)
 
 Pinned comment (YouTube):
 Trump says he will get it done. Kennedy tried in 1961 and failed in three days. What is different this time?
+
+## 🔴🔴🔴 BREAKING — YOUTUBE + FACEBOOK (PUBLIC) — hb-R-Panama1Dollar (57 s, Trump: Panama bought the canal for $1, Mulino: "That's not true") — POSTE KOUNYA, YON SÈL FWA
+File: HaitiBrief_Short_Panama1Dollar_Dec29.mp4 (9:16) · cover: HaitiBrief_Short_Panama1Dollar_Dec29_cover.jpg
+Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-29/HaitiBrief_Short_Panama1Dollar_Dec29.mp4
+Altered content / FB AI label: No (official photo, archive photos, own graphics). Related video (YT): https://youtu.be/Ew7g3bkGBkM
+In replies: stay neutral. No insults about either president. Several reports say Trump kept a friendly tone.
+
+YouTube title:
+Trump Says Panama Paid $1 for Its Canal. "That's Not True" #Shorts
+
+YouTube description:
+Trump told a Mar-a-Lago meeting that Panama bought the Panama Canal for $1. Panama's president, José Raúl Mulino, answered on the spot: "That's not true."
+
+We checked the 1977 Panama Canal Treaty. It has no $1 sale. Article XIII says the United States transfers the property "without charge." The Senate approved the treaty 68 to 32 in 1978, one vote more than the 67 it needed, and Panama took full control on December 31, 1999.
+
+Sources: Anadolu Agency, Washington Examiner, EFE, La Estrella de Panamá, Dec. 29, 2026; Panama Canal Treaty, Article XIII (UN Treaty Series, vol. 1280); U.S. State Department Office of the Historian; National Archives
+Photos: Casa Rosada, Presidency of Argentina (CC BY 2.5 AR), cropped; Library of Congress; NASA
+Music: The Marble Cinematic University, Ezra Lipp (YouTube Audio Library)
+#trump #panamacanal #panama
+
+Tags: donald trump, panama canal, mulino, jose raul mulino, trump panama canal, panama canal treaty, jimmy carter, shield of the americas, mar-a-lago, panama, us news
+
+Facebook caption:
+Trump said Panama bought the Panama Canal for $1. Panama's president was at the table, and he answered: "That's not true."
+
+We read the 1977 treaty. There is no $1 sale in it. It says the United States transfers the property "without charge." Panama took full control 27 years ago this Thursday.
+
+Was giving the canal away a mistake?
+
+Photos: Casa Rosada (CC BY 2.5 AR), Library of Congress, NASA
+#panamacanal #trump #panama #usnews
