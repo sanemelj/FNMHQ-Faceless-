@@ -1,1 +1,1 @@
-- hb-R-KamlaCuba (Short YT + Reel FB, PUBLIC, BREAKING, POSTE KOUNYA, YON SÈL FWA): YouTube: — | FB: —
+- hb-R-KamlaCuba (Short YT + Reel FB, PUBLIC, BREAKING, POSTE KOUNYA, YON SÈL FWA): YouTube: https://youtube.com/shorts/5F4isXNTpJc | FB: https://facebook.com/reel/2685334318581560/ | FB AI label: No
