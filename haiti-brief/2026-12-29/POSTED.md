@@ -2,9 +2,9 @@
 - hb-R-PlaneHitsTruck (Short YT + Reel FB, PUBLIC, BREAKING, 1 è apre StudentsInCuba): YouTube: https://youtube.com/shorts/5XxhSgnweV4 | FB: https://facebook.com/reel/2131561620832224/ | FB AI label: No
 - hb-R-760Soldiers (Short YT + Reel FB, PUBLIC, BREAKING, POSTE KOUNYA): YouTube: https://youtube.com/shorts/-ZzJFvES9uw | FB: https://facebook.com/reel/1733666631738498/ | FB AI label: No
 - hb-L40 (LONG-FORM YouTube + FB natif, PUBLIC, POSTE KOUNYA, anvan 6 PM ET): YouTube: https://youtu.be/_V22Qy_Gyq4 | FB: https://facebook.com/reel/2258179048065291/ | FB AI label: No
-- hb-R-CobaltClaims (Short YT + Reel FB, PUBLIC, BREAKING, POSTE KOUNYA): YouTube: https://youtube.com/shorts/mppjze8kX9Q | FB: https://facebook.com/reel/1157788056887207/ | FB AI label: No
+- hb-R-CobaltClaims (Short YT + Reel FB, PUBLIC, BREAKING, POSTE KOUNYA): YouTube: https://youtube.com/shorts/MFsI_ks9UpI | FB: https://facebook.com/reel/1157788056887207/ | FB AI label: No | NOTE: 2yèm kopi YT mppjze8kX9Q mete PRIVATE 2026-12-29 (Claude), kopi MFsI_ks9UpI rete PUBLIC
 - hb-L41 (LONG-FORM YouTube + FB natif, PUBLIC, POSTE KOUNYA): YouTube: https://youtu.be/nP-1EQmy2GY | FB: https://facebook.com/reel/1628809302602430/ | FB AI label: No
 - hb-R-CastroCall (Short YT + Reel FB, PUBLIC, BREAKING, POSTE KOUNYA, YON SÈL FWA): YouTube: https://youtube.com/shorts/PD5cGlt-7fk | FB: https://facebook.com/reel/1939918660331919/ | FB AI label: No
-- hb-L42 (LONG-FORM YouTube + FB natif, PUBLIC, POSTE APRE 9:07 PM ET, YON SÈL FWA): YouTube: — | FB: —
-- hb-R-FreeCuba (Short YT + Reel FB, PUBLIC, BREAKING, POSTE KOUNYA, YON SÈL FWA): YouTube: — | FB: —
-- hb-R-Panama1Dollar (Short YT + Reel FB, PUBLIC, BREAKING, POSTE KOUNYA, YON SÈL FWA): YouTube: — | FB: —
+- hb-L42 (LONG-FORM YouTube + FB natif, PUBLIC, POSTE APRE 9:07 PM ET, YON SÈL FWA): YouTube: https://youtu.be/Ew7g3bkGBkM | FB: https://facebook.com/reel/2490847048328459/ | FB AI label: No
+- hb-R-FreeCuba (Short YT + Reel FB, PUBLIC, BREAKING, POSTE KOUNYA, YON SÈL FWA): YouTube: https://youtube.com/shorts/Uw8YNZo91eo | FB: https://facebook.com/reel/1188857507364350/ | FB AI label: No
+- hb-R-Panama1Dollar (Short YT + Reel FB, PUBLIC, BREAKING, POSTE KOUNYA, YON SÈL FWA): YouTube: https://youtube.com/shorts/wZfMklYnm3o | FB: https://facebook.com/reel/1228407089649703/ | FB AI label: No
