@@ -1,6 +1,88 @@
 # Haiti Brief — 2026-12-30 — KIT
 
-## 🔴🔴🔴 BREAKING — YOUTUBE + FACEBOOK (PUBLIC) — hb-R-KamlaCuba (47 s, Trinidad's prime minister to Trump: "Take out the dictator in Cuba") — POSTE KOUNYA, YON SÈL FWA
+## 🔴🔴🔴 BREAKING — YOUTUBE + FACEBOOK (PUBLIC) — hb-R-TwoFronts (54 s, two operations against gangs in Haiti on the same day) — POSTE KOUNYA, YON SÈL FWA
+File: HaitiBrief_Short_TwoFronts_Dec30.mp4 (9:16) · cover: HaitiBrief_Short_TwoFronts_Dec30_cover.jpg
+Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-30/HaitiBrief_Short_TwoFronts_Dec30.mp4
+Altered content / FB AI label: No (NASA satellite picture, own graphics). Related video (YT): https://youtu.be/Ew7g3bkGBkM, then hb-L43 once it is live
+In replies: give no death toll and no number of arrests. Nobody has published any. "Taliban" is the name of a Haitian gang, with no link to the Afghan group.
+
+YouTube title:
+Two Haitian Gangs Hit on the Same Day, 40 Miles Apart #Shorts
+
+YouTube description:
+Haitian forces went after two gang positions on Tuesday, December 29. In Pierre Payen, near Saint-Marc, police and soldiers from Chad and Sri Lanka moved in with armored vehicles and exploding drones, according to local radio stations. In Carrefour, Haiti's army says its troops took up positions at the sports center.
+
+No death toll, arrests or seized weapons have been announced. Security forces had already taken Pierre Payen back once, in November.
+
+Sources: Vant Bèf Info, Radio Max FM (Saint-Marc), Le Facteur Haïti, NAGO News, Tele Pam, Haiti's Armed Forces (FAd'H), Diario Libre, Dec. 29 and 30, 2026
+Satellite picture: NASA/USGS HLS, Dec. 27, 2026
+Music: Obon Fog, The Mini Vandals (YouTube Audio Library)
+#haiti #haitinews #carrefour
+
+Tags: haiti, haiti news, pierre payen, saint-marc, carrefour, haiti army, haitian police, gang suppression force, jeff larose, el salvador, artibonite
+
+Facebook caption:
+Two gangs in Haiti, hit on the same day, about 40 miles apart.
+
+Armored vehicles and exploding drones in Pierre Payen, near Saint-Marc. Haiti's army at the sports center in Carrefour, a place gangs had held for years. Nobody has given a toll yet.
+
+Can they hold both places this time?
+
+#haiti #haitinews #carrefour #saintmarc
+
+## 🔴🔴🔴 LONG-FORM JODI A — YOUTUBE + FACEBOOK NATIF (PUBLIC) — hb-L43 (8:23, Trump, Kiba ak 5,913 reklamasyon yo) — POSTE 9 AM ET (omwen 1 èdtan apre Short la)
+File: HaitiBrief_Long_WhoOwnsCuba_Dec30.mp4 (16:9)
+Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-30/HaitiBrief_Long_WhoOwnsCuba_Dec30.mp4
+Altered content / FB AI label: No (Library of Congress photos, White House video, NASA/ESA satellite pictures, own graphics).
+Publish with title 1 + thumbA, then start ONE "Title and thumbnail" test in Studio with version 2.
+This is the ONLY long-form today. No other long-form before tomorrow.
+
+Title 1 + thumbA (Trump, Hotel Nacional, "$9 BILLION", "WHO GETS CUBA?"):
+If Trump Frees Cuba, Who Gets $9 Billion in Property?
+
+Title 2 + thumbB (pink office chair in Havana, "$803M", "WHO OWNS CUBA?"):
+Why Is Office Depot's Owner Suing Cuba for $803 Million?
+
+After publishing: set this video as the Related video of hb-R-KamlaCuba, hb-R-FreeCuba and hb-R-TwoFronts.
+In replies: stay neutral. Never say the strike was about property: no public evidence shows that. The company that filed the lawsuit is the old Cuban Electric Company, now in the Office Depot family. The Office Depot stores did not sue.
+
+YouTube description:
+If Cuba opens up, who gets the property Fidel Castro's government took? Americans hold 5,913 official claims worth more than $9 billion with interest, and the biggest one leads back to Office Depot.
+
+We went through the U.S. Justice Department's list line by line. We look at the old electric company suing in Washington for about $803 million, the plan USA Today says Trump's team discussed with Cuba before the December 28 strike, two Supreme Court rulings from 2026, the Cuban American families who were left off the list, the people who live in those houses now, and what Americans got back from the Soviet Union, China and Vietnam.
+
+Chapters:
+0:00 The short answer
+0:50 The lights: an $803 million lawsuit
+2:17 The list: 5,913 claims
+3:25 The auction plan
+4:33 The Supreme Court
+5:56 The houses
+7:04 What others got back
+7:39 What to watch next
+
+Sources: U.S. Justice Department, Foreign Claims Settlement Commission (list of claims); Cuban Electric Company v. Unión Eléctrica and Energas, U.S. District Court for D.C., July 29, 2026; Bloomberg, Sept. 11, 2026; USA Today, Dec. 14 and 29, 2026; Associated Press, April 22, 2026; Brookings Institution (Richard Feinberg, 2015); The Conversation / FIU News; Jurist and Skadden on Havana Docks, May 2026; CTV News and Engineering News on Sherritt, Oct. 2026; Drop Site News, March 22, 2026; Al Jazeera, CNBC and The Hill on the talks, Dec. 30, 2026
+Photos: Carol M. Highsmith Archive, Library of Congress (Havana, 2010); Library of Congress (1899 to 1930)
+Video: The White House, Dec. 28, 2026
+Satellite pictures: NASA/USGS Landsat and ESA Sentinel-2 (HLS)
+Music: The Marble Cinematic University, Ezra Lipp; Obon Fog, The Mini Vandals; Monthaholic, Schwartzy (YouTube Audio Library)
+
+#trump #cuba #officedepot
+
+Tags: donald trump, cuba, free cuba, trump cuba, office depot, cuban electric company, helms burton, cuba property claims, exxon cuba, havana docks, cuba strike, marco rubio, cuban americans, sherritt, cuba news
+
+Facebook caption:
+If Trump gets his "free Cuba," who gets the property?
+
+Americans hold 5,913 official claims on what Fidel Castro's government took. The biggest one leads back to Office Depot. The smallest is for one dollar. And millions of Cubans live there today.
+
+So who should get it: the Americans on the list, the families who fled, or the people living there now?
+
+Photos: Carol M. Highsmith Archive, Library of Congress
+Video: The White House
+#cuba #trump #usnews #havana
+
+## 🔴🔴🔴 BREAKING — YOUTUBE + FACEBOOK (PUBLIC) — hb-R-KamlaCuba (47 s, Trinidad's prime minister to Trump: "Take out the dictator in Cuba") — ✅ POSTE (2:24 AM ET)
 File: HaitiBrief_Short_KamlaCuba_Dec30.mp4 (9:16) · cover: HaitiBrief_Short_KamlaCuba_Dec30_cover.jpg
 Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-30/HaitiBrief_Short_KamlaCuba_Dec30.mp4
 Altered content / FB AI label: No (official White House video and audio, official photo, own graphics). Related video (YT): https://youtu.be/Ew7g3bkGBkM
