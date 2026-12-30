@@ -1,6 +1,6 @@
 - hb-R-KamlaCuba (Short YT + Reel FB, PUBLIC, BREAKING, POSTE KOUNYA, YON SÈL FWA): YouTube: https://youtube.com/shorts/5F4isXNTpJc | FB: https://facebook.com/reel/2685334318581560/ | FB AI label: No
 - hb-R-TwoFronts (Short YT + Reel FB, PUBLIC, BREAKING, POSTE KOUNYA, YON SÈL FWA): YouTube: — | FB: — | FB AI label: No
-- hb-L43 (Long-form YT + FB natif, PUBLIC, 9 AM ET, YON SÈL FWA): YouTube: — | FB: — | FB AI label: No
+- hb-L43 (Long-form YT + FB natif, PUBLIC, 9 AM ET, YON SÈL FWA): YouTube: https://youtu.be/N9Dth6d3T68 | FB: https://facebook.com/reel/1490341019942707/ | FB AI label: No
 - hb-R-AskedAboutHaiti (Short YT + Reel FB, PUBLIC, BREAKING, POSTE KOUNYA, YON SÈL FWA): YouTube: — | FB: — | FB AI label: No
 - hb-R-IsraelWarning (Short YT + Reel FB, PUBLIC, BREAKING, POSTE KOUNYA, YON SÈL FWA): YouTube: https://youtube.com/shorts/cRAUakkSbNw | FB: https://facebook.com/reel/2149554172372273/ | FB AI label: No
 - hb-R-AmericansStuck (Short YT + Reel FB, PUBLIC, BREAKING, POSTE KOUNYA, YON SÈL FWA): YouTube: — | FB: — | FB AI label: No
