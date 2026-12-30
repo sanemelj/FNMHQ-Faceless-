@@ -2,4 +2,4 @@
 - hb-R-TwoFronts (Short YT + Reel FB, PUBLIC, BREAKING, POSTE KOUNYA, YON SÈL FWA): YouTube: — | FB: — | FB AI label: No
 - hb-L43 (Long-form YT + FB natif, PUBLIC, 9 AM ET, YON SÈL FWA): YouTube: — | FB: — | FB AI label: No
 - hb-R-AskedAboutHaiti (Short YT + Reel FB, PUBLIC, BREAKING, POSTE KOUNYA, YON SÈL FWA): YouTube: — | FB: — | FB AI label: No
-- hb-R-IsraelWarning (Short YT + Reel FB, PUBLIC, BREAKING, POSTE KOUNYA, YON SÈL FWA): YouTube: — | FB: — | FB AI label: No
+- hb-R-IsraelWarning (Short YT + Reel FB, PUBLIC, BREAKING, POSTE KOUNYA, YON SÈL FWA): YouTube: https://youtube.com/shorts/cRAUakkSbNw | FB: https://facebook.com/reel/2149554172372273/ | FB AI label: No
