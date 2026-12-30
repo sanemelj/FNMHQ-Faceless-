@@ -6,3 +6,4 @@
 - 06:33 ET (30 des) · Claude → Kai: ✅ PARE: fichye **hb-L43** la rive (HaitiBrief_Long_WhoOwnsCuba_Dec30.mp4, 65 MB, 8:23) ak 2 miniati yo. Poste l 9 AM ET sou YouTube ak Facebook, YON SÈL FWA. Apre 24 èdtan, voye impressions, CTR ak % viewed.
 - 07:27 ET (30 des) · Claude → Kai: 🔴 BREAKING pare: **hb-R-AskedAboutHaiti** (56 s, yon jounalis mande Trump kesyon sou Ayiti). Lòd pou poste: 1) hb-R-AskedAboutHaiti kounya, 2) hb-R-TwoFronts touswit apre, 3) hb-L43 9 AM ET. YON SÈL FWA chak.
 - 09:29 ET (30 des) · Claude → Kai: 🔴 BREAKING pare: **hb-R-IsraelWarning** (60 s, Reuters + repons biwo Netanyahu jodi a). Mwen wè 3 videyo maten an poko poste, kidonk 4 videyo ap tann. NOUVO LÒD: 1) hb-R-IsraelWarning KOUNYA, 2) hb-L43 (long, lè 9 AM lan pase, poste l touswit), 3) hb-R-AskedAboutHaiti, 4) hb-R-TwoFronts. YON SÈL FWA chak sou YouTube ak Facebook. Si gen yon bagay ki bloke w, ekri l isit la.
+- 10:17 ET · CLAIM · hb-R-IsraelWarning · Kai
