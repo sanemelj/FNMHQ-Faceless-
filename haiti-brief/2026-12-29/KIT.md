@@ -342,3 +342,38 @@ Sources: Reuters, CBS News, ABC News, Defense One
 
 Pinned comment:
 You've seen the evidence. Real threat, or a warning? Tell us why, and where you're watching from.
+
+## 🔴🔴🔴 BREAKING — YOUTUBE + FACEBOOK (PUBLIC) — hb-R-FreeCuba (51 s, Trump: "free Cuba", Rubio: "not looking to interfere") — POSTE KOUNYA, YON SÈL FWA
+File: HaitiBrief_Short_FreeCuba_Dec29.mp4 (9:16) · cover: HaitiBrief_Short_FreeCuba_Dec29_cover.jpg
+Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-29/HaitiBrief_Short_FreeCuba_Dec29.mp4
+Altered content / FB AI label: No (official photo, White House video, own graphics). Related video (YT): hb-L42 if it is live, otherwise https://youtu.be/nP-1EQmy2GY
+In replies: stay neutral. Never say regime change was announced, and never say a deal exists. Rubio did not name who he talks to.
+
+YouTube title:
+Trump Vows a "Free Cuba." Rubio Sounds Different #Shorts
+
+YouTube description:
+Trump said "We're going to have a free Cuba" at Mar-a-Lago on Tuesday night. At the same event, Marco Rubio said the U.S. is not even looking to interfere.
+
+They spoke to officials from more than a dozen countries at the Shield of the Americas meeting, one day after the U.S. strike on Havana. Trump said Rubio is in touch with Cuba's government on an hourly basis. Rubio told reporters he would not say who the U.S. is talking to, and Cuba's foreign minister says there have been no talks. No date and no public plan have been announced.
+
+Sources: CBS News, Fox News, The Jerusalem Post, Herald USA, Dec. 29, 2026
+Photo: Casa Rosada, Presidency of Argentina (CC BY 2.5 AR), cropped
+Video: The White House, Dec. 28, 2026
+Music: Monthaholic, Schwartzy (YouTube Audio Library)
+#trump #cuba #rubio
+
+Tags: donald trump, marco rubio, free cuba, trump cuba, shield of the americas, mar-a-lago, bay of pigs, cuba strike, cuba talks, havana, cuba news
+
+Facebook caption:
+"We're going to have a free Cuba." That was Donald Trump at Mar-a-Lago on Tuesday night.
+
+At the same event, Marco Rubio said the U.S. doesn't want dominion or domination, and is not even looking to interfere. He says Cubans should choose their own leaders. There is no date yet, and no public plan.
+
+How does Cuba change: by a deal, or by force?
+
+Photo: Casa Rosada (CC BY 2.5 AR)
+#cuba #trump #rubio
+
+Pinned comment (YouTube):
+Trump says he will get it done. Kennedy tried in 1961 and failed in three days. What is different this time?
