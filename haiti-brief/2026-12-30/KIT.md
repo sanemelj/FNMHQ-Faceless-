@@ -178,3 +178,34 @@ Who do you believe?
 Photo: Casa Rosada (CC BY 2.5 AR)
 Map image: NASA
 #trump #cuba #israel #maralago #usnews
+
+## 🔴🔴🔴 BREAKING — YOUTUBE + FACEBOOK (PUBLIC) — hb-R-AmericansStuck (62 s, thousands of Americans may be stuck in Cuba) — POSTE KOUNYA, TOUSWIT APRE hb-L43
+File: HaitiBrief_Short_AmericansStuck_Dec30.mp4 (9:16) · cover: HaitiBrief_Short_AmericansStuck_Dec30_cover.jpg
+Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-30/HaitiBrief_Short_AmericansStuck_Dec30.mp4
+Altered content / FB AI label: No (NASA map image, own graphics). Related video (YT): hb-L43 if it is live, otherwise https://youtu.be/Ew7g3bkGBkM
+In replies: stay neutral. 5,000 to 12,000 is an estimate from a rescue group. The State Department gives no number. Never give travel or legal advice.
+
+YouTube title:
+Are 12,000 Americans Stuck in Cuba After Trump's Strike? #Shorts
+
+YouTube description:
+Between 5,000 and 12,000 Americans may be stranded in Cuba, according to an estimate by Project DYNAMO, a nonprofit rescue group. The State Department says it cannot track exactly how many Americans are there.
+
+U.S. airlines were banned from Cuban airspace after the December 28 strike on a shipyard in Havana. Most of that ban was lifted on December 29, but American Airlines plans to return on January 2 at the earliest. The U.S. Embassy tells Americans to shelter in place, and the travel advisory is now Level 3, reconsider travel.
+
+Sources: CNN, The Palm Beach Post, Simple Flying, Dec. 29 and 30, 2026
+Map image: NASA Blue Marble
+Music: Monthaholic, Schwartzy (YouTube Audio Library)
+#cuba #trump #travel
+
+Tags: americans stuck in cuba, americans stranded in cuba, cuba flights, cuba travel, donald trump, trump cuba, cuba strike, havana, american airlines cuba, travel advisory, state department, project dynamo, us embassy havana, us news
+
+Facebook caption:
+As many as 12,000 Americans may be stuck in Cuba. Their U.S. credit cards don't work there, and Cuba has ordered American diplomats to leave.
+
+The number is an estimate from a rescue group. The State Department says it can't track exactly how many people are there. American Airlines plans to fly there again on January 2 at the earliest.
+
+Should Washington send planes to bring them home?
+
+Map image: NASA
+#cuba #trump #travel #americans #usnews
