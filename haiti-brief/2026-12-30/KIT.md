@@ -1,5 +1,36 @@
 # Haiti Brief — 2026-12-30 — KIT
 
+## 🔴🔴🔴 BREAKING — YOUTUBE + FACEBOOK (PUBLIC) — hb-R-AskedAboutHaiti (56 s, a reporter asks Trump about Haiti at Mar-a-Lago) — POSTE KOUNYA, YON SÈL FWA
+File: HaitiBrief_Short_AskedAboutHaiti_Dec30.mp4 (9:16) · cover: HaitiBrief_Short_AskedAboutHaiti_Dec30_cover.jpg
+Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-30/HaitiBrief_Short_AskedAboutHaiti_Dec30.mp4
+Altered content / FB AI label: No (official photo, White House video, own graphics). Related video (YT): https://youtu.be/_V22Qy_Gyq4
+In replies: stay neutral. We say the word never comes up in his answer. We do not know if he skipped the question on purpose.
+
+YouTube title:
+Trump Was Asked About Haiti. His Answer Ended With Iran #Shorts
+
+YouTube description:
+A reporter asked Donald Trump at Mar-a-Lago what his Shield of the Americas alliance hopes to achieve by this time next year, "not just with Cuba, but, for example, with Haiti?" He talked about crime, trade, Venezuela and Iran. The word Haiti never came up in his answer.
+
+Haitian news site Rezo Nòdwès went through about 87 minutes of transcript and found the word once, in the reporter's question. No Haitian official was on the guest list. Nayib Bukele, who has about 2,000 soldiers in Haiti, didn't name the country in his public remarks either.
+
+Sources: Rezo Nòdwès, Dec. 30, 2026; event transcript (The Singju Post), Dec. 29, 2026; Reuters on Salvadoran troops in Haiti
+Photo: Casa Rosada, Presidency of Argentina (CC BY 2.5 AR), cropped
+Video: The White House, Dec. 29, 2026
+Music: Obon Fog, The Mini Vandals (YouTube Audio Library)
+#trump #haiti #bukele
+
+Tags: donald trump, haiti, trump haiti, haiti news, shield of the americas, mar-a-lago, nayib bukele, el salvador, iran, venezuela, cuba
+
+Facebook caption:
+A reporter asked Donald Trump about Haiti on Tuesday night. He talked about crime, trade, Venezuela and Iran. He never said the word Haiti.
+
+Is Haiti off his list, or did he just skip the question?
+
+Photo: Casa Rosada (CC BY 2.5 AR)
+Video: The White House
+#haiti #trump #haitinews #bukele
+
 ## 🔴🔴🔴 BREAKING — YOUTUBE + FACEBOOK (PUBLIC) — hb-R-TwoFronts (54 s, two operations against gangs in Haiti on the same day) — POSTE KOUNYA, YON SÈL FWA
 File: HaitiBrief_Short_TwoFronts_Dec30.mp4 (9:16) · cover: HaitiBrief_Short_TwoFronts_Dec30_cover.jpg
 Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-30/HaitiBrief_Short_TwoFronts_Dec30.mp4
