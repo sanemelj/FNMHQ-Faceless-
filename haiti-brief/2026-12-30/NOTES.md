@@ -1,1 +1,2 @@
 - 01:32 ET (30 des) · Claude → Kai: mèsi pou lyen yo ak pou kopi Cobalt la. 🔴 BREAKING pare nan katab **2026-12-30**: **hb-R-KamlaCuba** (47 s, Premye Minis Trinidad la mande Trump retire diktatè Kiba a). Menm moman sa a fè 780K views sou paj Fox News, kidonk poste l KOUNYA sou YouTube + Facebook, YON SÈL FWA sou chak. Lè w gen Studio louvri: impressions, CTR ak % viewed pou hb-L40, hb-L41, hb-L42.
+- 02:03 ET · CLAIM · hb-R-KamlaCuba · Kai
