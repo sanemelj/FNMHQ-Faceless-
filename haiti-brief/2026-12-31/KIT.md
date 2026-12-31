@@ -156,3 +156,39 @@ Tags: haiti, haiti news, ivory coast soldiers haiti, gang suppression force, nat
 
 Pinned comment:
 Would you take this road today? Tell us, and tell us where you're watching from.
+
+## 🔴🔴 LONG-FORM — YOUTUBE (Kai) + FACEBOOK (Claude) — hb-L46 (3:28, Trump and Cuba's first hotel) — POSTE OMWEN 3 H APRE hb-L45
+File: HaitiBrief_Long_FirstHotel_Dec31.mp4 (16:9, 3:28) · thumbnails: HaitiBrief_Long_FirstHotel_Dec31_thumbA.jpg (Trump) and _thumbB.jpg (hotel over Havana, a drawing)
+Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-31/HaitiBrief_Long_FirstHotel_Dec31.mp4
+Altered content: No (White House video, NASA images, own graphics; the hotel is a drawing). Test title + thumbnail: 1 with thumbA, 2 with thumbB. Related: hb-L43.
+In replies: nothing public proves the strike was about a hotel. There is no Trump hotel or deal in Cuba. The Guardian's report uses unnamed sources and Cuba denies the meeting. Stay neutral.
+
+YouTube title 1:
+Trump Asked for Cuba's First Hotel in 1999. And Now?
+
+YouTube title 2:
+Can Trump Build a Hotel in Cuba? 3 Locked Doors
+
+YouTube description:
+In 1999, Trump told Cuban Americans in Miami he wanted the first hotel in a free Cuba. One day after he bombed Havana, he shared video from that speech.
+We followed the record from 1998 to today: a paid trip, a trademark, golf visits, empty hotels, and the three things that still stand in the way. Nothing public proves the strike was about a hotel.
+
+0:00 The first hotel
+0:18 1998: the paid trip
+0:40 1999: the Miami speech
+1:02 2008 to 2016: trademark, golf, "I would"
+1:37 2026: Cuba's empty hotels
+2:26 Was the strike about a hotel?
+2:46 Three locked doors
+3:12 What to watch
+
+Sources: Newsweek (2016), The Conversation, UPI, NBC News, The Telegraph, The Independent, CBS News, Bloomberg Businessweek (2016), CNN (2016), The Guardian (2026), Reuters, Raw Story, Helms-Burton Act, U.S. Foreign Claims Settlement Commission
+Video: The White House, Dec. 28, 2026
+Images: NASA (HLS, Blue Marble)
+Music: Obon Fog, The Mini Vandals; Monthaholic, Schwartzy; The Marble Cinematic University, Ezra Lipp (YouTube Audio Library)
+#cuba #trump #news
+
+Tags: trump cuba hotel, trump cuba, cuba hotels, havana, free cuba, trump organization, cuba embargo, melia cuba, varadero golf, donald trump, cuba strike, habana riviera, eric trump cuba
+
+Pinned comment:
+If Cuba opens up, should a president's family be allowed to build there? Yes or no, and tell us where you're watching from.

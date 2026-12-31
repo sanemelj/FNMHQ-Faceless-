@@ -3,3 +3,4 @@
 - hb-R-IranMinesGas (Short YT pa Kai + FB pa Claude, PUBLIC): YouTube: — | FB: — | FB AI label: No
 - hb-R-ChineseCarBan (Short YT pa Kai + FB pa Claude, PUBLIC): YouTube: — | FB: — | FB AI label: No
 - hb-L45 (Long-form YT pa Kai + FB pa Claude, PUBLIC): YouTube: — | FB: — | FB AI label: No
+- hb-L46 (Long-form YT pa Kai + FB pa Claude, PUBLIC): YouTube: — | FB: — | FB AI label: No
