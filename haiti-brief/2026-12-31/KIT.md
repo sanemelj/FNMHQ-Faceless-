@@ -94,3 +94,29 @@ Tags: iran, gas prices, oil prices, strait of hormuz, trump iran, iran mines, br
 
 Pinned comment:
 If gas goes up, would you still support a strike on Iran? Tell us, and where you're watching from.
+
+## 🔴 SHORT — YOUTUBE (Kai) + FACEBOOK (Claude) — hb-R-ChineseCarBan (44 s)
+File: HaitiBrief_ChineseCarBan_Short.mp4 · cover: HaitiBrief_ChineseCarBan_Short_cover.jpg
+Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-31/HaitiBrief_ChineseCarBan_Short.mp4
+Altered content: No. Related video: hb-L44.
+In replies: Chinese brands were already mostly shut out by tariffs of 100% and more. The $20,000 car is a small one (BYD Dolphin Mini). Small cars in the U.S. average about $28,000. Stay neutral.
+
+YouTube title 1:
+Trump's 15-Year Chinese Car Ban: Who Pays More?
+
+YouTube title 2:
+Trump Bans Chinese Cars for 15 Years. Volvo Gets a Pass
+
+YouTube description:
+Trump signed a law banning Chinese cars in the U.S. for at least 15 years. The first rules start January 1, 2027.
+A small BYD electric car costs about $20,000 in Mexico. The average new car in America sells for about $51,000. Volvo, mostly owned by a Chinese company, can keep selling here.
+
+Sources: Reuters, AFP, NBC News, CNN, The Next Web, Automotive Fleet, Kelley Blue Book (Nov. 2026), El Universal (BYD price, 399,800 pesos)
+Video: The White House, Dec. 28, 2026 (file)
+Music: The Marble Cinematic University, Ezra Lipp (YouTube Audio Library)
+#trump #cars #news
+
+Tags: chinese car ban, trump chinese cars, byd, connected vehicle security act, volvo, buick envision, cheap electric car, new car prices, donald trump
+
+Pinned comment:
+For less than half the price, would you buy a Chinese car? Yes or no, and what do you drive now?
