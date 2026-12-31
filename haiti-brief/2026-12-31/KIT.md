@@ -202,3 +202,6 @@ Title: Trump's 35% Canada Car Tariff: RAV4, CR-V, Civic Prices? #Shorts
 
 ## hb-L47 (Long 2:24, YouTube + Facebook, Claude)
 Title: Trump's 35% Tariff on Canadian Cars: Is Yours on the List?
+
+## hb-L48 (Long 3:21, FACEBOOK ONLY, Claude)
+Title: Your Family's House in Cuba: Who Gets It If Trump Gets His Way?
