@@ -43,3 +43,28 @@ Footage: U.S. Navy (file), The White House
 
 Pinned comment:
 Strike the mountain, make a deal, or bring the ships home? Tell us what you would do, and where you're watching from.
+
+## 🔴 SHORT — YOUTUBE (Kai) + FACEBOOK (Claude) — hb-R-CubaMissiles (52 s) — POSTE APRE hb-L44
+File: HaitiBrief_CubaMissiles_Short.mp4 · cover: HaitiBrief_CubaMissiles_Short_cover.jpg
+Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-31/HaitiBrief_CubaMissiles_Short.mp4
+Altered content: No. Related video: hb-L43.
+In replies: Reuters' three sources say U.S. agencies have not found a program. That is not proof that nothing was there. Stay neutral.
+
+YouTube title 1:
+Did Cuba Have the Missiles Trump Talked About?
+
+YouTube title 2:
+Where Are Trump's Cuba Missiles?
+
+YouTube description:
+Trump said Cuba had a missile program. Three people who know the findings told Reuters that U.S. intelligence has not found Cuba building missiles that can hit America.
+Trump released pictures of drones and a torpedo-shaped weapon. A satellite expert looked for the sites Cuba would need. Cuba denies having weapons made to attack the U.S.
+
+Sources: Reuters (Dec. 31, 2026); IISS Military Balance, via Reuters
+Video: The White House, Dec. 28, 2026. Photos released by Donald Trump, Dec. 28, 2026. Image: NASA HLS
+#cuba #trump #news
+
+Tags: trump cuba, cuba missiles, cuba strike, us intelligence, cuba drones, cuba news, reuters, donald trump
+
+Pinned comment:
+What would you ask Trump first? Tell us below, and where you're watching from.
