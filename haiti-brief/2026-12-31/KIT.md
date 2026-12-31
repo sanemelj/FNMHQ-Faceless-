@@ -120,3 +120,39 @@ Tags: chinese car ban, trump chinese cars, byd, connected vehicle security act, 
 
 Pinned comment:
 For less than half the price, would you buy a Chinese car? Yes or no, and what do you drive now?
+
+## 🔴🔴 LONG-FORM — YOUTUBE (Kai) + FACEBOOK (Claude) — hb-L45 (2:41, can the new soldiers open National Road 2) — POSTE OMWEN 3 H APRE hb-L44 (apati 1:25 PM ET), JODI A
+File: HaitiBrief_Long_OpenThisRoad_Dec31.mp4 (16:9, 2:41) · thumbnails: HaitiBrief_Long_OpenThisRoad_Dec31_thumbA.jpg and _thumbB.jpg
+Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-31/HaitiBrief_Long_OpenThisRoad_Dec31.mp4
+Altered content: No (official video posted by Nayib Bukele, NASA images, own graphics). Test title + thumbnail: 1 with thumbA, 2 with thumbB.
+In replies: the video shows Salvadoran soldiers (file, labelled). We do not have official video of the Ivorian soldiers yet. Police have not announced a full reopening of the road. Stay respectful of Haiti.
+
+YouTube title 1:
+300 New Soldiers in Haiti. Can They Open This Road?
+
+YouTube title 2:
+Haiti's Road Deadline Is January 1. Who Will Open It?
+
+YouTube description:
+More than 300 soldiers from Ivory Coast landed in Haiti on December 31. Can they help open National Road 2, the road gangs cut off from the capital?
+Haitian unions want the main roads open by January 1, or they want the government gone. We look at the road, what changed in Carrefour, what bus drivers say, and three things to watch.
+
+0:00 300 soldiers just landed
+0:15 The road gangs took
+0:37 What changed in December
+1:03 What the drivers say
+1:24 The price people paid
+1:36 Who the new soldiers are
+2:11 The March 31 clock
+2:24 Three things to watch
+
+Sources: UNSOH, AFP, AbidjanTV, AIP, RFI, The Haitian Times, RHINEWS, Juno7, Haitian National Police, OCHA, World Bank (via The Haitian Times), UN Security Council
+Video: Nayib Bukele on X, Nov. 29 and Dec. 3, 2026 (file)
+Images: NASA (HLS, Blue Marble)
+Music: Obon Fog, The Mini Vandals; Monthaholic, Schwartzy; The Marble Cinematic University, Ezra Lipp (YouTube Audio Library)
+#haiti #haitinews #portauprince
+
+Tags: haiti, haiti news, ivory coast soldiers haiti, gang suppression force, national road 2, carrefour haiti, gressier, port-au-prince, haiti gangs, haiti roads, bukele haiti, january 1 haiti
+
+Pinned comment:
+Would you take this road today? Tell us, and tell us where you're watching from.
