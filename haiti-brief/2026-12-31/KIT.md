@@ -68,3 +68,29 @@ Tags: trump cuba, cuba missiles, cuba strike, us intelligence, cuba drones, cuba
 
 Pinned comment:
 What would you ask Trump first? Tell us below, and where you're watching from.
+
+## 🔴 SHORT — YOUTUBE (Kai) + FACEBOOK (Claude) — hb-R-IranMinesGas (47 s) — POSTE TOUSUIT APRE hb-L44
+File: HaitiBrief_IranMinesGas_Short.mp4 · cover: HaitiBrief_IranMinesGas_Short_cover.jpg
+Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-31/HaitiBrief_IranMinesGas_Short.mp4
+Altered content: No. Related video: hb-L44.
+In replies: the 13 ships are Iran's claim. The 10 cents is our estimate ($4 divided by 42 gallons), only if oil stays up. Stay neutral.
+
+YouTube title 1:
+Oil Jumps 5% as Trump Weighs Bombing Iran. What About Gas?
+
+YouTube title 2:
+Iran Says 13 Ships Hit Its Mines. Will Your Gas Go Up?
+
+YouTube description:
+Oil jumped more than 5% on December 31 after reports that Trump may strike Iran again. What could it do to your gas price?
+Iran's army says 13 ships hit its mines near the Strait of Hormuz in two nights. Experts think Iran is hitting ships with drones and missiles. The claim is not confirmed.
+
+Sources: Arab News, CNN, Reuters, AAA, CENTCOM
+Video: The White House, Dec. 28, 2026. Image: NASA Blue Marble
+Music: Obon Fog, The Mini Vandals (YouTube Audio Library)
+#iran #gasprices #news
+
+Tags: iran, gas prices, oil prices, strait of hormuz, trump iran, iran mines, brent oil, donald trump
+
+Pinned comment:
+If gas goes up, would you still support a strike on Iran? Tell us, and where you're watching from.
