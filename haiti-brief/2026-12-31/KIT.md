@@ -199,3 +199,6 @@ Title: Could Trump Hit Cuba Again on January 1? #Shorts
 
 ## hb-R-CanadaCarTariff (Short, BREAKING, YouTube + Facebook, Claude)
 Title: Trump's 35% Canada Car Tariff: RAV4, CR-V, Civic Prices? #Shorts
+
+## hb-L47 (Long 2:24, YouTube + Facebook, Claude)
+Title: Trump's 35% Tariff on Canadian Cars: Is Yours on the List?
