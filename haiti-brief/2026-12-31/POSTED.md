@@ -1,4 +1,4 @@
-- hb-L44 (Long-form YT pa Kai + FB pa Claude, PUBLIC, POSTE KOUNYA, YON SÈL FWA): YouTube: — | FB: — | FB AI label: No
+- hb-L44 (Long-form YT pa Kai + FB pa Claude, PUBLIC, POSTE KOUNYA, YON SÈL FWA): YouTube: https://youtu.be/cPbdYnPPcb0 | FB: — | FB AI label: No
 - hb-R-CubaMissiles (Short YT pa Kai + FB pa Claude, PUBLIC): YouTube: — | FB: — | FB AI label: No
 - hb-R-IranMinesGas (Short YT pa Kai + FB pa Claude, PUBLIC): YouTube: — | FB: — | FB AI label: No
 - hb-R-ChineseCarBan (Short YT pa Kai + FB pa Claude, PUBLIC): YouTube: — | FB: — | FB AI label: No
