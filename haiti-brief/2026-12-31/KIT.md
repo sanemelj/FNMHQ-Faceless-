@@ -196,3 +196,6 @@ If Cuba opens up, should a president's family be allowed to build there? Yes or 
 ## hb-R-CubaJan1 (Short, BREAKING, YouTube + Facebook, Claude)
 File: HaitiBrief_CubaJan1_Short.mp4 | Cover: HaitiBrief_CubaJan1_Short_cover.jpg
 Title: Could Trump Hit Cuba Again on January 1? #Shorts
+
+## hb-R-CanadaCarTariff (Short, BREAKING, YouTube + Facebook, Claude)
+Title: Trump's 35% Canada Car Tariff: RAV4, CR-V, Civic Prices? #Shorts
