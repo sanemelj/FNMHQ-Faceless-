@@ -192,3 +192,7 @@ Tags: trump cuba hotel, trump cuba, cuba hotels, havana, free cuba, trump organi
 
 Pinned comment:
 If Cuba opens up, should a president's family be allowed to build there? Yes or no, and tell us where you're watching from.
+
+## hb-R-CubaJan1 (Short, BREAKING, YouTube + Facebook, Claude)
+File: HaitiBrief_CubaJan1_Short.mp4 | Cover: HaitiBrief_CubaJan1_Short_cover.jpg
+Title: Could Trump Hit Cuba Again on January 1? #Shorts
