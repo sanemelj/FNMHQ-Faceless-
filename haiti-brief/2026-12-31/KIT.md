@@ -1,0 +1,45 @@
+# Haiti Brief — 2026-12-31 — KIT
+
+## 🔴🔴🔴 LONG-FORM — YOUTUBE + FACEBOOK (PUBLIC) — hb-L44 (5:40, what happens if Trump strikes Iran again) — POSTE KOUNYA, ANVAN TOUT LÒT YO, PA TANN YON LÈ
+File: HaitiBrief_Long_StrikeIranAgain_Dec31.mp4 (16:9, 5:40) · thumbnails: HaitiBrief_Long_StrikeIranAgain_Dec31_thumbA.jpg (Trump) and _thumbB.jpg (mountain)
+Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-31/HaitiBrief_Long_StrikeIranAgain_Dec31.mp4
+Altered content / FB AI label: No (U.S. Navy and White House footage, NASA images, own graphics). Test title + thumbnail: 1 with thumbA, 2 with thumbB.
+Si Trump gentan frape Iran anvan ou poste l: PA POSTE L, ekri m nan NOTES.
+In replies: stay neutral. No decision has been announced. What is inside Pickaxe Mountain is Israel's claim. Depths are estimates.
+
+YouTube title 1:
+What Happens if Trump Bombs Iran Again?
+
+YouTube title 2:
+Can America's Biggest Bomb Reach This Iranian Mountain?
+
+YouTube description:
+Trump is weighing new strikes on Iran. What would he hit, what would Iran do back, and what would it cost you?
+He met his top security officials on December 30 and has not made a final decision. We look at the two main targets, the Strait of Hormuz and Pickaxe Mountain, and at three ways this could go.
+
+What we checked:
+Pickaxe Mountain, a suspected nuclear site near Natanz. Analysts estimate parts of it are 80 to 100 meters (up to 330 feet) deep.
+America's 30,000-pound bunker buster, built to go through about 200 feet of rock.
+Iran's missiles, its drones and its threat to hit U.S. bases.
+Gas prices before the war ($2.94), at the peak ($4.50) and last week ($3.35).
+
+Sources: Axios, The New York Times (via Khaleej Times), The National News Desk, The Washington Post (via The Iran Post and Iran International), CSIS (via Iran International and Arab News), CBS News, Reuters, UKMTO (via Gulf News), ANI, The Jerusalem Post, The War Zone, AAA.
+Footage: U.S. Navy, Operation Epic Fury, 2026 (file); The White House, Dec. 28, 2026. The appearance of U.S. Department of Defense visual information does not imply or constitute DoD endorsement.
+Images: NASA (HLS, Blue Marble, Black Marble, ISS photos)
+Music: Obon Fog, The Mini Vandals; Monthaholic, Schwartzy; The Marble Cinematic University, Ezra Lipp (YouTube Audio Library)
+#iran #trump #news
+
+Tags: trump iran, iran war, iran strikes, will trump bomb iran, pickaxe mountain, natanz, bunker buster, gbu-57, strait of hormuz, iran missiles, us bases middle east, gas prices, war powers, operation epic fury, donald trump
+
+Facebook caption:
+Trump is thinking about bombing Iran again. One of the targets is a mountain, and America's biggest bomb may not reach the bottom of it.
+
+What would he hit? What would Iran do back? And what would it do to gas prices?
+
+Strike, make a deal, or bring the ships home: what would you do?
+
+Footage: U.S. Navy (file), The White House
+#iran #trump #gasprices #usnews #breakingnews
+
+Pinned comment:
+Strike the mountain, make a deal, or bring the ships home? Tell us what you would do, and where you're watching from.
