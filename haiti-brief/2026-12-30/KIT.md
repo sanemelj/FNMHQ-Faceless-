@@ -209,3 +209,32 @@ Should Washington send planes to bring them home?
 
 Map image: NASA
 #cuba #trump #travel #americans #usnews
+
+## 🔴🔴🔴 BREAKING — YOUTUBE + FACEBOOK (PUBLIC) — hb-R-CubansToAfrica (61 s, border czar Homan: deported Cubans could be flown to Africa) — POSTE KOUNYA, PREMYE
+File: HaitiBrief_Short_CubansToAfrica_Dec30.mp4 (9:16) · cover: HaitiBrief_Short_CubansToAfrica_Dec30_cover.jpg
+Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-30/HaitiBrief_Short_CubansToAfrica_Dec30.mp4
+Altered content / FB AI label: No (own maps and graphics). Related video (YT): https://youtu.be/N9Dth6d3T68
+In replies: stay neutral. Homan was talking about Cubans a judge has ordered removed. No new flight has been announced. The Supreme Court has not decided the case.
+
+YouTube title:
+Cuba Won't Take Them Back. Will Trump Send Cubans to Africa? #Shorts
+
+YouTube description:
+Cuba suspended deportation flights on December 28, after the U.S. strikes on Havana. White House border czar Tom Homan told Newsmax that Cubans who have been ordered removed will not wait: "We'll simply put them on a plane to Africa or South America."
+
+More than 29,000 people have been deported to countries that are not their own since January 2025, according to Refugees International. Human Rights Watch counted 4,353 Cubans sent to Mexico through March 2026, and the BBC met nine Cubans in the Central African Republic. The Supreme Court heard a case on the policy in early December and has not ruled.
+
+Sources: The Hill, Mediaite, Human Rights Watch, BBC (via Pulse), Dec. 2026
+Music: Monthaholic, Schwartzy (YouTube Audio Library)
+#cuba #trump #immigration
+
+Tags: tom homan, border czar, cuba deportation, cubans deported to africa, third country deportation, donald trump, trump cuba, deportation flights, central african republic, supreme court, immigration news, ice, miami cubans, us news
+
+Facebook caption:
+Cuba says it won't take back people the U.S. deports. Trump's border czar says they could be flown to Africa or South America instead.
+
+It has happened before: the BBC met nine Cubans who were sent to the Central African Republic. The Supreme Court has not ruled on the policy yet.
+
+If a country won't take its people back, where should they go?
+
+#cuba #trump #immigration #deportation #usnews
