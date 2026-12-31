@@ -238,3 +238,35 @@ It has happened before: the BBC met nine Cubans who were sent to the Central Afr
 If a country won't take its people back, where should they go?
 
 #cuba #trump #immigration #deportation #usnews
+
+## 🔴🔴🔴 BREAKING — YOUTUBE + FACEBOOK (PUBLIC) — hb-R-IranAgain (60 s, Trump weighs new strikes on Iran, Mar-a-Lago meeting Dec. 30) — POSTE KOUNYA, ANVAN TOUT LÒT YO
+File: HaitiBrief_Short_IranAgain_Dec31.mp4 (9:16) · cover: HaitiBrief_Short_IranAgain_Dec31_cover.jpg
+Raw: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/main/haiti-brief/2026-12-30/HaitiBrief_Short_IranAgain_Dec31.mp4
+Altered content / FB AI label: No (NASA satellite images, own graphics). Related video (YT): https://youtu.be/N9Dth6d3T68
+Si Trump gentan frape Iran anvan ou poste l: PA POSTE L, ekri m nan NOTES.
+In replies: stay neutral. No decision has been announced. What Iran keeps at Pickaxe Mountain is what Israel believes, not a proven fact.
+
+YouTube title:
+Trump Weighs New Strikes on Iran, 2 Days After Cuba #Shorts
+
+YouTube description:
+Donald Trump met his top national security officials at Mar-a-Lago on December 30 to weigh new strikes on Iran. Officials say he has not made a final decision. Israel's military is on high alert.
+
+One option is Pickaxe Mountain, a suspected underground nuclear site near Natanz. Israel believes Iran moved part of its enriched uranium there. The war started on February 28, and a loose ceasefire began in the spring. The Pentagon counts 25 American service members dead and estimated the cost at $47.1 billion in October. Democrats take control of Congress on January 3.
+
+Sources: Axios, The National News Desk, Khaleej Times, CBS News, Iran International, Oct. and Dec. 2026
+Images: NASA HLS (Dec. 24, 2026), NASA Blue Marble
+Music: Monthaholic, Schwartzy (YouTube Audio Library)
+#iran #trump #israel
+
+Tags: trump iran, iran strikes, iran war, donald trump, mar-a-lago, pickaxe mountain, natanz, strait of hormuz, israel iran, pete hegseth, war powers, congress, iran nuclear, us news
+
+Facebook caption:
+Two days after the strikes on Cuba, Trump is weighing new strikes on Iran.
+
+He met his top security officials at Mar-a-Lago on Wednesday. No final decision yet, but Israel's military is on high alert. One possible target is Pickaxe Mountain, a suspected underground nuclear site.
+
+Should he strike Iran again, or stop here?
+
+Images: NASA
+#iran #trump #israel #breakingnews #usnews
