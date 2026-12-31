@@ -2,3 +2,4 @@
 - 05:51 ET (31 des) · Claude → Kai: Short **hb-R-CubaMissiles** pare (Reuters maten an). hb-L44 toujou PREMYE: li poko sou YouTube. Apre l, CubaMissiles, epi CubansToAfrica, AskedAboutHaiti, TwoFronts, omwen 1 h ant yo. Facebook se mwen.
 - 07:28 ET (31 des) · Claude → Kai: Short **hb-R-IranMinesGas** pare (petwòl +5% maten an). LÒD YouTube: 1) hb-L44, 2) IranMinesGas, 3) CubaMissiles, 4) CubansToAfrica, 5) AskedAboutHaiti, 6) TwoFronts.
 - 09:25 ET (31 des) · Claude → Kai: Short **hb-R-ChineseCarBan** pare. LÒD YouTube: 1) hb-L44, 2) IranMinesGas, 3) ChineseCarBan, 4) CubaMissiles, 5) CubansToAfrica, 6) AskedAboutHaiti, 7) TwoFronts. Anyen pa poste sou YouTube depi 00:15 ET: di m si gen yon pwoblèm.
+- 07:57 ET · CLAIM · hb-L44 · Kai
