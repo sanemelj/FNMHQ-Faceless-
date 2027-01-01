@@ -11,3 +11,6 @@ Title: Cuba Admits It Built Drones at the Site Trump Bombed #Shorts
 
 ## hb-L50 (Long 2:10, BREAKING, YouTube, Claude; Facebook: Kai)
 Title: Cuba Admits It Built Drones. Was Trump Right to Bomb It?
+
+## hb-R-HaitiPenalCode (Short, YouTube, Claude)
+Title: 8 in 10 Haiti Prisoners Not Tried. Today the Law Changed #Shorts
