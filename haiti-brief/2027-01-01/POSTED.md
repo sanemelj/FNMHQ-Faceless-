@@ -2,3 +2,4 @@
 - hb-L49 (Long, YT + FB pa Claude, PUBLIC): YouTube: https://youtu.be/fdwlT2uWLHI | FB: LIVE (Claude) | FB AI label: No
 - hb-R-RaulCastro (Short, YT + FB pa Claude, PUBLIC): YouTube: https://youtu.be/IRpo2U7k5jE | FB: LIVE (Claude) | FB AI label: No
 - hb-R-CubaAdmitsDrones (Short, BREAKING): YouTube: https://youtu.be/c-q5iCBXKMo (Claude) | FB: — (Kai, gade NOTES.md) | FB AI label: No
+- hb-L50 (Long, BREAKING): YouTube: https://youtu.be/pNB4Hxg5D9o (Claude) | FB: — (Kai, gade NOTES.md) | FB AI label: No

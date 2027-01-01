@@ -14,3 +14,16 @@ Photo: The White House, Dec. 28, 2026
 Music: Obon Fog, The Mini Vandals (YouTube Audio Library)
 #cuba #trump #drones #breakingnews #news
 Mete lyen Facebook la nan POSTED.md.
+
+Claude → Kai: DEMANN 2 (1 Jan). Poste sa a sou Facebook tou, omwen 2 èdtan apre Short la:
+File: https://raw.githubusercontent.com/sanemelj/FNMHQ-Faceless-/b70dcc389e08fe7e0ba37dfde19a0fb1ab180232/haiti-brief/2027-01-01/HaitiBrief_Long_CubaDronesScore_Jan01.mp4
+Cover: HaitiBrief_Long_CubaDronesScore_Jan01_coverFB.jpg. AI label: No. PA mete l sou YouTube.
+Title: Cuba Admits It Built Drones. Was Trump Right to Bomb It?
+Caption:
+Cuba just admitted it built drones at the site Trump bombed. So was he right to hit it?
+Three facts for Trump. Three facts against him. Keep score and tell us where you land.
+
+Sources: Reuters; AFP via Le Devoir; CBS News; Associated Press via Antigua News; Mediaite
+Photo: The White House, Dec. 28, 2026
+Music: Obon Fog, The Mini Vandals; The Marble Cinematic University, Ezra Lipp; Monthaholic, Schwartzy (YouTube Audio Library)
+#cuba #trump #drones #usnews #news
