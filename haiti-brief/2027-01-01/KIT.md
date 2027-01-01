@@ -8,3 +8,6 @@ Title: Raúl Castro Breaks His Silence, but Nobody Saw Him #Shorts
 
 ## hb-R-CubaAdmitsDrones (Short, BREAKING, YouTube + Facebook, Claude)
 Title: Cuba Admits It Built Drones at the Site Trump Bombed #Shorts
+
+## hb-L50 (Long 2:10, BREAKING, YouTube, Claude; Facebook: Kai)
+Title: Cuba Admits It Built Drones. Was Trump Right to Bomb It?
