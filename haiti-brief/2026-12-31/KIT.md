@@ -205,3 +205,6 @@ Title: Trump's 35% Tariff on Canadian Cars: Is Yours on the List?
 
 ## hb-L48 (Long 3:21, FACEBOOK ONLY, Claude)
 Title: Your Family's House in Cuba: Who Gets It If Trump Gets His Way?
+
+## hb-R-Law1954 (Short, BREAKING, YouTube + Facebook, Claude)
+Title: Trump Revives the 1954 Communist Control Act. Who Is It For? #Shorts
