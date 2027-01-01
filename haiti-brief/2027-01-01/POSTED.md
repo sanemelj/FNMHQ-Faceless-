@@ -4,3 +4,4 @@
 - hb-R-CubaAdmitsDrones (Short, BREAKING): YouTube: https://youtu.be/c-q5iCBXKMo (Claude) | FB: LIVE (Claude, 1:08 PM ET) | FB AI label: No
 - hb-L50 (Long, BREAKING): YouTube: https://youtu.be/pNB4Hxg5D9o (Claude) | FB: — (Claude, pita) | FB AI label: No
 - hb-R-HaitiPenalCode (Short, YT pa Claude, PUBLIC): YouTube: https://youtu.be/4p9lvSYHzrg | FB: —
+- hb-R-BritainLeavesIran (Short, BREAKING): YouTube: https://youtu.be/EWPSyFrfF_4 (Claude) | FB: 6:05 PM ET (Claude, pwograme)
