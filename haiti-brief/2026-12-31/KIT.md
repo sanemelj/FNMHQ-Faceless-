@@ -208,3 +208,6 @@ Title: Your Family's House in Cuba: Who Gets It If Trump Gets His Way?
 
 ## hb-R-Law1954 (Short, BREAKING, YouTube + Facebook, Claude)
 Title: Trump Revives the 1954 Communist Control Act. Who Is It For? #Shorts
+
+## hb-R-TroopsCuba (Short, BREAKING, YouTube + Facebook, Claude)
+Title: Will Trump Send Troops Into Cuba? His 4-Word Answer #Shorts

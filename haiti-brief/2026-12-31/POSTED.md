@@ -9,3 +9,4 @@
 - hb-L47 (Long, YT + FB pa Claude, PUBLIC): YouTube: https://youtu.be/IKDohdQaIps | FB: LIVE (Claude) | FB AI label: No
 - hb-L45: YouTube: https://youtu.be/yHu3cnTM3uI
 - hb-L48 (Long, FB sèlman pa Claude, PUBLIC): FB: LIVE (Claude) | FB AI label: No
+- hb-R-Law1954 (Short, YT + FB pa Claude, PUBLIC): YouTube: https://youtu.be/Ud0iTxpv06g | FB: LIVE (Claude) | FB AI label: No
