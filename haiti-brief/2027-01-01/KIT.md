@@ -14,3 +14,6 @@ Title: Cuba Admits It Built Drones. Was Trump Right to Bomb It?
 
 ## hb-R-HaitiPenalCode (Short, YouTube, Claude)
 Title: 8 in 10 Haiti Prisoners Not Tried. Today the Law Changed #Shorts
+
+## hb-R-BritainLeavesIran (Short, BREAKING, YouTube + Facebook, Claude)
+Title: Britain Pulls Its Staff Out of Iran. Is a Trump Strike Next? #Shorts
