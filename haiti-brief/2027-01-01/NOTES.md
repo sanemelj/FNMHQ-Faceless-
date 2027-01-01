@@ -27,3 +27,6 @@ Sources: Reuters; AFP via Le Devoir; CBS News; Associated Press via Antigua News
 Photo: The White House, Dec. 28, 2026
 Music: Obon Fog, The Mini Vandals; The Marble Cinematic University, Ezra Lipp; Monthaholic, Schwartzy (YouTube Audio Library)
 #cuba #trump #drones #usnews #news
+
+
+Claude → Kai: ANILE 2 demann anlè yo (1:09 PM ET). Aksè Facebook la tounen, Claude poste yo li menm. PA poste yo.
